@@ -235,7 +235,14 @@ it('失敗バックアップは本番だけを選び、PR実行と期限切れ�
   const artifacts = vi
     .fn()
     .mockResolvedValueOnce({ data: { artifacts: [{ name: 'acquired-articles', expired: true }] } })
-    .mockResolvedValueOnce({ data: { artifacts: [{ name: 'acquired-articles', expired: false }] } });
+    .mockResolvedValueOnce({
+      data: {
+        artifacts: [
+          { id: 8, name: 'acquired-articles', expired: false, created_at: '2026-11-30T15:31:35Z' },
+          { id: 7, name: 'acquired-articles', expired: false, created_at: '2026-11-30T15:44:52Z' },
+        ],
+      },
+    });
   const github = {
     rest: { actions: { listWorkflowRuns: list, listWorkflowRunArtifacts: artifacts } },
     paginate: vi.fn().mockResolvedValue([
@@ -244,9 +251,12 @@ it('失敗バックアップは本番だけを選び、PR実行と期限切れ�
       { id: 3, event: 'schedule' },
     ]),
   };
-  expect(await acquisition.findFailedBackup({ github, context, core }, 'generate-feed.yml', 'acquired-articles')).toBe(
-    '3',
-  );
+  expect(
+    await acquisition.findFailedBackup({ github, context, core }, 'generate-feed.yml', 'acquired-articles'),
+  ).toEqual({
+    runId: '3',
+    artifactId: '7',
+  });
   expect(artifacts).toHaveBeenCalledTimes(2);
   expect(github.paginate).toHaveBeenCalledWith(list, expect.objectContaining({ branch: 'main', status: 'failure' }));
 });
