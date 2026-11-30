@@ -81,7 +81,10 @@ exports.findFailedBackup = async ({github, context, core}, workflow, artifactNam
       ...context.repo, run_id: run.id, per_page: 100
     })).data.artifacts;
     // 再実行で同名の成果物が複数残る場合は、最新の成果物をIDで取得する。
-    const backup = artifacts.filter(artifact => artifact.name === artifactName && !artifact.expired)
+    const backup = artifacts.filter(artifact => !artifact.expired && (
+      artifact.name === artifactName ||
+      (artifact.name.startsWith(`${artifactName}-`) && /^\d+$/.test(artifact.name.slice(artifactName.length + 1)))
+    ))
       .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at) || b.id - a.id)[0];
     if (backup) {
       core.info(`失敗した本番実行のバックアップを復元します: ${run.html_url}`);

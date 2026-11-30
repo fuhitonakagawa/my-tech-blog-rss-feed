@@ -239,7 +239,7 @@ it('失敗バックアップは本番だけを選び、PR実行と期限切れ�
       data: {
         artifacts: [
           { id: 8, name: 'acquired-articles', expired: false, created_at: '2026-11-30T15:31:35Z' },
-          { id: 7, name: 'acquired-articles', expired: false, created_at: '2026-11-30T15:44:52Z' },
+          { id: 7, name: 'acquired-articles-2', expired: false, created_at: '2026-11-30T15:44:52Z' },
         ],
       },
     });
