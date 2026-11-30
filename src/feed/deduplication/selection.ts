@@ -20,8 +20,10 @@ const previousOwners = (
   const cutoff = now.getTime() - slackFeedConfig.seenRetentionDays * 86_400_000;
   for (const definition of definitions) {
     const history = state?.feeds[slackSourcePath(sectionFeedUrls(definition.id).rss)];
-    for (const [key, seen] of Object.entries(history?.seen ?? {})) {
-      if (Date.parse(seen.lastSeenAt) < cutoff) continue;
+    const activeKeys = Object.entries(history?.seen ?? {})
+      .filter(([, seen]) => Date.parse(seen.lastSeenAt) >= cutoff)
+      .map(([key]) => key);
+    for (const key of [...activeKeys, ...(history?.pending ?? []).map((item) => item.key)]) {
       if (owners.has(key)) throw new Error('重複除外フィードの配信履歴に二重所属があります');
       owners.set(key, definition.id);
     }

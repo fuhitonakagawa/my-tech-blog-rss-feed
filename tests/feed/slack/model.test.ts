@@ -14,8 +14,8 @@ const article = (url: string, date = '2026-09-29T06:00:00.000Z') => ({
   summary: '内容',
   date_published: date,
 });
-const source = (items: ReturnType<typeof article>[]): SlackSource => ({
-  rssUrl,
+const source = (items: ReturnType<typeof article>[], url = rssUrl): SlackSource => ({
+  rssUrl: url,
   rssPath: 'translated-feeds/ai-jp/feeds/rss.xml',
   json: JSON.stringify({ title: 'AI', home_page_url: `${constants.siteUrl}rss/ai-jp/`, items }),
 });
@@ -176,25 +176,52 @@ describe('Slack用の初回掲載日時', () => {
   });
 });
 
-it('Qiita dedupのRSSはUTF-8の容量上限内に最新記事を残し、通知履歴を保持する', async () => {
-  const qiitaUrl = `${constants.siteUrl}rss/qiita-dedup/feeds/rss.xml`;
-  const entries = Array.from({ length: 12 }, (_, i) => ({
+const qiitaUrl = `${constants.siteUrl}rss/qiita-dedup/feeds/rss.xml`;
+
+it('Qiita dedupは特大の記事の表示情報を縮め、同じ回の正常記事も掲載する', async () => {
+  const big = {
+    ...article('https://qiita.com/example/items/large'),
+    tags: Array.from({ length: 800 }, (_, i) => `${i}${'大'.repeat(1990)}`),
+  };
+  const normal = article('https://qiita.com/example/items/normal');
+  const first = updateSlackFeed(source([normal], qiitaUrl), undefined, new Date('2026-09-29T07:00:00Z'));
+  const next = updateSlackFeed(source([big], qiitaUrl), first, new Date('2026-09-29T08:00:00Z'));
+  const xml = buildSlackRss(qiitaUrl, next);
+  expect(Buffer.byteLength(xml)).toBeLessThanOrEqual(slackFeedConfig.qiitaDedupMaxRssBytes);
+  const parsed = await new Parser().parseString(xml);
+  expect(parsed.items.map(({ link, guid }) => [link, guid])).toEqual([
+    [big.url, big.id],
+    [normal.url, normal.id],
+  ]);
+  expect(next.items[0].tags).toEqual(big.tags);
+  expect(parsed.items[1].isoDate).toBe(first.items[0].firstSeenAt);
+});
+
+it('Qiita dedupは上限を超えた新着を履歴から復元し、次回の日時で初めて掲載する', async () => {
+  const entries = Array.from({ length: 80 }, (_, i) => ({
     ...article(`https://qiita.com/example/items/${i}`),
-    summary: '記事の本文😀'.repeat(10_000),
+    summary: '日本語'.repeat(3500),
   }));
-  const older = updateSlackFeed(source(entries.slice(0, -1)), undefined, new Date('2026-09-29T07:00:00Z'));
-  const history = updateSlackFeed(source(entries), older, new Date('2026-09-29T08:00:00Z'));
-  const fullXml = buildSlackRss(rssUrl, history);
-  const qiitaXml = buildSlackRss(qiitaUrl, history);
-  expect(Buffer.byteLength(fullXml)).toBeGreaterThan(slackFeedConfig.qiitaDedupMaxRssBytes);
-  expect(Buffer.byteLength(qiitaXml)).toBeLessThanOrEqual(slackFeedConfig.qiitaDedupMaxRssBytes);
-  const parsed = await new Parser().parseString(qiitaXml);
-  expect(parsed.items.length).toBeGreaterThan(1);
-  expect(parsed.items.length).toBeLessThan(entries.length);
-  expect(parsed.items[0].link).toBe(entries.at(-1)?.url);
-  expect(parsed.items.map(({ guid, isoDate }) => [guid, isoDate])).toEqual(
-    history.items.slice(0, parsed.items.length).map(({ guid, firstSeenAt }) => [guid, firstSeenAt]),
-  );
-  expect(history.items).toHaveLength(entries.length);
-  expect(Object.keys(history.seen)).toHaveLength(entries.length);
+  const key = slackSourcePath(qiitaUrl);
+  const firstTime = new Date('2026-09-29T07:00:00Z');
+  const first = updateSlackFeed(source(entries, qiitaUrl), undefined, firstTime);
+  expect(first.pending?.length).toBeGreaterThan(0);
+  expect(first.items.length).toBeGreaterThan(0);
+  expect(first.items.length + (first.pending?.length ?? 0)).toBe(entries.length);
+  const firstXml = buildSlackRss(qiitaUrl, first);
+  expect(Buffer.byteLength(firstXml)).toBeLessThanOrEqual(slackFeedConfig.qiitaDedupMaxRssBytes);
+  const published = await new Parser().parseString(firstXml);
+  expect(published.items.map(({ guid }) => guid)).toEqual(first.items.map(({ guid }) => guid));
+  const restored = parseSlackState(
+    JSON.stringify({ schemaVersion: 1, updatedAt: firstTime.toISOString(), feeds: { [key]: first } }),
+  ).feeds[key];
+  expect(restored.pending).toEqual(first.pending);
+  expect(first.pending?.every(({ key: itemKey }) => !restored.seen[itemKey])).toBe(true);
+  const nextTime = new Date('2026-09-29T08:00:00Z');
+  const next = updateSlackFeed(source([], qiitaUrl), restored, nextTime);
+  const nextXml = await new Parser().parseString(buildSlackRss(qiitaUrl, next));
+  const fresh = nextXml.items.filter(({ isoDate }) => isoDate === nextTime.toISOString());
+  expect(new Set(fresh.map(({ guid }) => guid))).toEqual(new Set(first.pending?.map(({ guid }) => guid)));
+  expect(next.pending).toBeUndefined();
+  expect(next.seen[first.items[0].key]).toEqual(first.seen[first.items[0].key]);
 });

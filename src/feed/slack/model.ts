@@ -7,8 +7,8 @@ import { escapeHtml } from '../../site/_includes/components/html-utils';
 import { normalizeArticleUrl, removeInvalidUnicode } from '../common-util';
 import { boundedFeedText, feedItemLimits, normalizeFeedItemTags } from '../feed-item-policy';
 import { statisticsFeedUrls } from '../statistics/config';
-import { slackFeedConfig, slackSourcePath } from './config';
-import type { SlackArticle, SlackFeedHistory, SlackSource } from './types';
+import { qiitaDedupRssPath, slackFeedConfig, slackSourcePath } from './config';
+import type { PendingSlackArticle, SlackArticle, SlackFeedHistory, SlackSource } from './types';
 
 const DAY_MS = 86_400_000;
 
@@ -28,7 +28,7 @@ const guidIdentity = (item: Pick<SlackArticle, 'url' | 'guid' | 'originalPublish
 
 /** 現在の入力が1つのURLを指すときだけ、同一記事の旧URL履歴を返す。 */
 const urlAliases = (
-  input: Omit<SlackArticle, 'firstSeenAt'>[],
+  input: PendingSlackArticle[],
   retained: SlackArticle[],
   ambiguous: Record<string, string>,
   now: Date,
@@ -84,7 +84,7 @@ const summaryText = (item: Record<string, unknown>, statistics: boolean): string
 /** 生成済みJSONから必要な公開情報だけを読む。 */
 const parseSource = (
   source: SlackSource,
-): { title: string; link: string; language: string; items: Omit<SlackArticle, 'firstSeenAt'>[] } => {
+): { title: string; link: string; language: string; items: PendingSlackArticle[] } => {
   const value: unknown = JSON.parse(source.json);
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Slack用JSON Feedが不正です');
   const feed = value as Record<string, unknown>;
@@ -189,6 +189,8 @@ export const updateSlackFeed = (
     Object.entries(previous?.ambiguousGuids ?? {}).filter(([, date]) => Date.parse(date) >= seenCutoff),
   );
   const aliases = urlAliases(input.items, [...items.values()], ambiguous, now);
+  const bounded = slackSourcePath(source.rssUrl) === qiitaDedupRssPath;
+  const pending = new Map(previous?.pending?.map((item) => [item.key, item]));
   for (const item of input.items) {
     const priorUrls = aliases.get(guidIdentity(item)) ?? [];
     const earliest = priorUrls
@@ -198,6 +200,11 @@ export const updateSlackFeed = (
     const current = seen[item.key];
     const known = earliest && (!current || earliest.firstSeenAt < current.firstSeenAt) ? earliest : current;
     for (const prior of priorUrls) if (prior.key !== item.key) items.delete(prior.key);
+    if (bounded && !known) {
+      pending.set(item.key, item);
+      continue;
+    }
+    pending.delete(item.key);
     const firstSeenAt = known?.firstSeenAt ?? nextDate;
     seen[item.key] = {
       guid: known?.guid ?? item.guid,
@@ -209,19 +216,36 @@ export const updateSlackFeed = (
     if (!known) lastIssuedAt = firstSeenAt;
     items.set(item.key, { ...item, guid: seen[item.key].guid, firstSeenAt });
   }
-  return {
+  const history: SlackFeedHistory = {
     title: input.title,
     language: input.language,
     link: input.link,
     lastIssuedAt,
     seen,
+    items: [],
+  };
+  if (pending.size) {
+    const candidates = [...pending.values()].map((item) => ({ ...item, firstSeenAt: nextDate }));
+    const batch = createSlackRss(source.rssUrl, { ...history, lastIssuedAt: nextDate, items: candidates });
+    const count = boundedItemCount(batch, slackFeedConfig.qiitaDedupMaxRssBytes);
+    if (!count) throw new Error('Qiita dedupの先頭記事がRSS容量上限に収まりません');
+    for (const item of candidates.slice(0, count)) {
+      pending.delete(item.key);
+      seen[item.key] = { guid: item.guid, firstSeenAt: nextDate, lastSeenAt: nextDate };
+      items.set(item.key, item);
+    }
+    history.lastIssuedAt = nextDate;
+  }
+  return {
+    ...history,
+    ...(pending.size ? { pending: [...pending.values()] } : {}),
     ...(Object.keys(ambiguous).length ? { ambiguousGuids: ambiguous } : {}),
     items: [...items.values()].sort((a, b) => b.firstSeenAt.localeCompare(a.firstSeenAt) || a.key.localeCompare(b.key)),
   };
 };
 
 /** XMLのUTF-8容量に収まる、初回掲載順の先頭部分を返す。 */
-const buildBoundedRss = (feed: Feed, maxBytes: number): string => {
+const boundedItemCount = (feed: Feed, maxBytes: number): number => {
   const items = feed.items;
   let low = 0;
   let high = items.length;
@@ -231,13 +255,13 @@ const buildBoundedRss = (feed: Feed, maxBytes: number): string => {
     if (Buffer.byteLength(feed.rss2()) <= maxBytes) low = middle;
     else high = middle - 1;
   }
-  feed.items = items.slice(0, low);
-  return feed.rss2();
+  feed.items = items;
+  return low;
 };
 
 /** 通知日時と元記事の公開日時を区別したRSSを生成する。 */
-export const buildSlackRss = (sourceUrl: string, history: SlackFeedHistory): string => {
-  const sourcePath = slackSourcePath(sourceUrl);
+const createSlackRss = (sourceUrl: string, history: SlackFeedHistory): Feed => {
+  const bounded = slackSourcePath(sourceUrl) === qiitaDedupRssPath;
   const url = sourceUrl;
   const feed = new Feed({
     title: history.title,
@@ -249,7 +273,16 @@ export const buildSlackRss = (sourceUrl: string, history: SlackFeedHistory): str
     feedLinks: { rss: url, atom: url.replace(/rss\.xml$/, 'atom.xml'), json: url.replace(/rss\.xml$/, 'feed.json') },
     updated: new Date(history.lastIssuedAt),
   });
-  for (const item of history.items) {
+  for (const article of history.items) {
+    // 大きな表示情報だけを縮め、記事のリンクとGUIDをRSSに残す。
+    const displayLength =
+      article.summary.length +
+      (article.image?.length ?? 0) +
+      article.tags.reduce((length, tag) => length + tag.length + 32, 0);
+    const item =
+      bounded && displayLength > 16_000
+        ? { ...article, summary: boundedFeedText(article.summary, 1000, true), image: null, tags: [] }
+        : article;
     const originalDate = new Date(item.originalPublishedAt).toLocaleString('ja-JP', {
       timeZone: 'Asia/Tokyo',
       hour12: false,
@@ -272,7 +305,12 @@ export const buildSlackRss = (sourceUrl: string, history: SlackFeedHistory): str
       date: new Date(item.firstSeenAt),
     });
   }
-  return sourcePath === 'rss/qiita-dedup/feeds/rss.xml'
-    ? buildBoundedRss(feed, slackFeedConfig.qiitaDedupMaxRssBytes)
-    : feed.rss2();
+  return feed;
+};
+
+export const buildSlackRss = (sourceUrl: string, history: SlackFeedHistory): string => {
+  const feed = createSlackRss(sourceUrl, history);
+  if (slackSourcePath(sourceUrl) === qiitaDedupRssPath)
+    feed.items = feed.items.slice(0, boundedItemCount(feed, slackFeedConfig.qiitaDedupMaxRssBytes));
+  return feed.rss2();
 };

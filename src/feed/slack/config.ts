@@ -1,5 +1,7 @@
 import constants from '../../common/constants';
 
+export const qiitaDedupRssPath = 'rss/qiita-dedup/feeds/rss.xml';
+
 export const slackFeedConfig = {
   itemRetentionDays: 14,
   seenRetentionDays: 90,

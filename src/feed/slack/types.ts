@@ -18,6 +18,8 @@ export interface SlackArticle {
   firstSeenAt: string;
 }
 
+export type PendingSlackArticle = Omit<SlackArticle, 'firstSeenAt'>;
+
 export interface SeenArticle {
   guid: string;
   firstSeenAt: string;
@@ -31,6 +33,7 @@ export interface SlackFeedHistory {
   lastIssuedAt: string;
   items: SlackArticle[];
   seen: Record<string, SeenArticle>;
+  pending?: PendingSlackArticle[];
   ambiguousGuids?: Record<string, string>;
 }
 

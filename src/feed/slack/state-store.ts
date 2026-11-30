@@ -6,9 +6,9 @@ import constants from '../../common/constants';
 import { isPublishableHttpUrl, isValidImageDataUrl } from '../../common/url-guard';
 import { removeInvalidUnicode } from '../common-util';
 import { feedItemLimits } from '../feed-item-policy';
-import { slackFeedConfig, slackSourcePath } from './config';
+import { qiitaDedupRssPath, slackFeedConfig, slackSourcePath } from './config';
 import { isSlackDate, slackArticleKey } from './model';
-import type { SeenArticle, SlackArticle, SlackFeedHistory, SlackFeedState } from './types';
+import type { PendingSlackArticle, SeenArticle, SlackArticle, SlackFeedHistory, SlackFeedState } from './types';
 
 const compress = promisify(gzip);
 const decompress = promisify(gunzip);
@@ -24,7 +24,7 @@ const validText = (value: unknown, limit: number, multiline = false): value is s
   (multiline ? value.split('\n').map(removeInvalidUnicode).join('\n') : removeInvalidUnicode(value)) === value;
 
 /** 保存した記事の公開情報と初回掲載日時を検証する。 */
-export const parseSlackArticle = (value: unknown): SlackArticle => {
+const parseArticle = (value: unknown): PendingSlackArticle => {
   const item = record(value);
   if (
     typeof item.key !== 'string' ||
@@ -44,8 +44,7 @@ export const parseSlackArticle = (value: unknown): SlackArticle => {
     !(item.creator === null || validText(item.creator, 2000)) ||
     !Array.isArray(item.tags) ||
     !item.tags.every((tag) => validText(tag, feedItemLimits.tagLength)) ||
-    !isSlackDate(item.originalPublishedAt) ||
-    !isSlackDate(item.firstSeenAt)
+    !isSlackDate(item.originalPublishedAt)
   ) {
     throw new Error('Slack配信履歴の記事が不正です');
   }
@@ -59,8 +58,13 @@ export const parseSlackArticle = (value: unknown): SlackArticle => {
     creator: item.creator,
     tags: item.tags,
     originalPublishedAt: item.originalPublishedAt,
-    firstSeenAt: item.firstSeenAt,
   };
+};
+
+export const parseSlackArticle = (value: unknown): SlackArticle => {
+  const item = record(value);
+  if (!isSlackDate(item.firstSeenAt)) throw new Error('Slack配信履歴の記事が不正です');
+  return { ...parseArticle(item), firstSeenAt: item.firstSeenAt };
 };
 
 /** 記事を配信欄から外した後も既知の記事として記録する。 */
@@ -82,7 +86,7 @@ const parseSeen = (value: unknown, updatedAt: string): Record<string, SeenArticl
     }),
   );
 
-const parseHistory = (value: unknown, updatedAt: string): SlackFeedHistory => {
+const parseHistory = (key: string, value: unknown, updatedAt: string): SlackFeedHistory => {
   const feed = record(value);
   if (
     !validText(feed.title, 2000) ||
@@ -98,6 +102,11 @@ const parseHistory = (value: unknown, updatedAt: string): SlackFeedHistory => {
     throw new Error('Slack配信履歴のフィードが不正です');
   const items = feed.items.map(parseSlackArticle);
   const seen = parseSeen(feed.seen, updatedAt);
+  if (feed.pending !== undefined && (key !== qiitaDedupRssPath || !Array.isArray(feed.pending)))
+    throw new Error('Slack配信待ちの記事が不正です');
+  const pending = (feed.pending ?? []).map(parseArticle);
+  if (new Set(pending.map((item) => item.key)).size !== pending.length || pending.some((item) => seen[item.key]))
+    throw new Error('Slack配信待ちの記事が既知記事と不整合です');
   const ambiguousGuids = feed.ambiguousGuids === undefined ? {} : record(feed.ambiguousGuids);
   const ambiguous: Record<string, string> = {};
   for (const [key, date] of Object.entries(ambiguousGuids)) {
@@ -119,6 +128,7 @@ const parseHistory = (value: unknown, updatedAt: string): SlackFeedHistory => {
     lastIssuedAt: feed.lastIssuedAt,
     items,
     seen,
+    ...(pending.length ? { pending } : {}),
     ...(Object.keys(ambiguous).length ? { ambiguousGuids: ambiguous } : {}),
   };
 };
@@ -132,7 +142,7 @@ export const parseSlackState = (json: string): SlackFeedState => {
   const feeds = Object.fromEntries(
     Object.entries(record(value.feeds)).map(([key, feed]) => {
       slackSourcePath(`${constants.siteUrl}${key}`);
-      return [key, parseHistory(feed, updatedAt)];
+      return [key, parseHistory(key, feed, updatedAt)];
     }),
   );
   return { schemaVersion: 1, updatedAt, feeds };
