@@ -1,7 +1,7 @@
 import Parser from 'rss-parser';
 import { describe, expect, it } from 'vitest';
 import constants from '../../../src/common/constants';
-import { slackSourcePath } from '../../../src/feed/slack/config';
+import { slackFeedConfig, slackSourcePath } from '../../../src/feed/slack/config';
 import { buildSlackRss, slackArticleKey, updateSlackFeed } from '../../../src/feed/slack/model';
 import { parseSlackState } from '../../../src/feed/slack/state-store';
 import type { SlackSource } from '../../../src/feed/slack/types';
@@ -174,4 +174,27 @@ describe('Slack用の初回掲載日時', () => {
     expect(() => slackSourcePath('https://example.com/rss.xml')).toThrow();
     expect(() => slackSourcePath(`${constants.siteUrl}../rss.xml`)).toThrow();
   });
+});
+
+it('Qiita dedupのRSSはUTF-8の容量上限内に最新記事を残し、通知履歴を保持する', async () => {
+  const qiitaUrl = `${constants.siteUrl}rss/qiita-dedup/feeds/rss.xml`;
+  const entries = Array.from({ length: 12 }, (_, i) => ({
+    ...article(`https://qiita.com/example/items/${i}`),
+    summary: '記事の本文😀'.repeat(10_000),
+  }));
+  const older = updateSlackFeed(source(entries.slice(0, -1)), undefined, new Date('2026-09-29T07:00:00Z'));
+  const history = updateSlackFeed(source(entries), older, new Date('2026-09-29T08:00:00Z'));
+  const fullXml = buildSlackRss(rssUrl, history);
+  const qiitaXml = buildSlackRss(qiitaUrl, history);
+  expect(Buffer.byteLength(fullXml)).toBeGreaterThan(slackFeedConfig.qiitaDedupMaxRssBytes);
+  expect(Buffer.byteLength(qiitaXml)).toBeLessThanOrEqual(slackFeedConfig.qiitaDedupMaxRssBytes);
+  const parsed = await new Parser().parseString(qiitaXml);
+  expect(parsed.items.length).toBeGreaterThan(1);
+  expect(parsed.items.length).toBeLessThan(entries.length);
+  expect(parsed.items[0].link).toBe(entries.at(-1)?.url);
+  expect(parsed.items.map(({ guid, isoDate }) => [guid, isoDate])).toEqual(
+    history.items.slice(0, parsed.items.length).map(({ guid, firstSeenAt }) => [guid, firstSeenAt]),
+  );
+  expect(history.items).toHaveLength(entries.length);
+  expect(Object.keys(history.seen)).toHaveLength(entries.length);
 });

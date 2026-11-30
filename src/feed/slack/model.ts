@@ -220,9 +220,24 @@ export const updateSlackFeed = (
   };
 };
 
+/** XMLのUTF-8容量に収まる、初回掲載順の先頭部分を返す。 */
+const buildBoundedRss = (feed: Feed, maxBytes: number): string => {
+  const items = feed.items;
+  let low = 0;
+  let high = items.length;
+  while (low < high) {
+    const middle = Math.ceil((low + high) / 2);
+    feed.items = items.slice(0, middle);
+    if (Buffer.byteLength(feed.rss2()) <= maxBytes) low = middle;
+    else high = middle - 1;
+  }
+  feed.items = items.slice(0, low);
+  return feed.rss2();
+};
+
 /** 通知日時と元記事の公開日時を区別したRSSを生成する。 */
 export const buildSlackRss = (sourceUrl: string, history: SlackFeedHistory): string => {
-  slackSourcePath(sourceUrl);
+  const sourcePath = slackSourcePath(sourceUrl);
   const url = sourceUrl;
   const feed = new Feed({
     title: history.title,
@@ -257,5 +272,7 @@ export const buildSlackRss = (sourceUrl: string, history: SlackFeedHistory): str
       date: new Date(item.firstSeenAt),
     });
   }
-  return feed.rss2();
+  return sourcePath === 'rss/qiita-dedup/feeds/rss.xml'
+    ? buildBoundedRss(feed, slackFeedConfig.qiitaDedupMaxRssBytes)
+    : feed.rss2();
 };
