@@ -20,7 +20,7 @@ jobs:
   build:
     name: Build Site
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 50
     outputs:
       acquisition_saved: ${{ steps.acquisition_artifact.outcome == 'success' }}
     permissions:
@@ -77,6 +77,8 @@ jobs:
         id: generate_feeds
       - run: npm run site-prepare
       - run: npm run site-build
+        # サイト生成の上限を分け、失敗時も取得済み記事とキャッシュの保存時間を確保する。
+        timeout-minutes: 35
       - name: Prepare acquired article backup
         if: ${{ always() && steps.restore_acquisition.outcome == 'success' && steps.generate_feeds.outcome != 'skipped' }}
         env:
