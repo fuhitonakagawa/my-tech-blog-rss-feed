@@ -118,7 +118,8 @@ jobs:
   generate:
     name: Generate feed and site
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # 本番と同じサイト生成の上限を使い、取得・セットアップの時間も確保する。
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -135,4 +136,5 @@ jobs:
       - run: npm run feed-generate
       - run: npm run site-prepare
       - run: npm run site-build
+        timeout-minutes: 35
       - uses: ./.github/actions/save-feed-cache
