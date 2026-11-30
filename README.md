@@ -673,6 +673,8 @@ npm audit --audit-level=moderate
 
 [更新ワークフロー（`generate-feed.yml`）](.github/workflows/generate-feed.yml) は、`main`へのpush、手動実行、定期スケジュールで起動します。定期スケジュールは`0 * * * *`で、曜日・時間帯を問わず毎時0分に起動する1日24回の設定です。UTC指定で、日本時間でも毎時0分に相当します。通常・翻訳・重複除外フィードと日次統計を同じ実行で生成します。実際の起動・公開時刻には遅延があり得ます。
 
+本番ビルドの上限は50分、そのうちサイト生成ステップの上限は35分です。サイト生成が失敗した場合も、公開前に取得した記事とキャッシュの保存を試みます。
+
 buildジョブは`contents: read`と翻訳用の`id-token: write`でサイトを生成し、成果物をdeployジョブへ渡します。deployジョブが`gh-pages`へ配信内容を保存し、GitHub Pagesの公開処理へつながります。フォーク先でも、GitHub Pagesの公開元を`gh-pages`のルートに設定します。
 
 [翻訳環境のセットアップ（`.github/actions/setup-translation/action.yml`）](.github/actions/setup-translation/action.yml) がPython・uv・選択された翻訳機を準備します。Argosではモデルを検証し、AWSでは公開ジョブだけがOIDC短期セッションを取得します。モデルキャッシュはOS、モデル定義、Python設定、Pythonロックファイルをキーとして分離します。セットアップが失敗した場合は警告を出し、フィード生成は原文へのフォールバックで継続します。
