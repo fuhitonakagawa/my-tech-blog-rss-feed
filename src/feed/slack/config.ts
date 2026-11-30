@@ -3,6 +3,7 @@ import constants from '../../common/constants';
 export const slackFeedConfig = {
   itemRetentionDays: 14,
   seenRetentionDays: 90,
+  qiitaDedupMaxRssBytes: 4 * 1024 * 1024,
   maxStateBytes: 64 * 1024 * 1024,
   maxDecodedStateBytes: 256 * 1024 * 1024,
 };
