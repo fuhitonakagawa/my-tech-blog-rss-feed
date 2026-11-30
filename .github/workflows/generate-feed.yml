@@ -108,6 +108,7 @@ jobs:
           name: site
           path: ./public
           retention-days: 1
+          if-no-files-found: error
 
   save-acquisition:
     name: Save acquired articles
