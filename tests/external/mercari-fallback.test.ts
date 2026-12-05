@@ -3,7 +3,7 @@ import { fetchMercariFallback } from '../../src/feed/mercari-fallback';
 import { SourceRequestQueue } from '../../src/feed/source-request';
 import { providerCheck } from './provider-check';
 
-it('メルカリ公式一覧から記事URLと日本時間の公開日時を取得できる', async (context) => {
+it('メルカリ公式一覧から記事URLと日本時間の公開日または公開時刻を取得できる', async (context) => {
   const feed = await providerCheck('https://engineering.mercari.com/blog/', context, () =>
     fetchMercariFallback(new SourceRequestQueue()),
   );
