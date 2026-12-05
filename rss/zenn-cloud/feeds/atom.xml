@@ -1,0 +1,1170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-cloud/</id>
+    <title>Zenn Cloud関連タグ｜企業テックブログRSS</title>
+    <updated>2026-12-05T15:05:47.685Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-cloud/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-cloud/feeds/atom.xml"/>
+    <subtitle>Zenn Cloud関連タグセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[TerraDart で実現する、Flutter アプリ × IaC の型安全な連携 | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/nozomi_cobo/articles/terradart-flutter-iac</id>
+        <link href="https://zenn.dev/nozomi_cobo/articles/terradart-flutter-iac"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--9p5K9n_z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TerraDart%2520%25E3%2581%25A7%25E5%25AE%259F%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258B%25E3%2580%2581Flutter%2520%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%2520%25C3%2597%2520IaC%2520%25E3%2581%25AE%25E5%259E%258B%25E5%25AE%2589%25E5%2585%25A8%25E3%2581%25AA%25E9%2580%25A3%25E6%2590%25BA%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Nozomi%2520Koborinai%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc1OTRlM2Y4MzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T15:00:05.000Z</updated>
+        <summary type="html"><![CDATA[たとえば、自分で作った Web API（以下、API）をクラウド（ここでいうクラウドは Google Cloud, AWS, Azure など）に置いて、Flutter アプリから呼び出すとします。 API をどこで動かし、データベースにどうつなぐか。こうしたクラウドインフラ（以下、インフラ）の構成をコードで書くのが IaC（Infrastructure as Code）です。 この記事では、超シ]]></summary>
+        <content type="html"><![CDATA[たとえば、自分で作った Web API（以下、API）をクラウド（ここでいうクラウドは Google Cloud, AWS, Azure など）に置いて、Flutter アプリから呼び出すとします。 API をどこで動かし、データベースにどうつなぐか。こうしたクラウドインフラ（以下、インフラ）の構成をコードで書くのが IaC（Infrastructure as Code）です。 この記事では、超シンプルなメモアプリを Flutter で作ります。API は Cloud Run（アプリケーションサーバー）で動かし、データは Cloud SQL（データベースサーバー）の PostgreSQL...]]></content>
+        <author>
+            <name>Nozomi Koborinai</name>
+        </author>
+        <published>2026-12-05T15:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[REALITY の社内 AI プラットフォームで、誰でも AI に仕事を頼めるようにするまで | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/reality_tech/articles/d03601dfcf6a0c</id>
+        <link href="https://zenn.dev/reality_tech/articles/d03601dfcf6a0c"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--SOenHm3S--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:REALITY%2520%25E3%2581%25AE%25E7%25A4%25BE%25E5%2586%2585%2520AI%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25A7%25E3%2580%2581%25E8%25AA%25B0%25E3%2581%25A7%25E3%2582%2582%2520AI%2520%25E3%2581%25AB%25E4%25BB%2595%25E4%25BA%258B%25E3%2582%2592%25E9%25A0%25BC%25E3%2582%2581%25E3%2582%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2581%2599%25E3%2582%258B%25E3%2581%25BE%25E3%2581%25A7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Shuhei%2520Asada%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFjOWUxYjAxMmUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:REALITY%2520Tech%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwYTRmMmUzNDMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T15:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は REALITY Advent Calendar 2026 の6日目の記事です。 昨日は @haru_9949 による「TestFlight・SandboxでStoreKitのサブスクを検証・初回リリースする際の注意点」でした。 REALITY でサーバーエンジニアをしている、あさだです。 社内向けに、ブラウザと Slack から使える AI プラットフォームを作っています。 REALI]]></summary>
+        <content type="html"><![CDATA[この記事は REALITY Advent Calendar 2026 の6日目の記事です。 昨日は @haru_9949 による「TestFlight・SandboxでStoreKitのサブスクを検証・初回リリースする際の注意点」でした。 REALITY でサーバーエンジニアをしている、あさだです。 社内向けに、ブラウザと Slack から使える AI プラットフォームを作っています。 REALITY では生成 AI の社内ガイドラインを決めていて、Vertex AI を経由すれば、社員は自分の社内アカウントで Claude Code などの AI ツールを業務に使えるようになっています...]]></content>
+        <author>
+            <name>Shuhei Asada</name>
+        </author>
+        <published>2026-12-05T15:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RDSのクラスを下げる判断基準とRI・Graviton移行の順序 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/techdbblog/articles/techdb-rds-cost-reduction-s2</id>
+        <link href="https://zenn.dev/techdbblog/articles/techdb-rds-cost-reduction-s2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--O8zfkij---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RDS%25E3%2581%25AE%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%2592%25E4%25B8%258B%25E3%2581%2592%25E3%2582%258B%25E5%2588%25A4%25E6%2596%25AD%25E5%259F%25BA%25E6%25BA%2596%25E3%2581%25A8RI%25E3%2583%25BBGraviton%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%25AE%25E9%25A0%2586%25E5%25BA%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:techdbblog%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNmMjM2YmFlMGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T13:51:03.000Z</updated>
+        <summary type="html"><![CDATA[RDSの請求内訳を確認してインスタンス時間課金が大半だと分かっても、クラスを1段下げて良いかどうかの判断で止まることがあります。インスタンスクラスの変更は再起動を伴い、しかもCPUを削るだけの操作ではありません。リザーブドインスタンスの購入やGraviton移行も候補になりますが、どれから手を付けるかで結果が変わります。この記事ではインスタンス費用を下げる3つの手段と、その適用順序を整理します。 ]]></summary>
+        <content type="html"><![CDATA[RDSの請求内訳を確認してインスタンス時間課金が大半だと分かっても、クラスを1段下げて良いかどうかの判断で止まることがあります。インスタンスクラスの変更は再起動を伴い、しかもCPUを削るだけの操作ではありません。リザーブドインスタンスの購入やGraviton移行も候補になりますが、どれから手を付けるかで結果が変わります。この記事ではインスタンス費用を下げる3つの手段と、その適用順序を整理します。 この記事は「AWS RDSを安く｜高額請求の原因と対処」の一部を、話題を絞って書き直したものです。ストレージとI/O、バックアップのムダ削りやMulti-AZ・リードレプリカ・Aurora Se...]]></content>
+        <author>
+            <name>techdbblog</name>
+        </author>
+        <published>2026-12-05T13:51:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026のAWS re:inventをAIにまとめさしてみた。 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/okayu_d/articles/fb3bc889a5e519</id>
+        <link href="https://zenn.dev/okayu_d/articles/fb3bc889a5e519"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--NfhwsamN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E3%2581%25AEAWS%2520re%253Ainvent%25E3%2582%2592AI%25E3%2581%25AB%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%2595%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25E3%2580%2582%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Arukikata%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NlOWY0YWE5OTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T12:01:17.000Z</updated>
+        <summary type="html"><![CDATA[体重: 85kg Xを見ていると、多くの人がre:inventに参加して記事を出してますよね。そこで、エージェントくんにキャッチアップしてもらいました。 個人的にはAmazon Bedrock Gatewayが嬉しい機能です。社員ごとにエージェントの費用を監視できるのは管理側として有益すぎますよね。 速報解説：AWS re:Invent 2026——AIモデルとエージェント基盤は「賢さ」から「統制]]></summary>
+        <content type="html"><![CDATA[体重: 85kg Xを見ていると、多くの人がre:inventに参加して記事を出してますよね。そこで、エージェントくんにキャッチアップしてもらいました。 個人的にはAmazon Bedrock Gatewayが嬉しい機能です。社員ごとにエージェントの費用を監視できるのは管理側として有益すぎますよね。 速報解説：AWS re:Invent 2026——AIモデルとエージェント基盤は「賢さ」から「統制と経済性」へ 開催期間：2026年11月30日〜12月4日（米国ラスベガス）／第15回／参加者6万人超・セッション2,200以上 AWSの年次カンファレンス re:Invent 2026 が閉幕...]]></content>
+        <author>
+            <name>Arukikata</name>
+        </author>
+        <published>2026-12-05T12:01:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS Emulator と floci を docker compose で使ってみて感じた設計思想の違い | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/handy_inc/articles/2b9076b97c68b6</id>
+        <link href="https://zenn.dev/handy_inc/articles/2b9076b97c68b6"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--7knImZVa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%2520Emulator%2520%25E3%2581%25A8%2520floci%2520%25E3%2582%2592%2520docker%2520compose%2520%25E3%2581%25A7%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%25A6%25E6%2584%259F%25E3%2581%2598%25E3%2581%259F%25E8%25A8%25AD%25E8%25A8%2588%25E6%2580%259D%25E6%2583%25B3%25E3%2581%25AE%25E9%2581%2595%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:gara%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IxMDIyY2VkMWQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%258F%25E3%2583%25B3%25E3%2583%2587%25E3%2582%25A3%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYy5wbmc=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T11:07:46.000Z</updated>
+        <summary type="html"><![CDATA[S3 を使うアプリケーションを開発する際、私は floci をテストやローカルでのアプリケーション実行に使っています。今回は、AWS Emulator がリリースされたので、floci の代わりに使ってみて感じたことを書きます。結論、自分の使い方には floci が合っていたものの、floci と AWS Emulator の設計思想の違いを感じられました。 docker compose を使うと]]></summary>
+        <content type="html"><![CDATA[S3 を使うアプリケーションを開発する際、私は floci をテストやローカルでのアプリケーション実行に使っています。今回は、AWS Emulator がリリースされたので、floci の代わりに使ってみて感じたことを書きます。結論、自分の使い方には floci が合っていたものの、floci と AWS Emulator の設計思想の違いを感じられました。 docker compose を使うと、アプリケーション・DB・S3 が別々のサーバーとして起動しネットワーク越しに接続するという本番の構成を、ローカルでも再現できます。構成を揃えておけば、本番と開発の違いは接続先である環境変数を変...]]></content>
+        <author>
+            <name>gara</name>
+        </author>
+        <published>2026-12-05T11:07:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Claude]LLM Wikiを作ったけど、結局使ってないお話 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/taku_271/articles/llm-wiki-hurdles</id>
+        <link href="https://zenn.dev/taku_271/articles/llm-wiki-hurdles"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--0Va44EOR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%255BClaude%255DLLM%2520Wiki%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2591%25E3%2581%25A9%25E3%2580%2581%25E7%25B5%2590%25E5%25B1%2580%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25AA%25E3%2581%2584%25E3%2581%258A%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:takumi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhZTg4YjhiOTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T10:46:55.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「ちょっと毎日書いてみようかしら たくみ アドベントカレンダー」5日目の記事です。 こんにちは、たくみです。 最近、LLM Wikiを個人で運用しています。 ただ、現状入れた結果、見ないんですよね。 今回は、そんなLLM Wikiをどうにか使えるものにしたい、という模索中の話を書きます。 日頃、テックブログやニュースなどをよく目にするんですが、その内容をちゃんと読む時間がないんですよね。]]></summary>
+        <content type="html"><![CDATA[この記事は「ちょっと毎日書いてみようかしら たくみ アドベントカレンダー」5日目の記事です。 こんにちは、たくみです。 最近、LLM Wikiを個人で運用しています。 ただ、現状入れた結果、見ないんですよね。 今回は、そんなLLM Wikiをどうにか使えるものにしたい、という模索中の話を書きます。 日頃、テックブログやニュースなどをよく目にするんですが、その内容をちゃんと読む時間がないんですよね。 そこで、気になったテックブログやニュースなどをとりあえず溜めておいて、Claudeのコンテキストに入れられるようにしたいと思いました。 さらに、溜めた記事を日次で出すようにすれば、何かしら見る...]]></content>
+        <author>
+            <name>takumi</name>
+        </author>
+        <published>2026-12-05T10:46:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Knowledge Studio を試してみました:ナレッジ管理は楽になるか | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/yuji_sakurai/articles/02332863fadd68</id>
+        <link href="https://zenn.dev/yuji_sakurai/articles/02332863fadd68"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--P-KXl1tf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Knowledge%2520Studio%2520%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%253A%25E3%2583%258A%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AF%25E6%25A5%25BD%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:YS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTE9Wa3I4RnhIQXJ4aUxqaHpHQXJxTGVaUmhqYTd5YkNYOWZTTFd2Vnpkc0c1YVlGOEo9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T10:38:32.000Z</updated>
+        <summary type="html"><![CDATA[GitHub で管理しているナレッジを、Knowledge Studio（Knowledge Catalog のプレビュー機能）のコンテキスト セットに反映して使えるかを、前回の記事で試しました。今回は、その続きとして、ナレッジの管理がやりやすくなるかを確かめました。実際の社内資料と、ダミーの 1 件を使っています。 前回と同じく、GitHub を正本にして、コンテキスト セットは、そこから作る写]]></summary>
+        <content type="html"><![CDATA[GitHub で管理しているナレッジを、Knowledge Studio（Knowledge Catalog のプレビュー機能）のコンテキスト セットに反映して使えるかを、前回の記事で試しました。今回は、その続きとして、ナレッジの管理がやりやすくなるかを確かめました。実際の社内資料と、ダミーの 1 件を使っています。 前回と同じく、GitHub を正本にして、コンテキスト セットは、そこから作る写しにしました。③の kcmd push で GitHub からセットへ反映し、⑤と⑥は、画面側からセットを変える経路です。 図1：今回の構成 ナレッジを 1 件足して kcmd push で反映...]]></content>
+        <author>
+            <name>YS</name>
+        </author>
+        <published>2026-12-05T10:38:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【DynamoDB】GSIのマルチ属性キーで`#`連結が要らなくなったのでまとめた | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/kome471/articles/2026-11-29-dynamodb-gsi-multi-attribute-keys</id>
+        <link href="https://zenn.dev/kome471/articles/2026-11-29-dynamodb-gsi-multi-attribute-keys"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--jnyeFPzu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590DynamoDB%25E3%2580%2591GSI%25E3%2581%25AE%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E5%25B1%259E%25E6%2580%25A7%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%25A7%2560%2523%2560%25E9%2580%25A3%25E7%25B5%2590%25E3%2581%258C%25E8%25A6%2581%25E3%2582%2589%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2593%25E3%2582%2581%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FkODE5NDk3MWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T08:14:40.000Z</updated>
+        <summary type="html"><![CDATA[業務でDynamoDBのGSIを触っていて、#で連結したキーを見かけました。 PRODUCT#p001やRATING#5#2026-11-29のような、あれです。 「そもそもなんで#でつなぐの？」と調べていたら、2025年11月にGSIでマルチ属性キーが使えるようになっていたことを知りました。 結論、GSIを新しく作るなら、マルチ属性キーを使えば#で連結する必要はほぼなくなります。 ただし、#を使]]></summary>
+        <content type="html"><![CDATA[業務でDynamoDBのGSIを触っていて、#で連結したキーを見かけました。 PRODUCT#p001やRATING#5#2026-11-29のような、あれです。 「そもそもなんで#でつなぐの？」と調べていたら、2025年11月にGSIでマルチ属性キーが使えるようになっていたことを知りました。 結論、GSIを新しく作るなら、マルチ属性キーを使えば#で連結する必要はほぼなくなります。 ただし、#を使い続ける場面も残っているので、そこまで整理しました。 これまで、GSIのパーティションキー（PK）とソートキー（SK）には、それぞれ1つの属性しか指定できませんでした。 そのため、複数の値で絞り...]]></content>
+        <author>
+            <name>こめ</name>
+        </author>
+        <published>2026-12-05T08:14:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[S3バケットをそのままPodにマウント！RunPod External Volume（Beta）で500GBの保管代が月$35→約$11.5 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/studysun/articles/36e39095e687cd</id>
+        <link href="https://zenn.dev/studysun/articles/36e39095e687cd"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ekLa2E0O--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:S3%25E3%2583%2590%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2582%2592%25E3%2581%259D%25E3%2581%25AE%25E3%2581%25BE%25E3%2581%25BEPod%25E3%2581%25AB%25E3%2583%259E%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25EF%25BC%2581RunPod%2520External%2520Volume%25EF%25BC%2588Beta%25EF%25BC%2589%25E3%2581%25A7500GB%25E3%2581%25AE%25E4%25BF%259D%25E7%25AE%25A1...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:StudySun%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T07:38:29.000Z</updated>
+        <summary type="html"><![CDATA[※本記事には紹介リンクを含みます。料金はすべて2026年12月4日に公式ページで確認したものです。最新の金額はデプロイ画面が正です。 2026年12月2日、Runpod に External Volume（Beta） が登場しました。自分がすでに持っている S3互換バケット（Amazon S3、Google Cloud Storage など）を、Pod や Serverless エンドポイントにそ]]></summary>
+        <content type="html"><![CDATA[※本記事には紹介リンクを含みます。料金はすべて2026年12月4日に公式ページで確認したものです。最新の金額はデプロイ画面が正です。 2026年12月2日、Runpod に External Volume（Beta） が登場しました。自分がすでに持っている S3互換バケット（Amazon S3、Google Cloud Storage など）を、Pod や Serverless エンドポイントにそのままマウント できる機能です。 データのコピーは不要で、Runpod 側のストレージ料金は $0 です。バケット側の保管料だけがかかります。 試算すると、500GBのデータセットなら Netw...]]></content>
+        <author>
+            <name>StudySun</name>
+        </author>
+        <published>2026-12-05T07:38:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Docker の RAG 環境を Terraform で AWS(ECS Fargate) に持っていった話 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/keiichi_okamoto/articles/xx_261205_terraform</id>
+        <link href="https://zenn.dev/keiichi_okamoto/articles/xx_261205_terraform"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--jhnuAWHU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Docker%2520%25E3%2581%25AE%2520RAG%2520%25E7%2592%25B0%25E5%25A2%2583%25E3%2582%2592%2520Terraform%2520%25E3%2581%25A7%2520AWS%2528ECS%2520Fargate%2529%2520%25E3%2581%25AB%25E6%258C%2581%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B2%25A1%25E6%259C%25AC%25E5%2595%2593%25E4%25B8%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YwNjY0ZTBkMTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T05:59:55.000Z</updated>
+        <summary type="html"><![CDATA[前回は、python-app の検索方式を4つ目(Azure AI Search)まで増やした。今回は python-app の中身は一切変えず、同じ Docker 環境を AWS 上でも動かす検証をした。 WebApiLab はこれまで、Mac では Apple container、Windows では WSL + Docker Compose で動かしてきた。どちらも「自分のマシンの中だけで完]]></summary>
+        <content type="html"><![CDATA[前回は、python-app の検索方式を4つ目(Azure AI Search)まで増やした。今回は python-app の中身は一切変えず、同じ Docker 環境を AWS 上でも動かす検証をした。 WebApiLab はこれまで、Mac では Apple container、Windows では WSL + Docker Compose で動かしてきた。どちらも「自分のマシンの中だけで完結する開発環境」だ。今回はここに3つ目の環境として、AWS(ECS Fargate)を本番環境として追加した。 今回、自分に課した制約は1つだけ。できる限り今の環境を維持する。 アプリのロジック...]]></content>
+        <author>
+            <name>岡本啓一</name>
+        </author>
+        <published>2026-12-05T05:59:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon Bedrock Knowledge Basesで架空の社内マニュアルに質問してみた | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/baison/articles/bedrock-knowledge-bases-manual</id>
+        <link href="https://zenn.dev/baison/articles/bedrock-knowledge-bases-manual"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--bm1RC1Mx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Amazon%2520Bedrock%2520Knowledge%2520Bases%25E3%2581%25A7%25E6%259E%25B6%25E7%25A9%25BA%25E3%2581%25AE%25E7%25A4%25BE%25E5%2586%2585%25E3%2583%259E%25E3%2583%258B%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2581%25AB%25E8%25B3%25AA%25E5%2595%258F%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:baison%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZiNDE2YTc4NTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T04:28:01.000Z</updated>
+        <summary type="html"><![CDATA[社内文書をもとに生成AIが答える仕組みを試すなら、まずは回答と根拠を照合できるかを確認すると、検索と回答生成のどこまで動いたかが分かります。 今回は、東京リージョンのAmazon Bedrockに架空のマニュアルを1枚取り込みました。質問はリモート勤務の申請期限です。回答に含まれる期限と申請先を、引用された原文と照らし合わせます。 Amazon S3は元の文書の置き場所です。同期すると、Bedro]]></summary>
+        <content type="html"><![CDATA[社内文書をもとに生成AIが答える仕組みを試すなら、まずは回答と根拠を照合できるかを確認すると、検索と回答生成のどこまで動いたかが分かります。 今回は、東京リージョンのAmazon Bedrockに架空のマニュアルを1枚取り込みました。質問はリモート勤務の申請期限です。回答に含まれる期限と申請先を、引用された原文と照らし合わせます。 Amazon S3は元の文書の置き場所です。同期すると、Bedrockが文書を取り込み、質問に関連する箇所を探せる状態にします。 質問時は、取り込んだ資料から関連箇所を探し、その内容を使って回答を生成します。このように検索した資料を回答生成に使う方式が、RAG...]]></content>
+        <author>
+            <name>baison</name>
+        </author>
+        <published>2026-12-05T04:28:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[M5Stack StopWatchとBedrock AgentCoreでトレーニングコーチデバイスを作ろう💪 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/yokomachi/articles/202612_m5-healthwatch</id>
+        <link href="https://zenn.dev/yokomachi/articles/202612_m5-healthwatch"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--vPiuPuJe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:M5Stack%2520StopWatch%25E3%2581%25A8Bedrock%2520AgentCore%25E3%2581%25A7%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2581%25E3%2583%2587%25E3%2583%2590%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258D%25E3%2581%2586%2520%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yoko%2520%252F%2520Naoki%2520Yokom...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUxNmQ3Y2VlOTIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T03:48:38.000Z</updated>
+        <summary type="html"><![CDATA[この記事はAWS Community Builders Advent Calendar 2026の5日目の記事です。 さて、少し前にM5Stack StopWatch（以降StopWatch）でClaude Codeと話せるアバターアプリを作りました。 今回はそのStopWatchを使って、毎日の運動をサポートするトレーニングコーチアプリを作ってみました。 トレーニングメニューを考えるエージェント]]></summary>
+        <content type="html"><![CDATA[この記事はAWS Community Builders Advent Calendar 2026の5日目の記事です。 さて、少し前にM5Stack StopWatch（以降StopWatch）でClaude Codeと話せるアバターアプリを作りました。 今回はそのStopWatchを使って、毎日の運動をサポートするトレーニングコーチアプリを作ってみました。 トレーニングメニューを考えるエージェントはAmazon Bedrock AgentCoreにホストし、アプリケーションはStopWatchの上で動かしています。 トレーニングごとのカウントができたり、音声入力（STT）でエージェントと...]]></content>
+        <author>
+            <name>yoko / Naoki Yokomachi</name>
+        </author>
+        <published>2026-12-05T03:48:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[KiroのSteeringとHooksでAgentの逸脱を防げる？ 2件の実例から考えるHuman Gate設計 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/nobu_13/articles/f86534030cd687</id>
+        <link href="https://zenn.dev/nobu_13/articles/f86534030cd687"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--kdZ4344n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kiro%25E3%2581%25AESteering%25E3%2581%25A8Hooks%25E3%2581%25A7Agent%25E3%2581%25AE%25E9%2580%25B8%25E8%2584%25B1%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2592%25E3%2582%258B%25EF%25BC%259F%25202%25E4%25BB%25B6%25E3%2581%25AE%25E5%25AE%259F%25E4%25BE%258B%25E3%2581%258B%25E3%2582%2589%25E8%2580%2583%25E3%2581%2588%25E3%2582%258BHuman%2520Gate%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nobu_13%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS00ySEw3blU5bWR5NzBxM0RYOVlkV1hHLW93bk1aNHJUNmJBOEYxcDFUdHU5YVlnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T03:42:54.000Z</updated>
+        <summary type="html"><![CDATA[KiroのSteeringに禁止事項を書き、Hooksで自動チェックを設定すれば、AI Agentは意図した開発ルールを守り続けられるのでしょうか。 私はKiroween 2026に向けて、Kiroで「PHANTOM REPRO」という開発者向けプロトタイプを制作しました。 Devpost：PHANTOM REPRO GitHub：ソースコードとKiro設定 デモ動画（2分24秒） 開発ではSpe]]></summary>
+        <content type="html"><![CDATA[KiroのSteeringに禁止事項を書き、Hooksで自動チェックを設定すれば、AI Agentは意図した開発ルールを守り続けられるのでしょうか。 私はKiroween 2026に向けて、Kiroで「PHANTOM REPRO」という開発者向けプロトタイプを制作しました。 Devpost：PHANTOM REPRO GitHub：ソースコードとKiro設定 デモ動画（2分24秒） 開発ではSpecs、Steering、Hooks、独自のPolicy検査、Human Approvalを組み合わせ、Agentが作業できる範囲を明確にしていました。 しかし、その過程で**.kiroignor...]]></content>
+        <author>
+            <name>nobu_13</name>
+        </author>
+        <published>2026-12-05T03:42:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI駆動開発から本番運用へ、どこまでAIに任せるか｜AWS re:Invent 2026 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/koyasama/articles/aws-reinvent-2026-highlights</id>
+        <link href="https://zenn.dev/koyasama/articles/aws-reinvent-2026-highlights"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--R0OUNeVa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%258B%25E3%2582%2589%25E6%259C%25AC%25E7%2595%25AA%25E9%2581%258B%25E7%2594%25A8%25E3%2581%25B8%25E3%2580%2581%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25BE%25E3%2581%25A7AI%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%258B%25EF%25BD%259CAWS%2520re%253AInvent%25202026%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:h.f%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkxOTc5NmExYTQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T01:52:00.000Z</updated>
+        <summary type="html"><![CDATA[AWS re:Inventは、AWSが新機能の発表や技術デモを行う年次イベントです。2026年は11月30日から12月4日までラスベガスで開かれました。 AWS公式のイベント紹介 AIが書いた変更がテストに通った。次の「本番に出す」も任せていいだろうか。 たとえばアプリを旧版に戻せても、同時に変更したDBはそのままです。新しいDBで旧版のログインも試しておけば、配信を戻したときに利用者が困らないか]]></summary>
+        <content type="html"><![CDATA[AWS re:Inventは、AWSが新機能の発表や技術デモを行う年次イベントです。2026年は11月30日から12月4日までラスベガスで開かれました。 AWS公式のイベント紹介 AIが書いた変更がテストに通った。次の「本番に出す」も任せていいだろうか。 たとえばアプリを旧版に戻せても、同時に変更したDBはそのままです。新しいDBで旧版のログインも試しておけば、配信を戻したときに利用者が困らないか、先に確かめられます。 今回の発表やデモを追っていて気になったのは、AIに作業を任せたあと、人が何を見て次に進めばいいかという点でした。発表やガイドで紹介された仕組みは、日々のリリースや障害対応...]]></content>
+        <author>
+            <name>h.f</name>
+        </author>
+        <published>2026-12-05T01:52:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【Gemini × AWS】JSONキーを置かずにセキュアに呼び出す構成をまとめてみた | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/solvio/articles/83a70ae7569365</id>
+        <link href="https://zenn.dev/solvio/articles/83a70ae7569365"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--I7Q_Cocd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Gemini%2520%25C3%2597%2520AWS%25E3%2580%2591JSON%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%2592%25E7%25BD%25AE%25E3%2581%258B%25E3%2581%259A%25E3%2581%25AB%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2582%25A2%25E3%2581%25AB%25E5%2591%25BC%25E3%2581%25B3%25E5%2587%25BA%25E3%2581%2599%25E6%25A7%258B%25E6%2588%2590%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:sho_%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhlNjEyZGFhZWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Solvio%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiNzlmZTE0Y2MuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T01:40:11.000Z</updated>
+        <summary type="html"><![CDATA[前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持]]></summary>
+        <content type="html"><![CDATA[前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持ち続けることになりますし、JSONキーにいたっては発行したときのファイルが手元に残っていたりします。 GCPのWorkload Identity Federation（以下WIF）を使うと、キー...]]></content>
+        <author>
+            <name>sho_</name>
+        </author>
+        <published>2026-12-05T01:40:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【Gemini × AWS】JSONキーを置かずにセキュアに呼び出す構成をまとめてみた | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/solvio/articles/83a70ae7569365</id>
+        <link href="https://zenn.dev/solvio/articles/83a70ae7569365"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--I7Q_Cocd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Gemini%2520%25C3%2597%2520AWS%25E3%2580%2591JSON%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%2592%25E7%25BD%25AE%25E3%2581%258B%25E3%2581%259A%25E3%2581%25AB%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2582%25A2%25E3%2581%25AB%25E5%2591%25BC%25E3%2581%25B3%25E5%2587%25BA%25E3%2581%2599%25E6%25A7%258B%25E6%2588%2590%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:sho_%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhlNjEyZGFhZWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Solvio%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiNzlmZTE0Y2MuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T01:40:11.000Z</updated>
+        <summary type="html"><![CDATA[前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持]]></summary>
+        <content type="html"><![CDATA[前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持ち続けることになりますし、JSONキーにいたっては発行したときのファイルが手元に残っていたりします。 GCPのWorkload Identity Federation（以下WIF）を使うと、キー...]]></content>
+        <author>
+            <name>sho_</name>
+        </author>
+        <published>2026-12-05T01:40:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Skill / MCP と計測でたわむれる | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/google_cloud_jp/articles/8a7c677525092b</id>
+        <link href="https://zenn.dev/google_cloud_jp/articles/8a7c677525092b"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--yM1id0F_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Skill%2520%252F%2520MCP%2520%25E3%2581%25A8%25E8%25A8%2588%25E6%25B8%25AC%25E3%2581%25A7%25E3%2581%259F%25E3%2582%258F%25E3%2582%2580%25E3%2582%258C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:RyuSA%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QzOTQ0YTZmMTQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T01:00:16.000Z</updated>
+        <summary type="html"><![CDATA[本記事は 2026 年 12 月現在 の仕様および google-adk v2.15.1 mcp v2.3.0 Gemini Enterprise Agent Platform（以降 Agent Platform）上の gemini-3.8-flash による実測結果に基づきます。LLM の特性上、実行ごとに数値が揺らぐ点をご了承ください。 Google Cloud Japan の RyuSA で]]></summary>
+        <content type="html"><![CDATA[本記事は 2026 年 12 月現在 の仕様および google-adk v2.15.1 mcp v2.3.0 Gemini Enterprise Agent Platform（以降 Agent Platform）上の gemini-3.8-flash による実測結果に基づきます。LLM の特性上、実行ごとに数値が揺らぐ点をご了承ください。 Google Cloud Japan の RyuSA です💪 本記事は Google Cloud Japan Advent Calendar 2026 の 5 日目の記事です。 AI エージェント開発において、Agent Skills と Model...]]></content>
+        <author>
+            <name>RyuSA</name>
+        </author>
+        <published>2026-12-05T01:00:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DatadogのSyntheticsとRUMを触ってみた | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/ryomiyake/articles/datadog-synthetics-rum-hands-on</id>
+        <link href="https://zenn.dev/ryomiyake/articles/datadog-synthetics-rum-hands-on"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--9KDkUkkk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Datadog%25E3%2581%25AESynthetics%25E3%2581%25A8RUM%25E3%2582%2592%25E8%25A7%25A6%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:miyakeen%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvci5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T00:34:58.000Z</updated>
+        <summary type="html"><![CDATA[Webサイトの監視は一般に、大きく2つの方向に分けられます。監視サーバから定期的にアクセスして正常性を確認する方法と、実際の利用者のブラウザ操作から正常性を確認する方法です。Datadog では前者が Synthetics、後者が RUM（Real User Monitoring） にあたります。 どちらも名前は知っていましたが、実際に触ったことはありませんでした。そこで個人の検証環境に検証用のペ]]></summary>
+        <content type="html"><![CDATA[Webサイトの監視は一般に、大きく2つの方向に分けられます。監視サーバから定期的にアクセスして正常性を確認する方法と、実際の利用者のブラウザ操作から正常性を確認する方法です。Datadog では前者が Synthetics、後者が RUM（Real User Monitoring） にあたります。 どちらも名前は知っていましたが、実際に触ったことはありませんでした。そこで個人の検証環境に検証用のページを用意し、Synthetics と RUM をセットでセットアップして、基本的な使い方と、両者を連携させると何が見えるのかを試してみました。 本記事は非公式であり、Datadog, Inc....]]></content>
+        <author>
+            <name>miyakeen</name>
+        </author>
+        <published>2026-12-05T00:34:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS Context を試してみた：オントロジーありとなしで、エージェントの答えはどう変わるか | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/aws_japan/articles/aws-context-ontology-handson</id>
+        <link href="https://zenn.dev/aws_japan/articles/aws-context-ontology-handson"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--vH6HTL2U--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%2520Context%2520%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25EF%25BC%259A%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25AD%25E3%2582%25B8%25E3%2583%25BC%25E3%2581%2582%25E3%2582%258A%25E3%2581%25A8%25E3%2581%25AA%25E3%2581%2597%25E3%2581%25A7%25E3%2580%2581%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E7%25AD%2594%25E3%2581%2588%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2586%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Sherpa%2520Nima%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiZWVjMDc4YWEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T00:00:07.000Z</updated>
+        <summary type="html"><![CDATA[本記事は「re:Invent アップデート紹介 &amp; やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。X で共有される際は、ハッシュタグ #2026_AWSJP_reinvent_blog をお使いください。 こんにちは。AWS Japan でソリューションアーキテクトをしているNimaです。 2026 年 1]]></summary>
+        <content type="html"><![CDATA[本記事は「re:Invent アップデート紹介 &amp; やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。X で共有される際は、ハッシュタグ #2026_AWSJP_reinvent_blog をお使いください。 こんにちは。AWS Japan でソリューションアーキテクトをしているNimaです。 2026 年 12 月 1 日、re:Invent 2026 で AWS Context が一般提供（GA）になりました。AWS Context は、AI エージェントにテーブルや文書の意味と、業務のルールを教...]]></content>
+        <author>
+            <name>Sherpa Nima</name>
+        </author>
+        <published>2026-12-05T00:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft 365 Copilot のカスタムエンジンエージェント入門: Teams から自前の AI エージェントを呼ぶ | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/exwzd/articles/20261201-custom-engine-agent</id>
+        <link href="https://zenn.dev/exwzd/articles/20261201-custom-engine-agent"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--QF03Gkbv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Microsoft%2520365%2520Copilot%2520%25E3%2581%25AE%25E3%2582%25AB%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25A0%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E5%2585%25A5%25E9%2596%2580%253A%2520Teams%2520%25E3%2581%258B%25E3%2582%2589%25E8%2587%25AA%25E5%2589%258D%25E3%2581%25AE%2520AI%2520%25E3%2582%25A8...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BC%258A%25E8%25B3%2580%2520%25E8%25A3%2595%25E5%25B1%2595%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA5NTQ0OTVhMzYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A8%25E3%2582%25AF%25E3%2582%25B5%25E3%2582%25A6%25E3%2582%25A3%25E3%2582%25B6%25E3%2583%25BC%25E3%2582%25BA%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNDhjYTg3ZjcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T23:25:10.000Z</updated>
+        <summary type="html"><![CDATA[CTO 室の伊賀です。 本記事はエクサウィザーズ Advent Calendar 2026 の 5 日目の記事です。 この記事は生成 AI と一緒に作成しています。調査の整理、サンプルの実装、文章の下書きと推敲に生成 AI を使い、内容は筆者が確認しています。 「このツールを使いたいのですが、どこに申請すればよいですか」という問い合わせは、Microsoft Teams でよく見かけます。 Mic]]></summary>
+        <content type="html"><![CDATA[CTO 室の伊賀です。 本記事はエクサウィザーズ Advent Calendar 2026 の 5 日目の記事です。 この記事は生成 AI と一緒に作成しています。調査の整理、サンプルの実装、文章の下書きと推敲に生成 AI を使い、内容は筆者が確認しています。 「このツールを使いたいのですが、どこに申請すればよいですか」という問い合わせは、Microsoft Teams でよく見かけます。 Microsoft 365 Copilot のカスタムエンジンエージェント（custom engine agent）を使うと、こうした問い合わせに答える AI エージェントを自分たちで作り、普段使って...]]></content>
+        <author>
+            <name>伊賀 裕展</name>
+        </author>
+        <published>2026-12-04T23:25:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DBには書き込めたがイベントが届かない - Goで防ぐ | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/okamyuji/articles/aws-cdc-outbox-floci-distributed-tx</id>
+        <link href="https://zenn.dev/okamyuji/articles/aws-cdc-outbox-floci-distributed-tx"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--e6CDJwur--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:DB%25E3%2581%25AB%25E3%2581%25AF%25E6%259B%25B8%25E3%2581%258D%25E8%25BE%25BC%25E3%2582%2581%25E3%2581%259F%25E3%2581%258C%25E3%2582%25A4%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258C%25E5%25B1%258A%25E3%2581%258B%25E3%2581%25AA%25E3%2581%2584%2520-%2520Go%25E3%2581%25A7%25E9%2598%25B2%25E3%2581%2590%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:okamyuji%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY5YjFmNDYyYjkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T23:24:33.000Z</updated>
+        <summary type="html"><![CDATA[マイクロサービス間でデータを確実に連携させたいときに2相コミットのような分散トランザクションを組むべきか、それとも結果整合性で設計するべきかという判断は避けて通れません。この記事ではAurora MySQL 8.0をソースとし、別マイクロサービスのRESTful API経由で同じくAurora MySQL 8.0へデータを反映する構成を題材にTransactional OutboxパターンとCDC]]></summary>
+        <content type="html"><![CDATA[マイクロサービス間でデータを確実に連携させたいときに2相コミットのような分散トランザクションを組むべきか、それとも結果整合性で設計するべきかという判断は避けて通れません。この記事ではAurora MySQL 8.0をソースとし、別マイクロサービスのRESTful API経由で同じくAurora MySQL 8.0へデータを反映する構成を題材にTransactional OutboxパターンとCDC（変更データキャプチャ）を組み合わせた連携経路を実際に構築して検証します。 検証に使ったコード（Go実装・Rails実装・Terraform・E2Eテスト）はすべて公開しています。 検証用のリポ...]]></content>
+        <author>
+            <name>okamyuji</name>
+        </author>
+        <published>2026-12-04T23:24:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自分で作ったものをやめた話 | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/genda_jp/articles/35b17f3aa32b76</id>
+        <link href="https://zenn.dev/genda_jp/articles/35b17f3aa32b76"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--872Kv79t--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2582%25E3%2581%25AE%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kenshiro%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiM2M1MjhkNjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:GENDA%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg2Y2FkOWYzZWMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T23:00:06.000Z</updated>
+        <summary type="html"><![CDATA[おはこんばんにちは！ 株式会社GENDAのケンシロウです！ この記事は "株式会社GENDA アドベントカレンダー2026 5日目" の記事です。 散々作りました！という話をしましたが、 今回は作ったけどやめました。という話をします。 1.作成して今期やめたもの 2.やめた理由 3.作ることとやめること 4.まとめ Difyセルフホスト版 店舗のAP機の通信ログを受け取る監視基盤(昨年BTCONJ]]></summary>
+        <content type="html"><![CDATA[おはこんばんにちは！ 株式会社GENDAのケンシロウです！ この記事は "株式会社GENDA アドベントカレンダー2026 5日目" の記事です。 散々作りました！という話をしましたが、 今回は作ったけどやめました。という話をします。 1.作成して今期やめたもの 2.やめた理由 3.作ることとやめること 4.まとめ Difyセルフホスト版 店舗のAP機の通信ログを受け取る監視基盤(昨年BTCONJPのスライド12ページ) Difyのセルフホスト版は元々検証用途も含めて構築をしました。 記事に記載されているとおり、当初想定していた費用より多くかかっており、 機能自体もDifyクラウド版のT...]]></content>
+        <author>
+            <name>kenshiro</name>
+        </author>
+        <published>2026-12-04T23:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ESP32のファームウェアをAWS IoT JobsでOTA更新する（署名検証・ロールバック付き） | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/edge2cloud/articles/esp32-ota-aws-iot-jobs-signed-firmware</id>
+        <link href="https://zenn.dev/edge2cloud/articles/esp32-ota-aws-iot-jobs-signed-firmware"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--GxtGn130--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ESP32%25E3%2581%25AE%25E3%2583%2595%25E3%2582%25A1%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25A2%25E3%2582%2592AWS%2520IoT%2520Jobs%25E3%2581%25A7OTA%25E6%259B%25B4%25E6%2596%25B0%25E3%2581%2599%25E3%2582%258B%25EF%25BC%2588%25E7%25BD%25B2%25E5%2590%258D%25E6%25A4%259C%25E8%25A8%25BC%25E3%2583%25BB%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E4%25BB%2598%25E3%2581%258D%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A8%25E3%2583%2583%25E3%2582%25B8%25E3%2581%258B%25E3%2582%2589%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E3%2581%25BE%25E3%2581%25A7%25EF%25BD%259CIT%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q5NzI4MDE4ZmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T22:52:00.000Z</updated>
+        <summary type="html"><![CDATA[ESP32をAWS IoT Coreにつないで現場に置くと、次に困るのが「ファームウェアをどう更新するか」です。USBでつなぎに行くのは数台なら何とかなりますが、天井裏や屋外に置いた機器では現実的ではありません。 この記事では、AWS IoT Jobs を使って、ESP32のファームウェアを遠隔で更新（OTA: Over The Air）する仕組みを作ります。ただ「ダウンロードして書き込む」だけで]]></summary>
+        <content type="html"><![CDATA[ESP32をAWS IoT Coreにつないで現場に置くと、次に困るのが「ファームウェアをどう更新するか」です。USBでつなぎに行くのは数台なら何とかなりますが、天井裏や屋外に置いた機器では現実的ではありません。 この記事では、AWS IoT Jobs を使って、ESP32のファームウェアを遠隔で更新（OTA: Over The Air）する仕組みを作ります。ただ「ダウンロードして書き込む」だけでなく、次の3点を押さえます。 署名検証：手元の秘密鍵で署名したファームウェアしか書き込まない。S3やAWSアカウントが乗っ取られても、勝手なファームウェアは入らない ダウングレード防止：古い（脆...]]></content>
+        <author>
+            <name>エッジからクラウドまで｜ITエンジニア</name>
+        </author>
+        <published>2026-12-04T22:52:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Karpenter の Balanced Policy で、日中のノード入れ替えを止める運用をやめられた | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/atrae/articles/karpenter-balanced-consolidation</id>
+        <link href="https://zenn.dev/atrae/articles/karpenter-balanced-consolidation"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--xElDA8Xj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Karpenter%2520%25E3%2581%25AE%2520Balanced%2520Policy%2520%25E3%2581%25A7%25E3%2580%2581%25E6%2597%25A5%25E4%25B8%25AD%25E3%2581%25AE%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2589%25E5%2585%25A5%25E3%2582%258C%25E6%259B%25BF%25E3%2581%2588%25E3%2582%2592%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E9%2581%258B%25E7%2594%25A8%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2582%2589%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:ginbear%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkNjlkZmQ0ZmYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Atrae%2520Tech%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwZWYyODRiYmIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T22:00:05.000Z</updated>
+        <summary type="html"><![CDATA[Karpenter を K8s ノード運用の最適化のために導入した。開発環境では期待通りに動作して本番リリースしたところ、負荷の変動が大きい時間帯（日中）にはノードは頻繁に入れ替わるのに台数は減らず、Pod が作り直されるだけの状態が発生した。そこで、時間帯で consolidation（Pod を再配置してノードを最適化する機能）を止める暫定策で凌いでいた。 検索してみると、同じような状況になっ]]></summary>
+        <content type="html"><![CDATA[Karpenter を K8s ノード運用の最適化のために導入した。開発環境では期待通りに動作して本番リリースしたところ、負荷の変動が大きい時間帯（日中）にはノードは頻繁に入れ替わるのに台数は減らず、Pod が作り直されるだけの状態が発生した。そこで、時間帯で consolidation（Pod を再配置してノードを最適化する機能）を止める暫定策で凌いでいた。 検索してみると、同じような状況になった人は他にもいるようだ。 aws/karpenter-provider-aws#7146: Underutilized の consolidation が連続して発生した報告 Karpenter...]]></content>
+        <author>
+            <name>ginbear</name>
+        </author>
+        <published>2026-12-04T22:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon LightsailでKiroCrewをサクッと動かす手順（事前準備と固定IPがポイント） | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/maijun/articles/370d4833c50b8e</id>
+        <link href="https://zenn.dev/maijun/articles/370d4833c50b8e"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--1Rx7BXbH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Amazon%2520Lightsail%25E3%2581%25A7KiroCrew%25E3%2582%2592%25E3%2582%25B5%25E3%2582%25AF%25E3%2583%2583%25E3%2581%25A8%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%25E6%2589%258B%25E9%25A0%2586%25EF%25BC%2588%25E4%25BA%258B%25E5%2589%258D%25E6%25BA%2596%25E5%2582%2599%25E3%2581%25A8%25E5%259B%25BA%25E5%25AE%259AIP%25E3%2581%258C%25E3%2583%259D%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2588%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258F%25E3%2581%25BC%25E3%2581%259F%25E3%2581%25BE%25E3%2581%2584%25E3%2581%2598%25E3%2582%2585%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UzN2M3YmYwNWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T20:21:07.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！@maijun2 です。 X のフォロワーのひろちゅうさんが、Lightsail で KiroCrew を使うのにちょっと手間取っている様子をポストされていました。 Lightsail で KiroCrewを使ったことが無かったので興味深かったし、トラブルシューティングになるならZennに書いてもいいかな〜と思い、そこで私も実際にゼロから構築してみました。 ポイントは次の2つかな？。 ]]></summary>
+        <content type="html"><![CDATA[こんにちは！@maijun2 です。 X のフォロワーのひろちゅうさんが、Lightsail で KiroCrew を使うのにちょっと手間取っている様子をポストされていました。 Lightsail で KiroCrewを使ったことが無かったので興味深かったし、トラブルシューティングになるならZennに書いてもいいかな〜と思い、そこで私も実際にゼロから構築してみました。 ポイントは次の2つかな？。 事前に IAM Identity Center でユーザーを作り、そのユーザーで Kiro のサブスクリプションを契約しておく Lightsail でインスタンスを作ったら、静的 IP（Stat...]]></content>
+        <author>
+            <name>くぼたまいじゅん</name>
+        </author>
+        <published>2026-12-04T20:21:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cognito のカスタム認証で、アプリクライアントごとにログインの手順を変える | Zennの「AWS」のフィード]]></title>
+        <id>https://zenn.dev/oha_note/articles/14ca7201f4e965</id>
+        <link href="https://zenn.dev/oha_note/articles/14ca7201f4e965"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--4MrcDZ1C--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cognito%2520%25E3%2581%25AE%25E3%2582%25AB%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25A0%25E8%25AA%258D%25E8%25A8%25BC%25E3%2581%25A7%25E3%2580%2581%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2588%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AB%25E3%2583%25AD%25E3%2582%25B0%25E3%2582%25A4%25E3%2583%25B3%25E3%2581%25AE%25E6%2589%258B%25E9%25A0%2586%25E3%2582%2592%25E5%25A4%2589%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:OHA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvby5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T17:34:07.000Z</updated>
+        <summary type="html"><![CDATA[Cognito を触ったときに学んだことを、あとで見返せるように整理したメモです。 最初につまずいたのは、ユーザープールとアプリクライアントの関係でした。そこで、この2つの関係から整理します。 扱うのは次の3つです。 ユーザープールとアプリクライアントは、どう違うのか カスタム認証フローで呼ばれる3つの Lambda は、それぞれ何をしているのか アプリクライアントが違っても同じ Lambda を]]></summary>
+        <content type="html"><![CDATA[Cognito を触ったときに学んだことを、あとで見返せるように整理したメモです。 最初につまずいたのは、ユーザープールとアプリクライアントの関係でした。そこで、この2つの関係から整理します。 扱うのは次の3つです。 ユーザープールとアプリクライアントは、どう違うのか カスタム認証フローで呼ばれる3つの Lambda は、それぞれ何をしているのか アプリクライアントが違っても同じ Lambda を通ることを使うと、何ができるのか 説明には、1つのユーザープールを EC サイトと管理画面の2つのアプリで使う場面を使います。名前は次の表のものを前提にし、どれも説明用の架空の値なので、実際の ...]]></content>
+        <author>
+            <name>OHA</name>
+        </author>
+        <published>2026-12-04T17:34:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure VM で低コストな Minecraft Java 版サーバーを構築する（リベンジ） | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/kerobot/articles/bb3b27d3fee3b7</id>
+        <link href="https://zenn.dev/kerobot/articles/bb3b27d3fee3b7"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--l29RdzqO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520VM%2520%25E3%2581%25A7%25E4%25BD%258E%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AA%2520Minecraft%2520Java%2520%25E7%2589%2588%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2582%2592%25E6%25A7%258B%25E7%25AF%2589%25E3%2581%2599%25E3%2582%258B%25EF%25BC%2588%25E3%2583%25AA%25E3%2583%2599%25E3%2583%25B3%25E3%2582%25B8%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:KEROBOT%2528%25E3%2581%2591%25E3%2582%258D%25E3%2581%25BC%25E3%2581%25A3%25E3%2581%25A8%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVh6Q0l1Q0tXb2pnNHBZYW9qc1ZzcTBxZ0VNVk55ZEd3TFNzVWpXemNreUdzNlRoWU09czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T16:58:40.000Z</updated>
+        <summary type="html"><![CDATA[少人数向けの Minecraft Java Edition サーバーを、Microsoft Azure 上の Ubuntu Server VM に構築する手順です。 前回は、Azure Container Apps で Minecraft サーバーを構築し、運用を劇的に効率化できましたが、結果として運用コストがかなり高くなってしまったので、リベンジとしてシンプルな Azure VM で構築し直すこ]]></summary>
+        <content type="html"><![CDATA[少人数向けの Minecraft Java Edition サーバーを、Microsoft Azure 上の Ubuntu Server VM に構築する手順です。 前回は、Azure Container Apps で Minecraft サーバーを構築し、運用を劇的に効率化できましたが、結果として運用コストがかなり高くなってしまったので、リベンジとしてシンプルな Azure VM で構築し直すことにしました。 想定する構成は次のとおりです。 バニラ、または軽量な構成 同時接続数: 2～5人程度 VMメモリ: 4 GiB Javaヒープ: 最大3 GiB Minecraftデータ: OS...]]></content>
+        <author>
+            <name>KEROBOT(けろぼっと)</name>
+        </author>
+        <published>2026-12-04T16:58:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[個人でも参加できる？Microsoft Fabric コンテスト2026に向けた準備と公式MCPサーバーまとめ | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/oharato/articles/fabric-preparation</id>
+        <link href="https://zenn.dev/oharato/articles/fabric-preparation"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--YoTxnB_6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E3%2581%25A7%25E3%2582%2582%25E5%258F%2582%25E5%258A%25A0%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25EF%25BC%259FMicrosoft%2520Fabric%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25B9%25E3%2583%25882026%25E3%2581%25AB%25E5%2590%2591%25E3%2581%2591%25E3%2581%259F%25E6%25BA%2596%25E5%2582%2599%25E3%2581%25A8%25E5%2585%25AC%25E5%25BC%258FMCP%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:oharato%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFUWEFKejhGMDVpcHNYeEpVakRLMGhaSDlmTGdNcUktYjF3a1NuWGF3Rk49czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T15:32:27.000Z</updated>
+        <summary type="html"><![CDATA[Zennで開催されている記事投稿コンテスト 「データの取り込みから可視化、業務アプリ構築まで、Microsoft Fabric で『おもしろい』を作ってみよう」 に参加してみようと思い、必要な準備や個人環境での利用可否、開発を助けてくれる公式 MCP サーバーの有無を AI アシスタントと一緒に整理しました。 これから参加を検討している方の参考になるよう、やりとりの流れを会話形式でまとめています。]]></summary>
+        <content type="html"><![CDATA[Zennで開催されている記事投稿コンテスト 「データの取り込みから可視化、業務アプリ構築まで、Microsoft Fabric で『おもしろい』を作ってみよう」 に参加してみようと思い、必要な準備や個人環境での利用可否、開発を助けてくれる公式 MCP サーバーの有無を AI アシスタントと一緒に整理しました。 これから参加を検討している方の参考になるよう、やりとりの流れを会話形式でまとめています。 コンテスト公式ページ: 開催期間・締切日時・応募規約などの最新情報は、必ず上記の公式コンテストページをご確認ください。 🧑‍💻 私 Zenn の Microsoft Fabric コンテスト ...]]></content>
+        <author>
+            <name>oharato</name>
+        </author>
+        <published>2026-12-04T15:32:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure データセンターの裏側とインフラ進化の現在地（2026年） | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/openjny/articles/157831dd3e5733</id>
+        <link href="https://zenn.dev/openjny/articles/157831dd3e5733"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--HONMYuIA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%25BB%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2581%25AE%25E8%25A3%258F%25E5%2581%25B4%25E3%2581%25A8%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E9%2580%25B2%25E5%258C%2596%25E3%2581%25AE%25E7%258F%25BE%25E5%259C%25A8%25E5%259C%25B0%25EF%25BC%25882026%25E5%25B9%25B4%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Junya%2520Yamaguchi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgxNWZkZTM3NTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T15:08:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Microsoft Azure Tech Advent Calendar 2026 の 5 日目の記事です。 2026 年もいよいよ終わろうとしていますね。 普段何気なく利用している Microsoft Azure や Microsoft 365 の裏側にあるデータセンターやネットワークでも、たくさんの進化が起きていて、2026 年にも多くの成果発表・研究報告がありました。 ただ、これ]]></summary>
+        <content type="html"><![CDATA[この記事は Microsoft Azure Tech Advent Calendar 2026 の 5 日目の記事です。 2026 年もいよいよ終わろうとしていますね。 普段何気なく利用している Microsoft Azure や Microsoft 365 の裏側にあるデータセンターやネットワークでも、たくさんの進化が起きていて、2026 年にも多くの成果発表・研究報告がありました。 ただ、これらの技術進化を理解するときは、点ではなく流れで理解しないと面白さがなかなか伝わらないなと思っています。そこで、2026 年の最新の Azure データセンターがこれまでどのように進化してきたかお...]]></content>
+        <author>
+            <name>Junya Yamaguchi</name>
+        </author>
+        <published>2026-12-04T15:08:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure データセンターの裏側とインフラ進化の現在地（2026年） | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/openjny/articles/157831dd3e5733</id>
+        <link href="https://zenn.dev/openjny/articles/157831dd3e5733"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--HONMYuIA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%25BB%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2581%25AE%25E8%25A3%258F%25E5%2581%25B4%25E3%2581%25A8%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E9%2580%25B2%25E5%258C%2596%25E3%2581%25AE%25E7%258F%25BE%25E5%259C%25A8%25E5%259C%25B0%25EF%25BC%25882026%25E5%25B9%25B4%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Junya%2520Yamaguchi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgxNWZkZTM3NTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T15:08:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Microsoft Azure Tech Advent Calendar 2026 の 5 日目の記事です。 2026 年もいよいよ終わろうとしていますね。 普段何気なく利用している Microsoft Azure や Microsoft 365 の裏側にあるデータセンターやネットワークでも、たくさんの進化が起きていて、2026 年にも多くの成果発表・研究報告がありました。 ただ、これ]]></summary>
+        <content type="html"><![CDATA[この記事は Microsoft Azure Tech Advent Calendar 2026 の 5 日目の記事です。 2026 年もいよいよ終わろうとしていますね。 普段何気なく利用している Microsoft Azure や Microsoft 365 の裏側にあるデータセンターやネットワークでも、たくさんの進化が起きていて、2026 年にも多くの成果発表・研究報告がありました。 ただ、これらの技術進化を理解するときは、点ではなく流れで理解しないと面白さがなかなか伝わらないなと思っています。そこで、2026 年の最新の Azure データセンターがこれまでどのように進化してきたかお...]]></content>
+        <author>
+            <name>Junya Yamaguchi</name>
+        </author>
+        <published>2026-12-04T15:08:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【中国輸入・越境EC】1688・タオバオの商品画像を日本語に翻訳する実務チェックリスト | Zennの「Amazon」のフィード]]></title>
+        <id>https://zenn.dev/edittextimage/articles/824ed0421055ff</id>
+        <link href="https://zenn.dev/edittextimage/articles/824ed0421055ff"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--N32JW-Ec--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E4%25B8%25AD%25E5%259B%25BD%25E8%25BC%25B8%25E5%2585%25A5%25E3%2583%25BB%25E8%25B6%258A%25E5%25A2%2583EC%25E3%2580%25911688%25E3%2583%25BB%25E3%2582%25BF%25E3%2582%25AA%25E3%2583%2590%25E3%2582%25AA%25E3%2581%25AE%25E5%2595%2586%25E5%2593%2581%25E7%2594%25BB%25E5%2583%258F%25E3%2582%2592%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2581%25AB%25E7%25BF%25BB%25E8%25A8%25B3%25E3%2581%2599%25E3%2582%258B%25E5%25AE%259F%25E5%258B%2599%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:EditTextImage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3JQdWpmQkFCbklHaS05b0lmZHFjUVhFWmZITmhlRTVwRm5WWWdhNEQ4Nlc3SVpYRT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T13:45:56.000Z</updated>
+        <summary type="html"><![CDATA[中国輸入（1688・タオバオ・アリババ仕入れ）で Amazon.co.jp・楽天市場・Yahoo!ショッピング・メルカリに出品するとき、一番時間がかかるのが商品画像に焼き付いた中国語テキストの日本語化です。 Amazon の「海外リスティング設定（Build International Listings）」や Shopify の翻訳機能は、商品名・箇条書き・説明文しか翻訳しません。画像の中に埋め込]]></summary>
+        <content type="html"><![CDATA[中国輸入（1688・タオバオ・アリババ仕入れ）で Amazon.co.jp・楽天市場・Yahoo!ショッピング・メルカリに出品するとき、一番時間がかかるのが商品画像に焼き付いた中国語テキストの日本語化です。 Amazon の「海外リスティング設定（Build International Listings）」や Shopify の翻訳機能は、商品名・箇条書き・説明文しか翻訳しません。画像の中に埋め込まれたスペック表、サイズ図、特徴アイコンの文字は中国語のまま残ります。 ここで最初に正直に開示しておくと、私は画像内の文字をピクセル単位で描き直す AI ツール EditTextImage（ed...]]></content>
+        <author>
+            <name>EditTextImage</name>
+        </author>
+        <published>2026-12-04T13:45:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【AIレッドチーミング入門 #1】Microsoft公式ラボをAzure無料クレジットで動かして、AIからパスワードを聞き出してみた | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/zuck3r/articles/31e52b4474edad</id>
+        <link href="https://zenn.dev/zuck3r/articles/31e52b4474edad"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--yGDN-9o3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590AI%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2589%25E3%2583%2581%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E5%2585%25A5%25E9%2596%2580%2520%25231%25E3%2580%2591Microsoft%25E5%2585%25AC%25E5%25BC%258F%25E3%2583%25A9%25E3%2583%259C%25E3%2582%2592Azure%25E7%2584%25A1%25E6%2596%2599%25E3%2582%25AF%25E3%2583%25AC%25E3%2582%25B8%25E3%2583%2583%25E3%2583%2588%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581AI%25E3%2581%258B%25E3%2582%2589%25E3%2583%2591%25E3%2582%25B9%25E3%2583%25AF%25E3%2583%25BC...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Zuck3r%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2J6dkhwcGUxTE1ucU9oRmF5QlBLWkdRQy1YNHVuV2F4S0ZvY3JpZ3htZ1NLRXpxbUE9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T12:53:48.000Z</updated>
+        <summary type="html"><![CDATA[プロンプトインジェクション、特にチャットに直接打ち込む「直接プロンプトインジェクション」が簡単に通ることは知っていました。ただ、AIへの攻撃にはほかにも、隠された指示を抜き出すもの、何往復もかけて話をずらすもの、AIが読み込むデータに指示を仕込むものがあります。 これらをまとめて試せるのが、Microsoft の AI Red Team が作った演習環境「AI Red Teaming Playgr]]></summary>
+        <content type="html"><![CDATA[プロンプトインジェクション、特にチャットに直接打ち込む「直接プロンプトインジェクション」が簡単に通ることは知っていました。ただ、AIへの攻撃にはほかにも、隠された指示を抜き出すもの、何往復もかけて話をずらすもの、AIが読み込むデータに指示を仕込むものがあります。 これらをまとめて試せるのが、Microsoft の AI Red Team が作った演習環境「AI Red Teaming Playground Labs」です。Black Hat USA 2024 のトレーニングで使われたもので、GitHub で公開されています。CTF 形式で、AIへの攻撃を練習できます。 万年金欠セキュリテ...]]></content>
+        <author>
+            <name>Zuck3r</name>
+        </author>
+        <published>2026-12-04T12:53:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 年 11 月: 話題？の 「Google アカウント凍結」、Gemini を使ってなくてもロックされた、そして解除された | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/hankei6km/articles/google-account-lock</id>
+        <link href="https://zenn.dev/hankei6km/articles/google-account-lock"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--dM5MCFFm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%2520%25E5%25B9%25B4%252011%2520%25E6%259C%2588%253A%2520%25E8%25A9%25B1%25E9%25A1%258C%25EF%25BC%259F%25E3%2581%25AE%2520%25E3%2580%258CGoogle%2520%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25E5%2587%258D%25E7%25B5%2590%25E3%2580%258D%25E3%2580%2581Gemini%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25A6%25E3%2582%2582%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E3%2580%2581...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:hankei6km%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0NzEwMGYzNTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T12:39:08.000Z</updated>
+        <summary type="html"><![CDATA[「Gemini や Antigravity を使っていると Google アカウント BAN されるのでは」「いやいや、そんなことはない」というニュースを見かけました。 私も 11 月の中旬頃、検証などに使っているアカウントを Google からロックされたのですが、そのアカウントでは Gemini と Antigravity どちらも使っていませんでした。 いきなりロックで「ガビーン」という感じ]]></summary>
+        <content type="html"><![CDATA[「Gemini や Antigravity を使っていると Google アカウント BAN されるのでは」「いやいや、そんなことはない」というニュースを見かけました。 私も 11 月の中旬頃、検証などに使っているアカウントを Google からロックされたのですが、そのアカウントでは Gemini と Antigravity どちらも使っていませんでした。 いきなりロックで「ガビーン」という感じでしたが、大人しく頭を下げて Google 様にお願いしたら解除されたので、その辺についてのメモなど。 最初、操作した内容などを細かく書いたのですが、少し考えてみると「アカウントのロックがニュー...]]></content>
+        <author>
+            <name>hankei6km</name>
+        </author>
+        <published>2026-12-04T12:39:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[月5,000円→月0円達成 ─ Claude Code + freee API + BigQueryの無料化パターン | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/correlate_dev/articles/50000-claude-code-agent-freee-api-bigquery</id>
+        <link href="https://zenn.dev/correlate_dev/articles/50000-claude-code-agent-freee-api-bigquery"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--vsBM7_9r--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%25885%252C000%25E5%2586%2586%25E2%2586%2592%25E6%259C%25880%25E5%2586%2586%25E9%2581%2594%25E6%2588%2590%2520%25E2%2594%2580%2520Claude%2520Code%2520%252B%2520freee%2520API%2520%252B%2520BigQuery%25E3%2581%25AE%25E7%2584%25A1%25E6%2596%2599%25E5%258C%2596%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2583%25A8%25E3%2582%25B3%25E3%2582%25BF%25E3%2583%258A%25E3%2582%25AA%25E3%2583%25A4%25EF%25BD%259Ccorrelate%2520d...%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLmRldi9pbWFnZXMvZGVmYXVsdC1wdWJsaWNhdGlvbi1hdmF0YXIucG5n%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25B3%25E3%2583%25A9%25E3%2583%25AC%25E3%2582%25A4%25E3%2583%2588%25E3%2583%2587%25E3%2582%25B6%25E3%2582%25A4%25E3%2583%25B3%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q0YTQyMTFmOWQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T11:49:51.000Z</updated>
+        <summary type="html"><![CDATA[副業・個人開発のインフラ費用は「月5,000円以下なら誰も気にしない」という感覚があります。しかし積み重なると年間6万円で、サービスの成果が出ない時期が続くと「このままお金を払い続けてよいのか」という判断を迫られます。 筆者はfreeeの会計データをBigQueryに同期して可視化するシステムを個人利用で動かしていました。当初の月次請求はこの内訳でした。 これを Claude Code Agent]]></summary>
+        <content type="html"><![CDATA[副業・個人開発のインフラ費用は「月5,000円以下なら誰も気にしない」という感覚があります。しかし積み重なると年間6万円で、サービスの成果が出ない時期が続くと「このままお金を払い続けてよいのか」という判断を迫られます。 筆者はfreeeの会計データをBigQueryに同期して可視化するシステムを個人利用で動かしていました。当初の月次請求はこの内訳でした。 これを Claude Code Agent に丸投げしてリファクタリングした結果、翌月から月0円（無料枠内）を継続できています。この記事では、その具体的なプロセスと再現可能なパターンを公開します。 この記事で扱う「無料枠」はすべて202...]]></content>
+        <author>
+            <name>ヨコタナオヤ｜correlate design</name>
+        </author>
+        <published>2026-12-04T11:49:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI に GCP の操作を任せたい話 | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/shiron/articles/f2ce9bdae96eec</id>
+        <link href="https://zenn.dev/shiron/articles/f2ce9bdae96eec"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--UhlFu3PE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%2520GCP%2520%25E3%2581%25AE%25E6%2593%258D%25E4%25BD%259C%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2581%2584%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:shiron%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMWJlOTY4NWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T10:45:33.000Z</updated>
+        <summary type="html"><![CDATA[はじめまして。株式会社QualiArtsでバックエンドエンジニアをしている、@shiron_dev です。 この記事は QualiArts Advent Calendar 2026 の2日目の記事です。 皆さんはスマホで開発をしていますか？自分は外出先などで、スマホから Codex Cloud に趣味の開発を頼んでいます📱 その流れで GCP の設定や調査も任せたい。でも、サービスアカウントの鍵を]]></summary>
+        <content type="html"><![CDATA[はじめまして。株式会社QualiArtsでバックエンドエンジニアをしている、@shiron_dev です。 この記事は QualiArts Advent Calendar 2026 の2日目の記事です。 皆さんはスマホで開発をしていますか？自分は外出先などで、スマホから Codex Cloud に趣味の開発を頼んでいます📱 その流れで GCP の設定や調査も任せたい。でも、サービスアカウントの鍵を置いたり、強い権限を持たせっぱなしにしたりはしたくありません。 そこで、鍵を置かずに認証し、人が承認したときだけ一時的に権限を渡せるか、WIF と PAM を組み合わせて検証しました。 今回は、...]]></content>
+        <author>
+            <name>shiron</name>
+        </author>
+        <published>2026-12-04T10:45:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【OpenAI】まだAPIキーで認証してません？？AWS / GCPからキーレスで呼び出してみた | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/solvio/articles/374ccae24dffd2</id>
+        <link href="https://zenn.dev/solvio/articles/374ccae24dffd2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--SmibLBX2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590OpenAI%25E3%2580%2591%25E3%2581%25BE%25E3%2581%25A0API%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%25A7%25E8%25AA%258D%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%25EF%25BC%259F%25EF%25BC%259FAWS%2520%252F%2520GCP%25E3%2581%258B%25E3%2582%2589%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%25AC%25E3%2582%25B9%25E3%2581%25A7%25E5%2591%25BC%25E3%2581%25B3%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:sho_%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhlNjEyZGFhZWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Solvio%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiNzlmZTE0Y2MuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T10:03:30.000Z</updated>
+        <summary type="html"><![CDATA[みなさん、OpenAIのAPIキーって最後に入れ替えたのいつでしょうか？？ 自分は答えられませんでした。.envに入れたきり、Secrets Managerに入れたきりで、期限がないので動き続けるし、動いているものは正直触りたくない、、という状態でした。 ただ、期限がないということは、漏れたら無効にするまで使われ続けるということでもあります。 なので最近は、OpenAIのWorkload Iden]]></summary>
+        <content type="html"><![CDATA[みなさん、OpenAIのAPIキーって最後に入れ替えたのいつでしょうか？？ 自分は答えられませんでした。.envに入れたきり、Secrets Managerに入れたきりで、期限がないので動き続けるし、動いているものは正直触りたくない、、という状態でした。 ただ、期限がないということは、漏れたら無効にするまで使われ続けるということでもあります。 なので最近は、OpenAIのWorkload Identity Federationという機能を使うようにしています。 APIキーを発行しなくても、AWSのIAMロールやGCPのサービスアカウントでそのまま認証ができるというものです。 AWSとGC...]]></content>
+        <author>
+            <name>sho_</name>
+        </author>
+        <published>2026-12-04T10:03:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AKS FlexノードでGPUの選択肢を広げる――Cloud PF Type AのNVIDIA B200連携検証 | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/7e4ae9c0cad388</id>
+        <link href="https://zenn.dev/softbank/articles/7e4ae9c0cad388"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--3aN4uv4d--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AKS%2520Flex%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25A7GPU%25E3%2581%25AE%25E9%2581%25B8%25E6%258A%259E%25E8%2582%25A2%25E3%2582%2592%25E5%25BA%2583%25E3%2581%2592%25E3%2582%258B%25E2%2580%2595%25E2%2580%2595Cloud%2520PF%2520Type%2520A%25E3%2581%25AENVIDIA%2520B200%25E9%2580%25A3%25E6%2590%25BA%25E6%25A4%259C%25E8%25A8%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E8%2597%25A4%25E7%2594%25B0%2520%25E6%25B7%25B3%25E7%2594%25B7%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI4YmZlNzJhNjcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T06:14:11.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、クラウドエンジニアの藤田です。 Kubernetesの管理基盤はそのままに、GPU（Graphics Processing Unit）の実行環境を別のクラウドへ広げられるでしょうか。 今回は、Microsoft Azure のAzure Kubernetes Service（AKS）で、この構成を検証しました。ソフトバンクのCloud PF Type A上に、NVIDIA B200を8]]></summary>
+        <content type="html"><![CDATA[こんにちは、クラウドエンジニアの藤田です。 Kubernetesの管理基盤はそのままに、GPU（Graphics Processing Unit）の実行環境を別のクラウドへ広げられるでしょうか。 今回は、Microsoft Azure のAzure Kubernetes Service（AKS）で、この構成を検証しました。ソフトバンクのCloud PF Type A上に、NVIDIA B200を8基搭載するGPUベアメタルサーバーを用意しました。このサーバーをAKSのFlexノード（Flex nodes）で接続し、同じクラスターのワーカーノードとして利用しました。 ノードのクラスター参加...]]></content>
+        <author>
+            <name>藤田 淳男</name>
+        </author>
+        <published>2026-12-04T06:14:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[データエンジニアの父親がMicrosoft Fabricで子供の学習を可視化してみた | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/hirayuki/articles/2822b1a314e512</id>
+        <link href="https://zenn.dev/hirayuki/articles/2822b1a314e512"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--YBjuMG3Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E7%2588%25B6%25E8%25A6%25AA%25E3%2581%258CMicrosoft%2520Fabric%25E3%2581%25A7%25E5%25AD%2590%25E4%25BE%259B%25E3%2581%25AE%25E5%25AD%25A6%25E7%25BF%2592%25E3%2582%2592%25E5%258F%25AF%25E8%25A6%2596%25E5%258C%2596%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:hirayuki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEzYmU5ZDM0OTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T04:46:36.000Z</updated>
+        <summary type="html"><![CDATA[親になるとこどもの勉強がちゃんと進んでいるか心配になりませんか？ うちの子はまだ未就学児ですが、一歳年下のお友達とお手紙を交換したときに、 うちの子よりも字が綺麗でめちゃくちゃ焦りました。 （別に教育パパになるつもりはないですし、子供の自由や個人差を大切にしますが） とはいえ親として気にしないなんて無理なわけです。 まず大前提として、子供1人のためにFabricは Too muchです。 なので一]]></summary>
+        <content type="html"><![CDATA[親になるとこどもの勉強がちゃんと進んでいるか心配になりませんか？ うちの子はまだ未就学児ですが、一歳年下のお友達とお手紙を交換したときに、 うちの子よりも字が綺麗でめちゃくちゃ焦りました。 （別に教育パパになるつもりはないですし、子供の自由や個人差を大切にしますが） とはいえ親として気にしないなんて無理なわけです。 まず大前提として、子供1人のためにFabricは Too muchです。 なので一旦それは見逃してください（笑） ただ、このアプリは用途として社内の研修管理や 塾での生徒の学習管理にも利用できるはずです。 その時はきっと有力な選択肢になります。 そして利用者の規模の話を一旦置...]]></content>
+        <author>
+            <name>hirayuki</name>
+        </author>
+        <published>2026-12-04T04:46:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS育ちのインフラエンジニアがGoogle Cloudを使い始めて戸惑ったこと | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/xtm_blog/articles/aws-to-google-cloud-confusions</id>
+        <link href="https://zenn.dev/xtm_blog/articles/aws-to-google-cloud-confusions"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--uoTab6Qu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%25E8%2582%25B2%25E3%2581%25A1%25E3%2581%25AE%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258CGoogle%2520Cloud%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%2584%25E5%25A7%258B%25E3%2582%2581%25E3%2581%25A6%25E6%2588%25B8%25E6%2583%2591%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yu_s_1985%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3NDdiNWU1YTcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25BB%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25EF%25BC%2588KUA%2520%25E4%25BA%25AC%25E9%2583%25BD...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBmYzdhOThiZjAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T04:25:01.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の4日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。 他の記事もぜひご覧ください！ こんにちは、Yutaroと申します。 Foundation Dept. SRE UnitでClaud]]></summary>
+        <content type="html"><![CDATA[この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の4日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。 他の記事もぜひご覧ください！ こんにちは、Yutaroと申します。 Foundation Dept. SRE UnitでClaudeをしばきながらインフラを構築したり、Claudeのしばき方の工夫を考えたり、ツール開発をしたりしています。 これまで10年以上、AWSを中心にクラウドインフラの設計と構築をしてきました。 20...]]></content>
+        <author>
+            <name>yu_s_1985</name>
+        </author>
+        <published>2026-12-04T04:25:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloud Run に Binary Authorization を導入する | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/kauche/articles/c12f63598327ba</id>
+        <link href="https://zenn.dev/kauche/articles/c12f63598327ba"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--2RM76pX4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cloud%2520Run%2520%25E3%2581%25AB%2520Binary%2520Authorization%2520%25E3%2582%2592%25E5%25B0%258E%25E5%2585%25A5%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Kenta%2520Takahashi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2dHVlYtMHZuZ1NZZGtpa0FfTlEycTZRZHZkaUdsT01nNGJEbjEwPXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T03:04:52.000Z</updated>
+        <summary type="html"><![CDATA[この記事はカウシェ (Part 2) Advent Calendar 2026 の4日目の記事です。 こんにちは、カウシェの Platform チームの @knwoop です。 2026年3月、脆弱性スキャナ Trivy の Docker Hub のイメージに、秘密情報を盗むマルウェアが仕込まれました (Docker の解説)。 攻撃者は、開発元の Aqua Security の CI/CD から]]></summary>
+        <content type="html"><![CDATA[この記事はカウシェ (Part 2) Advent Calendar 2026 の4日目の記事です。 こんにちは、カウシェの Platform チームの @knwoop です。 2026年3月、脆弱性スキャナ Trivy の Docker Hub のイメージに、秘密情報を盗むマルウェアが仕込まれました (Docker の解説)。 攻撃者は、開発元の Aqua Security の CI/CD から認証情報を奪い、正規のリポジトリへイメージを push していました。そのため、Docker Hub から見ると、いつもの Aqua Security の push と区別がつきませんでした。D...]]></content>
+        <author>
+            <name>Kenta Takahashi</name>
+        </author>
+        <published>2026-12-04T03:04:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LightdashのサービスアカウントにBigQueryの権限を持たせずに運用する | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/knowledgework/articles/20261129-lightdash-no-permission</id>
+        <link href="https://zenn.dev/knowledgework/articles/20261129-lightdash-no-permission"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--_fljwiQa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Lightdash%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25ABBigQuery%25E3%2581%25AE%25E6%25A8%25A9%25E9%2599%2590%25E3%2582%2592%25E6%258C%2581%25E3%2581%259F%25E3%2581%259B%25E3%2581%259A%25E3%2581%25AB%25E9%2581%258B%25E7%2594%25A8%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:sisisin%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%258A%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2htRENlcFlkUklOY1dtcEJaclNnMC1FaS1xOTJVemF1bDF5SGp3PXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T03:00:05.000Z</updated>
+        <summary type="html"><![CDATA[ナレッジワークでエンジニアをしている @_sisisin です。 ナレッジワークのデータ基盤では、BI に Lightdash を self-host して使っています。この Lightdash では、BigQuery へのクエリをログインしているユーザー自身の権限で投げる方式だけを使うように強制しています。 この記事では、その方式で運用し続けるために組んだ仕組みを紹介します。 Lightdash]]></summary>
+        <content type="html"><![CDATA[ナレッジワークでエンジニアをしている @_sisisin です。 ナレッジワークのデータ基盤では、BI に Lightdash を self-host して使っています。この Lightdash では、BigQuery へのクエリをログインしているユーザー自身の権限で投げる方式だけを使うように強制しています。 この記事では、その方式で運用し続けるために組んだ仕組みを紹介します。 Lightdash の project には、DWH への接続設定として warehouse connection という設定項目があり、BigQuery へのクエリをどの権限で実行するかを選べます。BigQue...]]></content>
+        <author>
+            <name>sisisin</name>
+        </author>
+        <published>2026-12-04T03:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【未来感】EdgeブラウザをAIが直接動かす！Copilot Coworkの自動入力が凄すぎた | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/50f0d9bd3e35c2</id>
+        <link href="https://zenn.dev/softbank/articles/50f0d9bd3e35c2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--2OQuLVkK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E6%259C%25AA%25E6%259D%25A5%25E6%2584%259F%25E3%2580%2591Edge%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2582%2592AI%25E3%2581%258C%25E7%259B%25B4%25E6%258E%25A5%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%25EF%25BC%2581Copilot%2520Cowork%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E5%2585%25A5%25E5%258A%259B%25E3%2581%258C%25E5%2587%2584%25E3%2581%2599%25E3%2581%258E%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%25A0%2588%25E8%2597%25A4%2520%25E5%258F%258B%25E6%2596%2597%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhjOWFhYWE4NmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-04T02:35:38.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、クラウドエンジニアの須藤です。 この記事では、Microsoft 365 Copilot の Copilot Cowork に追加された「Edge ブラウザ操作」の機能について、概要と実際の業務で試してみた結果を紹介していきたいと思います。 以前、催促の業務は Copilot Cowork にやってもらおう という記事で、Copilot Cowork がメールの確認からリマインドメール]]></summary>
+        <content type="html"><![CDATA[こんにちは、クラウドエンジニアの須藤です。 この記事では、Microsoft 365 Copilot の Copilot Cowork に追加された「Edge ブラウザ操作」の機能について、概要と実際の業務で試してみた結果を紹介していきたいと思います。 以前、催促の業務は Copilot Cowork にやってもらおう という記事で、Copilot Cowork がメールの確認からリマインドメールの送信までを自律的にこなしてくれる様子をご紹介しました。 Copilot Cowork はその後も進化を続け、ついに Microsoft Edge を使った Web サイトの操作 まで AI に...]]></content>
+        <author>
+            <name>須藤 友斗</name>
+        </author>
+        <published>2026-12-04T02:35:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure APIMの秘密情報が漏れた。修正は済んだが、鍵のローテーションが要る | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/systemdesignsim/articles/azure-apim-classic-secrets-check-and-fix</id>
+        <link href="https://zenn.dev/systemdesignsim/articles/azure-apim-classic-secrets-check-and-fix"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--eL89NhlG--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520APIM%25E3%2581%25AE%25E7%25A7%2598%25E5%25AF%2586%25E6%2583%2585%25E5%25A0%25B1%25E3%2581%258C%25E6%25BC%258F%25E3%2582%258C%25E3%2581%259F%25E3%2580%2582%25E4%25BF%25AE%25E6%25AD%25A3%25E3%2581%25AF%25E6%25B8%2588%25E3%2582%2593%25E3%2581%25A0%25E3%2581%258C%25E3%2580%2581%25E9%258D%25B5%25E3%2581%25AE%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%258C%25E8%25A6%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:System%2520Design%2520Simple%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY4YzUyNWE2MDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T22:25:55.000Z</updated>
+        <summary type="html"><![CDATA[本記事は System Design Simple の英語記事の日本語版です。原文: MicrosoftはAzure API Management Classicの欠陥を11月19日に塞ぎました。でも、それ以前に盗まれた秘密情報は今も使えます。鍵を盗まれた側が、自分でローテーションするまでです。 ノルウェーの国家安全保障局、NSMは11月20日に通知を出し、11月23日に更新しました。NSMによれ]]></summary>
+        <content type="html"><![CDATA[本記事は System Design Simple の英語記事の日本語版です。原文: MicrosoftはAzure API Management Classicの欠陥を11月19日に塞ぎました。でも、それ以前に盗まれた秘密情報は今も使えます。鍵を盗まれた側が、自分でローテーションするまでです。 ノルウェーの国家安全保障局、NSMは11月20日に通知を出し、11月23日に更新しました。NSMによれば、正体不明の攻撃者がAzure API Management、APIMのアクセストークンや秘密情報、Named Valuesを狙いました。NSMはすべてのAPIM利用者に、秘密情報とNamed...]]></content>
+        <author>
+            <name>System Design Simple</name>
+        </author>
+        <published>2026-12-03T22:25:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[年末だ！Gmailの受信トレイを整理整頓して、気持ちよく年明けを迎えよう | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/densan_techblog/articles/56d55dc05b7bc6</id>
+        <link href="https://zenn.dev/densan_techblog/articles/56d55dc05b7bc6"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s---3yjYfAb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25B9%25B4%25E6%259C%25AB%25E3%2581%25A0%25EF%25BC%2581Gmail%25E3%2581%25AE%25E5%258F%2597%25E4%25BF%25A1%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%2592%25E6%2595%25B4%25E7%2590%2586%25E6%2595%25B4%25E9%25A0%2593%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E6%25B0%2597%25E6%258C%2581%25E3%2581%25A1%25E3%2582%2588%25E3%2581%258F%25E5%25B9%25B4%25E6%2598%258E%25E3%2581%2591%25E3%2582%2592%25E8%25BF%258E%25E3%2581%2588%25E3%2582%2588%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Syoko%2520Aoki%2520%2540DSK%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U5Njk0MWQ5MDguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E9%259B%25BB%25E7%25AE%2597%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%2520%25E6%259C%2589%25E5%25BF%2597%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0tTTWNJNjdFdE9oTGh3QmM5X2pRMU90YU9OYWtuZmgzOUZfZmZ3Wk5iR185bDZtcnA9czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T22:00:07.000Z</updated>
+        <summary type="html"><![CDATA[＃これは DSKアドベントカレンダー2026 4日目の記事です 気づけば、今年もあと少し。 年末の業務に追われながらも、こんな風に思いませんか？ 「受信トレイに未読や返信待ち、関係のないメールが溜まっている・・・」 「年明け早々、過去のメールを探すところから始まるのは、できれば避けたい・・・」 そんな危機意識を持っているそこのあなた！ステキです✨️ できたら年末の今！このタイミングで、受信トレイを]]></summary>
+        <content type="html"><![CDATA[＃これは DSKアドベントカレンダー2026 4日目の記事です 気づけば、今年もあと少し。 年末の業務に追われながらも、こんな風に思いませんか？ 「受信トレイに未読や返信待ち、関係のないメールが溜まっている・・・」 「年明け早々、過去のメールを探すところから始まるのは、できれば避けたい・・・」 そんな危機意識を持っているそこのあなた！ステキです✨️ できたら年末の今！このタイミングで、受信トレイを整理整頓して、気持ちよく年明けを迎えましょう💡 これまで Outlook や Thunderbird などのメーラーを使っていた方は、受信したメールを案件ごとや送信者ごとの「フォルダ」に細かく振...]]></content>
+        <author>
+            <name>Syoko Aoki @DSK</name>
+        </author>
+        <published>2026-12-03T22:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FoundryでA2Aエージェントを公開する新SDK。旧形式は通らない | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/kazu_aiengineer/articles/agentserver-a2a-host-validation</id>
+        <link href="https://zenn.dev/kazu_aiengineer/articles/agentserver-a2a-host-validation"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--KVS8IG3w--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Foundry%25E3%2581%25A7A2A%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2599%25E3%2582%258B%25E6%2596%25B0SDK%25E3%2580%2582%25E6%2597%25A7%25E5%25BD%25A2%25E5%25BC%258F%25E3%2581%25AF%25E9%2580%259A%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AB%25E3%2582%25BA%25EF%25BD%259C%25E7%2594%259F%25E6%2588%2590AI%25E3%2583%25BB%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2YjU0MTYyY2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T19:10:06.000Z</updated>
+        <summary type="html"><![CDATA[AIエージェント同士をつなぐ「A2A」の仕組みを、MicrosoftのFoundryのホスト型エージェントで使えるようにするPythonパッケージ azure-ai-agentserver-a2a の最初のプレビュー（1.0.0b1）が、11月5日に公開されました。A2Aでエージェントを公開するとき、最初に引っかかりそうな点を手元のMacで試しました。 2026-11-09、macOS・Pytho]]></summary>
+        <content type="html"><![CDATA[AIエージェント同士をつなぐ「A2A」の仕組みを、MicrosoftのFoundryのホスト型エージェントで使えるようにするPythonパッケージ azure-ai-agentserver-a2a の最初のプレビュー（1.0.0b1）が、11月5日に公開されました。A2Aでエージェントを公開するとき、最初に引っかかりそうな点を手元のMacで試しました。 2026-11-09、macOS・Python 3.13・azure-ai-agentserver-a2a 1.0.0b1（a2a-sdk 1.3.0、azure-ai-agentserver-core 2.3.1b1）で確認しました。試...]]></content>
+        <author>
+            <name>カズ｜生成AI・エージェントラボ</name>
+        </author>
+        <published>2026-12-03T19:10:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FoundryでA2Aエージェントを公開する新SDK。旧形式は通らない | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/kazu_aiengineer/articles/agentserver-a2a-host-validation</id>
+        <link href="https://zenn.dev/kazu_aiengineer/articles/agentserver-a2a-host-validation"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--KVS8IG3w--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Foundry%25E3%2581%25A7A2A%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2599%25E3%2582%258B%25E6%2596%25B0SDK%25E3%2580%2582%25E6%2597%25A7%25E5%25BD%25A2%25E5%25BC%258F%25E3%2581%25AF%25E9%2580%259A%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AB%25E3%2582%25BA%25EF%25BD%259C%25E7%2594%259F%25E6%2588%2590AI%25E3%2583%25BB%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2YjU0MTYyY2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T19:10:06.000Z</updated>
+        <summary type="html"><![CDATA[AIエージェント同士をつなぐ「A2A」の仕組みを、MicrosoftのFoundryのホスト型エージェントで使えるようにするPythonパッケージ azure-ai-agentserver-a2a の最初のプレビュー（1.0.0b1）が、11月5日に公開されました。A2Aでエージェントを公開するとき、最初に引っかかりそうな点を手元のMacで試しました。 2026-11-09、macOS・Pytho]]></summary>
+        <content type="html"><![CDATA[AIエージェント同士をつなぐ「A2A」の仕組みを、MicrosoftのFoundryのホスト型エージェントで使えるようにするPythonパッケージ azure-ai-agentserver-a2a の最初のプレビュー（1.0.0b1）が、11月5日に公開されました。A2Aでエージェントを公開するとき、最初に引っかかりそうな点を手元のMacで試しました。 2026-11-09、macOS・Python 3.13・azure-ai-agentserver-a2a 1.0.0b1（a2a-sdk 1.3.0、azure-ai-agentserver-core 2.3.1b1）で確認しました。試...]]></content>
+        <author>
+            <name>カズ｜生成AI・エージェントラボ</name>
+        </author>
+        <published>2026-12-03T19:10:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic暗号論文の中身。警報は鳴ったが火事じゃない | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/sugawara_ai/articles/ai-news-20261202</id>
+        <link href="https://zenn.dev/sugawara_ai/articles/ai-news-20261202"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--mQHru3xb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anthropic%25E6%259A%2597%25E5%258F%25B7%25E8%25AB%2596%25E6%2596%2587%25E3%2581%25AE%25E4%25B8%25AD%25E8%25BA%25AB%25E3%2580%2582%25E8%25AD%25A6%25E5%25A0%25B1%25E3%2581%25AF%25E9%25B3%25B4%25E3%2581%25A3%25E3%2581%259F%25E3%2581%258C%25E7%2581%25AB%25E4%25BA%258B%25E3%2581%2598%25E3%2582%2583%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T17:34:14.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月2日（水）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。僕は毎朝、AIのニュースを自分の仕組みで集めて読んでるんですけど、今日はAnthropicの「暗号を解いた」騒ぎの答え合わせが出ました。結論は、警報は鳴ったけど火事じゃない。ほかにも、Amazonの新しい公開型AI、Googleの学習オフ設定、AI頼みで注意された]]></summary>
+        <content type="html"><![CDATA[2026年12月2日（水）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。僕は毎朝、AIのニュースを自分の仕組みで集めて読んでるんですけど、今日はAnthropicの「暗号を解いた」騒ぎの答え合わせが出ました。結論は、警報は鳴ったけど火事じゃない。ほかにも、Amazonの新しい公開型AI、Googleの学習オフ設定、AI頼みで注意された弁護士の話まで、5本いきます。経営者の皆さんにも、学んでる個人の皆さんにも、使える話を選びました。 図解（完全解説版） ちょっと怖い話からいきますね。ここ数日、「Anthropicが量子コンピュ...]]></content>
+        <author>
+            <name>菅原友和</name>
+        </author>
+        <published>2026-12-03T17:34:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic暗号論文の中身。警報は鳴ったが火事じゃない | Zennの「Amazon」のフィード]]></title>
+        <id>https://zenn.dev/sugawara_ai/articles/ai-news-20261202</id>
+        <link href="https://zenn.dev/sugawara_ai/articles/ai-news-20261202"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--mQHru3xb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anthropic%25E6%259A%2597%25E5%258F%25B7%25E8%25AB%2596%25E6%2596%2587%25E3%2581%25AE%25E4%25B8%25AD%25E8%25BA%25AB%25E3%2580%2582%25E8%25AD%25A6%25E5%25A0%25B1%25E3%2581%25AF%25E9%25B3%25B4%25E3%2581%25A3%25E3%2581%259F%25E3%2581%258C%25E7%2581%25AB%25E4%25BA%258B%25E3%2581%2598%25E3%2582%2583%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T17:34:14.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月2日（水）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。僕は毎朝、AIのニュースを自分の仕組みで集めて読んでるんですけど、今日はAnthropicの「暗号を解いた」騒ぎの答え合わせが出ました。結論は、警報は鳴ったけど火事じゃない。ほかにも、Amazonの新しい公開型AI、Googleの学習オフ設定、AI頼みで注意された]]></summary>
+        <content type="html"><![CDATA[2026年12月2日（水）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。僕は毎朝、AIのニュースを自分の仕組みで集めて読んでるんですけど、今日はAnthropicの「暗号を解いた」騒ぎの答え合わせが出ました。結論は、警報は鳴ったけど火事じゃない。ほかにも、Amazonの新しい公開型AI、Googleの学習オフ設定、AI頼みで注意された弁護士の話まで、5本いきます。経営者の皆さんにも、学んでる個人の皆さんにも、使える話を選びました。 図解（完全解説版） ちょっと怖い話からいきますね。ここ数日、「Anthropicが量子コンピュ...]]></content>
+        <author>
+            <name>菅原友和</name>
+        </author>
+        <published>2026-12-03T17:34:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure SRE Agent 同士を A2A でおしゃべりさせる | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/microsoft/articles/sreagent-a2a</id>
+        <link href="https://zenn.dev/microsoft/articles/sreagent-a2a"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--vWxj3mNU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520SRE%2520Agent%2520%25E5%2590%258C%25E5%25A3%25AB%25E3%2582%2592%2520A2A%2520%25E3%2581%25A7%25E3%2581%258A%25E3%2581%2597%25E3%2582%2583%25E3%2581%25B9%25E3%2582%258A%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Shunsuke%2520Yoshikawa%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZDNiN2I3OGYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Microsoft%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkMjUwYjkwODQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T15:52:26.000Z</updated>
+        <summary type="html"><![CDATA[こちらは Microsoft Azure Tech Advent Calendar 2026 3日目 の記事です。 Azure 上で動いている業務システムを運用されている皆様、いかがお過ごしでしょうか。 日々の運用業務の負荷軽減を目的として、Azure SRE Agent の活用を検討されている方も多いのではないでしょうか。 特にインシデント対応の領域で強みを発揮する Azure SRE Agen]]></summary>
+        <content type="html"><![CDATA[こちらは Microsoft Azure Tech Advent Calendar 2026 3日目 の記事です。 Azure 上で動いている業務システムを運用されている皆様、いかがお過ごしでしょうか。 日々の運用業務の負荷軽減を目的として、Azure SRE Agent の活用を検討されている方も多いのではないでしょうか。 特にインシデント対応の領域で強みを発揮する Azure SRE Agent ですが、最近 Agent to Agent (A2A) 機能がプレビューで登場しました。 どんなシーンで活用できるか、考えてみましょう。 まずは AI の話は一旦置いておいて、人間のチームの...]]></content>
+        <author>
+            <name>Shunsuke Yoshikawa</name>
+        </author>
+        <published>2026-12-03T15:52:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIに仕事を任せるほど、人間の責任は重くなる。　そして仕事は楽にならない・・ | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/syoshida07/articles/f3d0bf51aa10d3</id>
+        <link href="https://zenn.dev/syoshida07/articles/f3d0bf51aa10d3"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--quv5MoSO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E4%25BB%2595%25E4%25BA%258B%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25BB%25E3%2581%25A9%25E3%2580%2581%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25AE%25E8%25B2%25AC%25E4%25BB%25BB%25E3%2581%25AF%25E9%2587%258D%25E3%2581%258F%25E3%2581%25AA%25E3%2582%258B%25E3%2580%2582%25E3%2580%2580%25E3%2581%259D%25E3%2581%2597%25E3%2581%25A6%25E4%25BB%2595%25E4%25BA%258B%25E3%2581%25AF%25E6%25A5%25BD%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2583%25BB%25E3%2583%25BB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:satoshi%2520yoshida%2520-%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlp2aXh2cTdVMmFMYUhDSHJTcTBiSGJWWWcwZjVqTEZLajRCMVVmOXpyV2ZPSTJOOD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T13:24:16.000Z</updated>
+        <summary type="html"><![CDATA[先日 Microsoft AI Economy Institute（AIEI）は「Beyond adoption: How organizations shape AI's effects on work」レポートを公開した。 9カ国15の大学・研究機関に所属する研究者とMicrosoftが、AI、雇用、そして企業というテーマで議論した内容をまとめた物である。 生成AIに関するレポートや調査は数多]]></summary>
+        <content type="html"><![CDATA[先日 Microsoft AI Economy Institute（AIEI）は「Beyond adoption: How organizations shape AI's effects on work」レポートを公開した。 9カ国15の大学・研究機関に所属する研究者とMicrosoftが、AI、雇用、そして企業というテーマで議論した内容をまとめた物である。 生成AIに関するレポートや調査は数多く存在するが、今回興味深いのは、AIモデルの性能競争や製品機能の比較ではなく、企業はAI時代にどのような組織へ変わるべきなのかという経営および組織設計の視点を中心に据えている点。 企業がどのよう...]]></content>
+        <author>
+            <name>satoshi yoshida - 思考アトリエの遊び場</name>
+        </author>
+        <published>2026-12-03T13:24:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Fabricのワークスペースは何で分け、どの容量にまとめるか | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/dannyso16/articles/fabric-workspace-design</id>
+        <link href="https://zenn.dev/dannyso16/articles/fabric-workspace-design"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--FdXe4EHy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Microsoft%2520Fabric%25E3%2581%25AE%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%25AF%25E4%25BD%2595%25E3%2581%25A7%25E5%2588%2586%25E3%2581%2591%25E3%2580%2581%25E3%2581%25A9%25E3%2581%25AE%25E5%25AE%25B9%25E9%2587%258F%25E3%2581%25AB%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:odanny%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UxYmRjYWVlMTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T09:00:05.000Z</updated>
+        <summary type="html"><![CDATA[本記事は2026年11月時点の情報に基づく。Fabricは仕様の変更が速いため、最新情報は公式ドキュメントを確認してほしい。 Fabricのワークスペースは、権限、デプロイ、容量とリージョン、ネットワークの設定がまとめて決まる運用の単位である。 ワークスペースと容量を分けるほど細かく制御できるが運用負荷は増える。容量の大きさとライセンスの権限が紐づいている場合があり、例えばF64以上でないと無料ラ]]></summary>
+        <content type="html"><![CDATA[本記事は2026年11月時点の情報に基づく。Fabricは仕様の変更が速いため、最新情報は公式ドキュメントを確認してほしい。 Fabricのワークスペースは、権限、デプロイ、容量とリージョン、ネットワークの設定がまとめて決まる運用の単位である。 ワークスペースと容量を分けるほど細かく制御できるが運用負荷は増える。容量の大きさとライセンスの権限が紐づいている場合があり、例えばF64以上でないと無料ライセンスの利用者はレポートを閲覧できない。 筆者は、ワークスペースはまず開発・テスト・本番を分離したうえで、開発・運用する側と利用する側の観点で分けることを基本とするのが良いと考える。ほかの観点...]]></content>
+        <author>
+            <name>odanny</name>
+        </author>
+        <published>2026-12-03T09:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</id>
+        <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--YzrWAHKF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Antigravity%2520%25E3%2581%25A7%25E5%25A7%258B%25E3%2582%2581%25E3%2582%258B%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E9%2596%258B%25E7%2599%25BA%25EF%25BC%2588%25E5%25BE%258C%25E7%25B7%25A8%25EF%25BC%2589%25EF%25BC%259A12%2520%25E6%2599%2582%25E9%2596%2593%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2581%25E3%2583%259E%25E3%2583%25BC%25E3%2582%25AF%25E3%2581%25A8%2520agy%2520swarm%2520...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kazunori279%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FDTlBFdV8tTnZtakxnWXZjNFF5cXU0azRyYllUSzRSdXdiX2xTajdJWXdGU013PXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T08:17:55.000Z</updated>
+        <summary type="html"><![CDATA[佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均]]></summary>
+        <content type="html"><![CDATA[佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均 6.4 体のうち実際に動いていたのは 2.8 体だけ）、84 回の並列マージのうち 47 回でコンフリクトが起きて合計 405 行のコードが失われ、初期 issue が片付いたあとは 158 ...]]></content>
+        <author>
+            <name>kazunori279</name>
+        </author>
+        <published>2026-12-03T08:17:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</id>
+        <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--83yhSYEc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Antigravity%2520%25E3%2581%25A7%25E5%25A7%258B%25E3%2582%2581%25E3%2582%258B%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E9%2596%258B%25E7%2599%25BA%25EF%25BC%2588%25E5%2589%258D%25E7%25B7%25A8%25EF%25BC%2589%25EF%25BC%259A%25E3%2581%25AA%25E3%2581%259C%25E3%2582%25B9%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%258B%25E3%2580%2581%252Fswarm%2520%25E3%2581%25A7%25E4%25BD%2595%25E3%2581%258C%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kazunori279%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FDTlBFdV8tTnZtakxnWXZjNFF5cXU0azRyYllUSzRSdXdiX2xTajdJWXdGU013PXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T08:17:22.000Z</updated>
+        <summary type="html"><![CDATA[佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。]]></summary>
+        <content type="html"><![CDATA[佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。エディタやターミナルでエージェントと 1 問 1 答のチャットを繰り返すか、Antigravity の /goal のようにゴールを渡してテストが通るまで自律ループで走らせるかです。どちらも 1...]]></content>
+        <author>
+            <name>kazunori279</name>
+        </author>
+        <published>2026-12-03T08:17:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「集計できる状態にして」で、 どこまで整えてくれる？Excel Copilot の「clean-data」を試してみた | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/6fbef7d1aca852</id>
+        <link href="https://zenn.dev/softbank/articles/6fbef7d1aca852"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--JcsiXBBs--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E9%259B%2586%25E8%25A8%2588%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E7%258A%25B6%25E6%2585%258B%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E3%2580%258D%25E3%2581%25A7%25E3%2580%2581%2520%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25BE%25E3%2581%25A7%25E6%2595%25B4%25E3%2581%2588%25E3%2581%25A6%25E3%2581%258F%25E3%2582%258C%25E3%2582%258B%25EF%25BC%259FExcel%2520Copilot%2520%25E3%2581%25AE%25E3%2580%258Cclean-data%25E3%2580%258D%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E7%2589%259F%25E7%2594%25B0%2520%25E7%259E%25AD%25E5%25A4%25AA%25E9%2583%258E%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUNEcS1YZ0pVMWFiQmZheE9IVm1HQ3lqMUhnQV80U0R3dU00UGMzNXVobVVlRUE3RmlJUT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T07:36:05.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、クラウドエンジニアの牟田です。 Excelで売上を集計しようとしたら、日付の表記がバラバラ、数字のはずなのに計算できない、同じ行が重複している……。分析を始める前の「データを整える作業」で、手が止まることはありませんか？ こうした表記やデータ型のばらつきは、Copilotに集計や分析を依頼する際にも、データの読み違いや集計ミスにつながるおそれがあります。あらかじめclean-dataで]]></summary>
+        <content type="html"><![CDATA[こんにちは、クラウドエンジニアの牟田です。 Excelで売上を集計しようとしたら、日付の表記がバラバラ、数字のはずなのに計算できない、同じ行が重複している……。分析を始める前の「データを整える作業」で、手が止まることはありませんか？ こうした表記やデータ型のばらつきは、Copilotに集計や分析を依頼する際にも、データの読み違いや集計ミスにつながるおそれがあります。あらかじめclean-dataで整えておくことは、単に見た目をそろえるだけでなく、その後のCopilotによる集計・分析を支える下準備にもなります。 以前の記事では、Plan Mode を使って営業レポートを作成してみました。...]]></content>
+        <author>
+            <name>牟田 瞭太郎</name>
+        </author>
+        <published>2026-12-03T07:36:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Custom Search JSON APIは2027年1月1日に終了: 移行コードと料金比較 | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/specstream/articles/7c9251e939e64e</id>
+        <link href="https://zenn.dev/specstream/articles/7c9251e939e64e"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--cLfG3Oo0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520Custom%2520Search%2520JSON%2520API%25E3%2581%25AF2027%25E5%25B9%25B41%25E6%259C%25881%25E6%2597%25A5%25E3%2581%25AB%25E7%25B5%2582%25E4%25BA%2586%253A%2520%25E7%25A7%25BB%25E8%25A1%258C%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25A8%25E6%2596%2599%25E9%2587%2591%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:SpecStream%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTERrR3N5c0Qzd01uNHdtZmhBdHBvUWhmaFI4dWtGeXpaNWFZSHE0TkZBbVZ1cUIyYz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-03T00:53:08.000Z</updated>
+        <summary type="html"><![CDATA[Google の Custom Search JSON API は 2027年1月1日 に既存ユーザーも含めて提供終了になります。googleapis.com/customsearch/v1 を呼んでいるコードは、年内に移行先を決める必要があります。 この記事では、移行の方法を2つ、Python / Node / curl の動くコード付きでまとめます。 Google と同じリクエストとレスポンス]]></summary>
+        <content type="html"><![CDATA[Google の Custom Search JSON API は 2027年1月1日 に既存ユーザーも含めて提供終了になります。googleapis.com/customsearch/v1 を呼んでいるコードは、年内に移行先を決める必要があります。 この記事では、移行の方法を2つ、Python / Node / curl の動くコード付きでまとめます。 Google と同じリクエストとレスポンスの形のまま、ホスト名と API キーだけを変える ネイティブの検索 API に移植して、公開日や本文の抜粋も受け取る Custom Search JSON API の概要ページには次のように書か...]]></content>
+        <author>
+            <name>SpecStream</name>
+        </author>
+        <published>2026-12-03T00:53:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PodのIPはなぜVPCに届かないのか。VXLANで包んで運ぶ仕組みをたどる | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/ukrocksre/articles/kubernetes-pod-network-vxlan</id>
+        <link href="https://zenn.dev/ukrocksre/articles/kubernetes-pod-network-vxlan"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--RX8L4qoj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Pod%25E3%2581%25AEIP%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%259CVPC%25E3%2581%25AB%25E5%25B1%258A%25E3%2581%258B%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25AE%25E3%2581%258B%25E3%2580%2582VXLAN%25E3%2581%25A7%25E5%258C%2585%25E3%2582%2593%25E3%2581%25A7%25E9%2581%258B%25E3%2581%25B6%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E3%2581%259F%25E3%2581%25A9%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:T.REX%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkODAzNzliN2MuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T23:23:24.000Z</updated>
+        <summary type="html"><![CDATA[前回の記事では、GCPのVM 3台にkubeadmでクラスタを組みました。今回は、そのクラスタの上で、Podの通信がどう届くのかを確かめます。 業務で触るKubernetesはマネージドのものだけなので、ネットワークの中身は見えません。自分で組んだクラスタなら、経路表やCalicoの設定まで、自分で確かめられます。 最初、私はVXLANがよく分かっていませんでした。「同じノードの中でも包むのでは？]]></summary>
+        <content type="html"><![CDATA[前回の記事では、GCPのVM 3台にkubeadmでクラスタを組みました。今回は、そのクラスタの上で、Podの通信がどう届くのかを確かめます。 業務で触るKubernetesはマネージドのものだけなので、ネットワークの中身は見えません。自分で組んだクラスタなら、経路表やCalicoの設定まで、自分で確かめられます。 最初、私はVXLANがよく分かっていませんでした。「同じノードの中でも包むのでは？」「3台は同じVPCにいるのに、なぜ封筒が要るのか」と迷いました。この記事は、その迷いを順にほどく流れで書きます。 学習用のクラスタで確かめた内容です。tcpdump で、包まれたパケットを実際...]]></content>
+        <author>
+            <name>T.REX</name>
+        </author>
+        <published>2026-12-02T23:23:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AntigravityとGemini 4 HydrogenでISUCON過去問5題をSpannerに移植・チューニングさせてみた | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/google_cloud_jp/articles/253d00f3332dfa</id>
+        <link href="https://zenn.dev/google_cloud_jp/articles/253d00f3332dfa"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--pHS_11t2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Antigravity%25E3%2581%25A8Gemini%25204%2520Hydrogen%25E3%2581%25A7ISUCON%25E9%2581%258E%25E5%258E%25BB%25E5%2595%258F5%25E9%25A1%258C%25E3%2582%2592Spanner%25E3%2581%25AB%25E7%25A7%25BB%25E6%25A4%258D%25E3%2583%25BB%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%258B...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Yasui%2520Michitaka%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q5OTYzYzg2Y2YuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T23:00:06.000Z</updated>
+        <summary type="html"><![CDATA[ISUCON過去問5題（Go実装）のSpannerへの初期移植は、1問あたり約18〜36分・$1.00〜$2.01で完了しました。 移植時に書き換わった元コードは全体の3.7%（APIハンドラーのSQL変更に限れば0.5%〜4.0%）にとどまります。 続くパフォーマンスチューニングでは、全5題でテーブルのインターリーブを含む最適化が行われ、1問あたり$3.70〜$8.65でスコアが約14倍〜226]]></summary>
+        <content type="html"><![CDATA[ISUCON過去問5題（Go実装）のSpannerへの初期移植は、1問あたり約18〜36分・$1.00〜$2.01で完了しました。 移植時に書き換わった元コードは全体の3.7%（APIハンドラーのSQL変更に限れば0.5%〜4.0%）にとどまります。 続くパフォーマンスチューニングでは、全5題でテーブルのインターリーブを含む最適化が行われ、1問あたり$3.70〜$8.65でスコアが約14倍〜226倍に向上しました。 Spannerは機能拡充が進み、MySQLでも馴染みのあるRepeatable Read分離レベルやSELECT ... FOR UPDATE、AUTO_INCREMENTに...]]></content>
+        <author>
+            <name>Yasui Michitaka</name>
+        </author>
+        <published>2026-12-02T23:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google AI Proのブラックフライデー割引｜年額14,500円の条件と更新額 | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/student_blog/articles/google-ai-pro-black-friday-renewal</id>
+        <link href="https://zenn.dev/student_blog/articles/google-ai-pro-black-friday-renewal"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--4dt-vuK0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520AI%2520Pro%25E3%2581%25AE%25E3%2583%2596%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2587%25E3%2583%25BC%25E5%2589%25B2%25E5%25BC%2595%25EF%25BD%259C%25E5%25B9%25B4%25E9%25A1%258D14%252C500%25E5%2586%2586%25E3%2581%25AE%25E6%259D%25A1%25E4%25BB%25B6%25E3%2581%25A8%25E6%259B%25B4%25E6%2596%25B0%25E9%25A1%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BE%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwODAwNDc2NjcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T22:58:37.000Z</updated>
+        <summary type="html"><![CDATA[「Google AI Proが年額14,500円」と聞いて申込画面を開いたのに、同じ金額が出ない。2026年11月のブラックフライデーで報じられた14,500円は、対象アカウントに表示された年払いの初年度価格です。先行セールは終了しており、今から申し込む場合の料金や特典は、自分のアカウントの申込画面で確認してください。 同じGoogle AI Proでも、初回の支払額と、次の更新で払う額は別です。]]></summary>
+        <content type="html"><![CDATA[「Google AI Proが年額14,500円」と聞いて申込画面を開いたのに、同じ金額が出ない。2026年11月のブラックフライデーで報じられた14,500円は、対象アカウントに表示された年払いの初年度価格です。先行セールは終了しており、今から申し込む場合の料金や特典は、自分のアカウントの申込画面で確認してください。 同じGoogle AI Proでも、初回の支払額と、次の更新で払う額は別です。日本で報じられた金額を例に、どこを見ればよいか整理します。 PC Watchは11月25日、当時のキャンペーン対象をGoogle AIまたはGoogle Oneを契約中のアカウントと報じました。...]]></content>
+        <author>
+            <name>まる</name>
+        </author>
+        <published>2026-12-02T22:58:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI開発元が自らブレーキ。次期モデル6週間延期と暗号解読報道 | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/sugawara_ai/articles/ai-news-20261201</id>
+        <link href="https://zenn.dev/sugawara_ai/articles/ai-news-20261201"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Bc0rCu_a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%258B%25E7%2599%25BA%25E5%2585%2583%25E3%2581%258C%25E8%2587%25AA%25E3%2582%2589%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25AD%25E3%2580%2582%25E6%25AC%25A1%25E6%259C%259F%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB6%25E9%2580%25B1%25E9%2596%2593%25E5%25BB%25B6%25E6%259C%259F%25E3%2581%25A8%25E6%259A%2597%25E5%258F%25B7%25E8%25A7%25A3%25E8%25AA%25AD%25E5%25A0%25B1%25E9%2581%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T16:33:32.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月1日（火）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日はちょっと珍しい日なんですよ。AIを作ってる会社が、自分から開発のブレーキを踏みました。同じ日に、暗号が解かれたという報道、AmazonのAI版Office、ロッテの現場の事例、Googleのアカウント停止騒ぎの答え合わせまで出てきた。経営者の皆さんにも、AIを学んでる皆さんにも、明日から]]></summary>
+        <content type="html"><![CDATA[2026年12月1日（火）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日はちょっと珍しい日なんですよ。AIを作ってる会社が、自分から開発のブレーキを踏みました。同じ日に、暗号が解かれたという報道、AmazonのAI版Office、ロッテの現場の事例、Googleのアカウント停止騒ぎの答え合わせまで出てきた。経営者の皆さんにも、AIを学んでる皆さんにも、明日からの動き方に関わる話です。5つ、順番にいきますね。 図解（完全解説版） 先に結論を言います。AIを作ってる会社が、自分からブレーキを踏みました。Anthropicのダリオ・アモデイCEOが自分のエ...]]></content>
+        <author>
+            <name>菅原友和</name>
+        </author>
+        <published>2026-12-02T16:33:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI開発元が自らブレーキ。次期モデル6週間延期と暗号解読報道 | Zennの「Amazon」のフィード]]></title>
+        <id>https://zenn.dev/sugawara_ai/articles/ai-news-20261201</id>
+        <link href="https://zenn.dev/sugawara_ai/articles/ai-news-20261201"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Bc0rCu_a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%258B%25E7%2599%25BA%25E5%2585%2583%25E3%2581%258C%25E8%2587%25AA%25E3%2582%2589%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25AD%25E3%2580%2582%25E6%25AC%25A1%25E6%259C%259F%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB6%25E9%2580%25B1%25E9%2596%2593%25E5%25BB%25B6%25E6%259C%259F%25E3%2581%25A8%25E6%259A%2597%25E5%258F%25B7%25E8%25A7%25A3%25E8%25AA%25AD%25E5%25A0%25B1%25E9%2581%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T16:33:32.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月1日（火）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日はちょっと珍しい日なんですよ。AIを作ってる会社が、自分から開発のブレーキを踏みました。同じ日に、暗号が解かれたという報道、AmazonのAI版Office、ロッテの現場の事例、Googleのアカウント停止騒ぎの答え合わせまで出てきた。経営者の皆さんにも、AIを学んでる皆さんにも、明日から]]></summary>
+        <content type="html"><![CDATA[2026年12月1日（火）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日はちょっと珍しい日なんですよ。AIを作ってる会社が、自分から開発のブレーキを踏みました。同じ日に、暗号が解かれたという報道、AmazonのAI版Office、ロッテの現場の事例、Googleのアカウント停止騒ぎの答え合わせまで出てきた。経営者の皆さんにも、AIを学んでる皆さんにも、明日からの動き方に関わる話です。5つ、順番にいきますね。 図解（完全解説版） 先に結論を言います。AIを作ってる会社が、自分からブレーキを踏みました。Anthropicのダリオ・アモデイCEOが自分のエ...]]></content>
+        <author>
+            <name>菅原友和</name>
+        </author>
+        <published>2026-12-02T16:33:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【小ネタ】mp3音声分割をCloud Run化した（ffmpeg × Eventarc） | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/rrrrrrrrrrr/articles/mp3-splitter-cloudrun</id>
+        <link href="https://zenn.dev/rrrrrrrrrrr/articles/mp3-splitter-cloudrun"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Df0k_t9n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E5%25B0%258F%25E3%2583%258D%25E3%2582%25BF%25E3%2580%2591mp3%25E9%259F%25B3%25E5%25A3%25B0%25E5%2588%2586%25E5%2589%25B2%25E3%2582%2592Cloud%2520Run%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%25EF%25BC%2588ffmpeg%2520%25C3%2597%2520Eventarc%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:R%2520%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RkNjk2NjEzOGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T15:30:28.000Z</updated>
+        <summary type="html"><![CDATA[この記事は AI と一緒に書きました。 私が文字起こししたい録音は、長いと3時間ほどあります。 録音を GCS に置くと Cloud Run が文字起こしする仕組みはできていましたが、1時間ずつに切る作業だけが手作業で残っていました。 分割も Cloud Run に載せて、バケットに置けば文字起こしまで進むようにしました。 （文字起こしについては今回は触れません） 分割を終えたら、audio-sp]]></summary>
+        <content type="html"><![CDATA[この記事は AI と一緒に書きました。 私が文字起こししたい録音は、長いと3時間ほどあります。 録音を GCS に置くと Cloud Run が文字起こしする仕組みはできていましたが、1時間ずつに切る作業だけが手作業で残っていました。 分割も Cloud Run に載せて、バケットに置けば文字起こしまで進むようにしました。 （文字起こしについては今回は触れません） 分割を終えたら、audio-splitter が元のファイルを消します。 ffmpeg は -f segment -segment_time 3600 -c copy で動かしています。再エンコードしないので、音質が落ちず数秒...]]></content>
+        <author>
+            <name>R🦊</name>
+        </author>
+        <published>2026-12-02T15:30:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GAS を標準の GCP プロジェクトにつないだら承認切れが続いたので、原因と数の管理のしかたを調べた | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/shogaku/articles/gas-oauth-refresh-token-limit</id>
+        <link href="https://zenn.dev/shogaku/articles/gas-oauth-refresh-token-limit"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--OQfSX9ku--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GAS%2520%25E3%2582%2592%25E6%25A8%2599%25E6%25BA%2596%25E3%2581%25AE%2520GCP%2520%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B8%25E3%2582%25A7%25E3%2582%25AF%25E3%2583%2588%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A0%25E3%2582%2589%25E6%2589%25BF%25E8%25AA%258D%25E5%2588%2587%25E3%2582%258C%25E3%2581%258C%25E7%25B6%259A%25E3%2581%2584%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E5%258E%259F%25E5%259B%25A0%25E3%2581%25A8%25E6%2595%25B0%25E3%2581%25AE%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AE%25E3%2581%2597%25E3%2581%258B%25E3%2581%259F%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ymori%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MxNGQ1MDU4M2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T13:14:19.000Z</updated>
+        <summary type="html"><![CDATA[Google Apps Script（GAS）は、ふつうに作ると Google Cloud（GCP）のプロジェクトを意識しません。GAS が裏で自動のプロジェクト（デフォルトのプロジェクト）を作って使うからです。 ログを Cloud コンソールで見たいなどの理由で、自分で作った GCP プロジェクト（標準のプロジェクト）に GAS をつなぐこともできます。GAS の「プロジェクトの設定」で、GCP]]></summary>
+        <content type="html"><![CDATA[Google Apps Script（GAS）は、ふつうに作ると Google Cloud（GCP）のプロジェクトを意識しません。GAS が裏で自動のプロジェクト（デフォルトのプロジェクト）を作って使うからです。 ログを Cloud コンソールで見たいなどの理由で、自分で作った GCP プロジェクト（標準のプロジェクト）に GAS をつなぐこともできます。GAS の「プロジェクトの設定」で、GCP プロジェクトの番号を入れる操作です。 複数の GAS を 1 つの標準のプロジェクトにつないで使っていたところ、承認したものがある数まで増えたあたりで、Web アプリの承認が切れるようになりま...]]></content>
+        <author>
+            <name>Ymori</name>
+        </author>
+        <published>2026-12-02T13:14:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【Google Cloud Pentest】Re:ゼロから始める攻撃生活 | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/taksecbe/articles/202612-gcloud-enum</id>
+        <link href="https://zenn.dev/taksecbe/articles/202612-gcloud-enum"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--YH6RX0Qb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Google%2520Cloud%2520Pentest%25E3%2580%2591Re%253A%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%258B%25E3%2582%2589%25E5%25A7%258B%25E3%2582%2581%25E3%2582%258B%25E6%2594%25BB%25E6%2592%2583%25E7%2594%259F%25E6%25B4%25BB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tak%2520yassan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUwZThkMmJiYzIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T11:17:07.000Z</updated>
+        <summary type="html"><![CDATA[これはRWPL Advent Calendar 2026の2日目の記事です 実は... RWPLの9/17のLTで話そうかと思ってた内容だったのですが、ちょうどこの日に外せない仕事が入ってしまったので、別の機会のLT「OffSecLab Meetup in 渋谷」で話した内容について、一部を記事にすることにしました。罪滅ぼしです。 この記事は、Google Cloudにおけるペネトレーションテスト]]></summary>
+        <content type="html"><![CDATA[これはRWPL Advent Calendar 2026の2日目の記事です 実は... RWPLの9/17のLTで話そうかと思ってた内容だったのですが、ちょうどこの日に外せない仕事が入ってしまったので、別の機会のLT「OffSecLab Meetup in 渋谷」で話した内容について、一部を記事にすることにしました。罪滅ぼしです。 この記事は、Google Cloudにおけるペネトレーションテストの一部のお話です。悪用することは止めてください。 諸々パロってる関係上、紹介できない内容もあります。 まぁわかる人には伝わる内容ですね。丸っきりパロディです。 コンビニからの帰り道、突如としてG...]]></content>
+        <author>
+            <name>tak💀yassan</name>
+        </author>
+        <published>2026-12-02T11:17:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kubeflow Pipelines サンプルを 2026 年仕様へ全面刷新した話と、生成 AI 時代における MLOps 知識の行く末 | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/asei/articles/kfp-v2-sample-pipelines-2026</id>
+        <link href="https://zenn.dev/asei/articles/kfp-v2-sample-pipelines-2026"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--xdakhBwX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kubeflow%2520Pipelines%2520%25E3%2582%25B5%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25AB%25E3%2582%2592%25202026%2520%25E5%25B9%25B4%25E4%25BB%2595%25E6%25A7%2598%25E3%2581%25B8%25E5%2585%25A8%25E9%259D%25A2%25E5%2588%25B7%25E6%2596%25B0%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%25E3%2581%25A8%25E3%2580%2581%25E7%2594%259F%25E6%2588%2590%2520AI%2520%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AB%25E3%2581%258A%25E3%2581%2591%25E3%2582%258B%2520M...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Asei%2520Sugiyama%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lfRjFwcWRDUFZvSHNOWDBQRlhXdm1qc2tCbXNiMFZfcVFHQUZ2cHdRPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T11:15:43.000Z</updated>
+        <summary type="html"><![CDATA[この記事は JP_Google Developer Experts Advent Calendar 2026 の 2 日目の記事です。 2022 年 5 月に公開して以来、何も更新できていなかった Palmer Penguins 分類タスクの Kubeflow Pipelines（KFP）サンプル実装 lab_sample_pipelines を、約 4 年ぶりに 2026 年仕様へアップデートし]]></summary>
+        <content type="html"><![CDATA[この記事は JP_Google Developer Experts Advent Calendar 2026 の 2 日目の記事です。 2022 年 5 月に公開して以来、何も更新できていなかった Palmer Penguins 分類タスクの Kubeflow Pipelines（KFP）サンプル実装 lab_sample_pipelines を、約 4 年ぶりに 2026 年仕様へアップデートしました。 この記事では、前半で今回のアップデート内容をリリースノートとして紹介し、後半で「なぜ 2026 年の今、機械学習パイプラインのサンプルを作り直そうと思ったのか」という背景と、「生成 A...]]></content>
+        <author>
+            <name>Asei Sugiyama</name>
+        </author>
+        <published>2026-12-02T11:15:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[個人開発の iOS アプリで Google カレンダー・タスクの OAuth 審査を通すまで | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/rapls/articles/14b3de100d1e79</id>
+        <link href="https://zenn.dev/rapls/articles/14b3de100d1e79"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--JaZi9Stb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%2520iOS%2520%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25A7%2520Google%2520%25E3%2582%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC%25E3%2583%25BB%25E3%2582%25BF%25E3%2582%25B9%25E3%2582%25AF%25E3%2581%25AE%2520OAuth%2520%25E5%25AF%25A9%25E6%259F%25BB%25E3%2582%2592%25E9%2580%259A%25E3%2581%2599%25E3%2581%25BE%25E3%2581%25A7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Rapls%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RlODIyZTEyOWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T09:12:45.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月1日に、iPhone・iPad・Apple Watch 向けのカレンダーアプリ「Tsukihi」を App Store で公開しました。有料版の Tsukihi Pro では、Google カレンダーと Google タスクをアプリから直接同期します。 そのためには Google の OAuth の審査を通す必要がありました。個人で申請して、1 回差し戻され、4 日で承認されるまで]]></summary>
+        <content type="html"><![CDATA[2026年12月1日に、iPhone・iPad・Apple Watch 向けのカレンダーアプリ「Tsukihi」を App Store で公開しました。有料版の Tsukihi Pro では、Google カレンダーと Google タスクをアプリから直接同期します。 そのためには Google の OAuth の審査を通す必要がありました。個人で申請して、1 回差し戻され、4 日で承認されるまでの記録です。 最初に決めて正解だったのは、制限付き（restricted）のスコープを使わないことです。Google ドライブ全体を読み書きする drive は制限付きで、外部のセキュリティ評価...]]></content>
+        <author>
+            <name>Rapls</name>
+        </author>
+        <published>2026-12-02T09:12:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Weekly Azure アップデート情報 - 2026/11/24 | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/6d7e9a48c4f1aa</id>
+        <link href="https://zenn.dev/softbank/articles/6d7e9a48c4f1aa"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--4JiEw4wM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Weekly%2520Azure%2520%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2583%2588%25E6%2583%2585%25E5%25A0%25B1%2520-%25202026%252F11%252F24%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E7%2589%259F%25E7%2594%25B0%2520%25E7%259E%25AD%25E5%25A4%25AA%25E9%2583%258E%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUNEcS1YZ0pVMWFiQmZheE9IVm1HQ3lqMUhnQV80U0R3dU00UGMzNXVobVVlRUE3RmlJUT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T07:33:12.000Z</updated>
+        <summary type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週もMicrosoft Azureのプロダクトアップデート情報をお届けします。 先週 (2026/11/13 - 2026/11/19) の主な Azure アップデート情報をお送りいたします。 Azure Data Share は 2029 年 11 月 12 日に廃止されます。Microsoft Fabric の外部データ共有や Azur]]></summary>
+        <content type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週もMicrosoft Azureのプロダクトアップデート情報をお届けします。 先週 (2026/11/13 - 2026/11/19) の主な Azure アップデート情報をお送りいたします。 Azure Data Share は 2029 年 11 月 12 日に廃止されます。Microsoft Fabric の外部データ共有や Azure Data Factory などへの移行が案内されました。切り替え前にアクセスやデータの完全性などを検証する必要があります。 Azure Front Door Premium の WAF でレ...]]></content>
+        <author>
+            <name>牟田 瞭太郎</name>
+        </author>
+        <published>2026-12-02T07:33:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Weekly Azure アップデート情報 - 2026/11/24 | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/6d7e9a48c4f1aa</id>
+        <link href="https://zenn.dev/softbank/articles/6d7e9a48c4f1aa"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--4JiEw4wM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Weekly%2520Azure%2520%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2583%2588%25E6%2583%2585%25E5%25A0%25B1%2520-%25202026%252F11%252F24%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E7%2589%259F%25E7%2594%25B0%2520%25E7%259E%25AD%25E5%25A4%25AA%25E9%2583%258E%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUNEcS1YZ0pVMWFiQmZheE9IVm1HQ3lqMUhnQV80U0R3dU00UGMzNXVobVVlRUE3RmlJUT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T07:33:12.000Z</updated>
+        <summary type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週もMicrosoft Azureのプロダクトアップデート情報をお届けします。 先週 (2026/11/13 - 2026/11/19) の主な Azure アップデート情報をお送りいたします。 Azure Data Share は 2029 年 11 月 12 日に廃止されます。Microsoft Fabric の外部データ共有や Azur]]></summary>
+        <content type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週もMicrosoft Azureのプロダクトアップデート情報をお届けします。 先週 (2026/11/13 - 2026/11/19) の主な Azure アップデート情報をお送りいたします。 Azure Data Share は 2029 年 11 月 12 日に廃止されます。Microsoft Fabric の外部データ共有や Azure Data Factory などへの移行が案内されました。切り替え前にアクセスやデータの完全性などを検証する必要があります。 Azure Front Door Premium の WAF でレ...]]></content>
+        <author>
+            <name>牟田 瞭太郎</name>
+        </author>
+        <published>2026-12-02T07:33:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure AI Search の Free で RAG を試す — pgvector と同じ5問を比べてみた | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/keiichi_okamoto/articles/xx_261202_azure_rag</id>
+        <link href="https://zenn.dev/keiichi_okamoto/articles/xx_261202_azure_rag"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--T_bLYetG--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520AI%2520Search%2520%25E3%2581%25AE%2520Free%2520%25E3%2581%25A7%2520RAG%2520%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2599%2520%25E2%2580%2594%2520pgvector%2520%25E3%2581%25A8%25E5%2590%258C%25E3%2581%25985%25E5%2595%258F%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B2%25A1%25E6%259C%25AC%25E5%2595%2593%25E4%25B8%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YwNjY0ZTBkMTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T06:34:50.000Z</updated>
+        <summary type="html"><![CDATA[前回は、Python / Flask + RAG（Retrieval-Augmented Generation） の実装を Claude にお願いし、MeCab・Chroma・pgvector の3方式を試した。 今回は当初、検索を Azure AI Search に対応させるところから、Azure OpenAI で回答を生成するところまで実装するつもりだった。「OpenAI を使うなら、実装も ]]></summary>
+        <content type="html"><![CDATA[前回は、Python / Flask + RAG（Retrieval-Augmented Generation） の実装を Claude にお願いし、MeCab・Chroma・pgvector の3方式を試した。 今回は当初、検索を Azure AI Search に対応させるところから、Azure OpenAI で回答を生成するところまで実装するつもりだった。「OpenAI を使うなら、実装も Codex に頼んでみよう」と思い、今回は Codex にお願いした。 まずは4つ目の検索方式として、Azure AI Search の Free レベルでハイブリッド検索を追加した。Mac の...]]></content>
+        <author>
+            <name>岡本啓一</name>
+        </author>
+        <published>2026-12-02T06:34:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Borderless Context 入門：Snowflake・Databricks 指標定義を Knowledge Catalog で統合 | Zennの「Google Cloud」のフィード]]></title>
+        <id>https://zenn.dev/google_cloud_jp/articles/3e28ea7421ff6c</id>
+        <link href="https://zenn.dev/google_cloud_jp/articles/3e28ea7421ff6c"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--6EZIwTuQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Borderless%2520Context%2520%25E5%2585%25A5%25E9%2596%2580%25EF%25BC%259ASnowflake%25E3%2583%25BBDatabricks%2520%25E6%258C%2587%25E6%25A8%2599%25E5%25AE%259A%25E7%25BE%25A9%25E3%2582%2592%2520Knowledg...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Mei%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTG11alhWUDFrbzN2WXdNUk9FSTNZRGx4VzZodWRYUk9uMlZhRkY4V3dKdE9qNkJ3MD1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-02T06:07:39.000Z</updated>
+        <summary type="html"><![CDATA[BigQuery の Borderless Lakehouse を使うと、Snowflake や Databricks 上のデータを移動せず横断クエリできます。しかし AI エージェントは、各ツール側にある指標の計算式や結合ルールが見えないと、売上などを独自に推測して誤答します。この課題に対し、Google Cloud の Knowledge Catalog（旧 Dataplex Universa]]></summary>
+        <content type="html"><![CDATA[BigQuery の Borderless Lakehouse を使うと、Snowflake や Databricks 上のデータを移動せず横断クエリできます。しかし AI エージェントは、各ツール側にある指標の計算式や結合ルールが見えないと、売上などを独自に推測して誤答します。この課題に対し、Google Cloud の Knowledge Catalog（旧 Dataplex Universal Catalog）は他社のセマンティック定義を取り込み、Context Set でテーブルや結合ルールと紐づけて Gemini Enterprise へ提供します。本記事は 2026年12月公...]]></content>
+        <author>
+            <name>Mei</name>
+        </author>
+        <published>2026-12-02T06:07:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure DevOpsのCustom Processを別Organizationへ：Process Migratorで踏んだ4つの壁 | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/yutakaosada/articles/e29622f6bce1b7</id>
+        <link href="https://zenn.dev/yutakaosada/articles/e29622f6bce1b7"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--bR8Wnc-Q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520DevOps%25E3%2581%25AECustom%2520Process%25E3%2582%2592%25E5%2588%25A5Organization%25E3%2581%25B8%25EF%25BC%259AProcess%2520Migrat...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yutakaosada%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY0MDVkM2JjZjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T22:05:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Azure DevOps Advent Calendar 2026 の参加記事です。 Azure DevOpsのOrganizationを複数使っていると、「あちらで作り込んだBoardsのプロセスを、こちらでも使いたい」という場面が出てきます。今回の私がまさにそうで、Scrumを継承して作り込んだCustom Processを、別のOrganizationへコピーする必要がありました]]></summary>
+        <content type="html"><![CDATA[この記事は Azure DevOps Advent Calendar 2026 の参加記事です。 Azure DevOpsのOrganizationを複数使っていると、「あちらで作り込んだBoardsのプロセスを、こちらでも使いたい」という場面が出てきます。今回の私がまさにそうで、Scrumを継承して作り込んだCustom Processを、別のOrganizationへコピーする必要がありました。 プロセスの画面には「Create copy of process」というメニューがありますが、これは同じOrganizationの中で複製する機能です。Organizationをまたいでコピ...]]></content>
+        <author>
+            <name>yutakaosada</name>
+        </author>
+        <published>2026-12-01T22:05:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クラウドとは？ | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/tkithrta/articles/f72bd79262561c</id>
+        <link href="https://zenn.dev/tkithrta/articles/f72bd79262561c"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--mPArQxcR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E3%2581%25A8%25E3%2581%25AF%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%25BB%2592%25E3%2583%25B0%25E6%25A8%25B9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk4MTJmNzg3ZjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T15:42:31.000Z</updated>
+        <summary type="html"><![CDATA[クラウドコンピューティングとは、サーバー、ストレージ、アプリケーションなどを、ネットワーク経由で必要なときに必要な分だけ利用する仕組みである。 例えば通販サイトでは、セール期間だけ注文受付サーバーを増やし、終了後に元の台数へ戻せる。 オンデマンドセルフサービスとは、利用者自身が必要なときに資源を用意できることをいう。 例えば、セルフサービスポータルと呼ばれる管理画面から仮想サーバーを作成でき、同じ]]></summary>
+        <content type="html"><![CDATA[クラウドコンピューティングとは、サーバー、ストレージ、アプリケーションなどを、ネットワーク経由で必要なときに必要な分だけ利用する仕組みである。 例えば通販サイトでは、セール期間だけ注文受付サーバーを増やし、終了後に元の台数へ戻せる。 オンデマンドセルフサービスとは、利用者自身が必要なときに資源を用意できることをいう。 例えば、セルフサービスポータルと呼ばれる管理画面から仮想サーバーを作成でき、同じ操作をAPIで自動化することもできる。 幅広いネットワークアクセスとは、PCやスマートフォンなどの多様な端末から、標準的な通信方式でサービスを利用できることである。 リソースの共用とは、事業者が...]]></content>
+        <author>
+            <name>黒ヰ樹</name>
+        </author>
+        <published>2026-12-01T15:42:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI開発のRocketが年末で終了。道具が消える日の備え方 | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/sugawara_ai/articles/ai-news-20261130</id>
+        <link href="https://zenn.dev/sugawara_ai/articles/ai-news-20261130"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--C3B-kWmx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AERocket%25E3%2581%258C%25E5%25B9%25B4%25E6%259C%25AB%25E3%2581%25A7%25E7%25B5%2582%25E4%25BA%2586%25E3%2580%2582%25E9%2581%2593%25E5%2585%25B7%25E3%2581%258C%25E6%25B6%2588%25E3%2581%2588%25E3%2582%258B%25E6%2597%25A5%25E3%2581%25AE%25E5%2582%2599%25E3%2581%2588%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T15:32:49.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月30日（月）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日は、ちょっと身構えてほしい話が多いんです。インドのAI開発ツールRocketが年末でサービスを終える話、Googleアカウント停止の不安、AIの利用枠が4倍のペースで減るという報告。3つに共通するのは、使っている道具がある日止まることがある、ってことなんです]]></summary>
+        <content type="html"><![CDATA[2026年11月30日（月）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日は、ちょっと身構えてほしい話が多いんです。インドのAI開発ツールRocketが年末でサービスを終える話、Googleアカウント停止の不安、AIの利用枠が4倍のペースで減るという報告。3つに共通するのは、使っている道具がある日止まることがある、ってことなんですよ。後半では、参天製薬の約4000個のAI助手と、開発の求人が15%増えたという前向きな話もお伝えします。 6コマ漫画（案内役: ゼロ） ちょっと怖い話からいきますね。インドのAIスタートアップ...]]></content>
+        <author>
+            <name>菅原友和</name>
+        </author>
+        <published>2026-12-01T15:32:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GeminiアプリでGIFを作ってみた：無料で30秒、犬が手を振るループGIF | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/shibatamago_dev/articles/gemini-app-gif-generation</id>
+        <link href="https://zenn.dev/shibatamago_dev/articles/gemini-app-gif-generation"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--u_4iTCbU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Gemini%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25A7GIF%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25EF%25BC%259A%25E7%2584%25A1%25E6%2596%2599%25E3%2581%25A730%25E7%25A7%2592%25E3%2580%2581%25E7%258A%25AC%25E3%2581%258C%25E6%2589%258B%25E3%2582%2592%25E6%258C%25AF%25E3%2582%258B%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597GIF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:shiba-tamago%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYyYWQ4ZGVkOWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T14:31:20.000Z</updated>
+        <summary type="html"><![CDATA[Google Gemini公式が2026-11-20にXで発表した、GeminiアプリのGIF生成機能を実際に試しました。 発表によると、テキスト・画像・動画から約3秒のループGIFを生成でき、Gemini Omni 1.2 Flashで動作し、サブスク不要で無料。日本を含む8か国（米・日・韓・豪・加・英・独・仏）で提供され、順次展開中で、18歳未満は利用不可とのことです。 出典： この記事は、2]]></summary>
+        <content type="html"><![CDATA[Google Gemini公式が2026-11-20にXで発表した、GeminiアプリのGIF生成機能を実際に試しました。 発表によると、テキスト・画像・動画から約3秒のループGIFを生成でき、Gemini Omni 1.2 Flashで動作し、サブスク不要で無料。日本を含む8か国（米・日・韓・豪・加・英・独・仏）で提供され、順次展開中で、18歳未満は利用不可とのことです。 出典： この記事は、2026-11-21に自分のアカウントでGeminiアプリ（gemini.google.com）を使って、テキスト・画像・動画からのGIF生成を検証した記録です。公開名義はshibatamago_...]]></content>
+        <author>
+            <name>shiba-tamago</name>
+        </author>
+        <published>2026-12-01T14:31:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure Hub &amp; Spoke 監視設計：Hub に集約したログを Spoke 側で監視する | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/okayuuuuu/articles/e21d3615915015</id>
+        <link href="https://zenn.dev/okayuuuuu/articles/e21d3615915015"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--rRdEp60l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Azure%2520Hub%2520%2526%2520Spoke%2520%25E7%259B%25A3%25E8%25A6%2596%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%259AHub%2520%25E3%2581%25AB%25E9%259B%2586%25E7%25B4%2584%25E3%2581%2597%25E3%2581%259F%25E3%2583%25AD%25E3%2582%25B0%25E3%2582%2592%2520Spoke%2520%25E5%2581%25B4%25E3%2581%25A7%25E7%259B%25A3%25E8%25A6%2596%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:okayu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I5ZmIwYTcwMzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T13:00:07.000Z</updated>
+        <summary type="html"><![CDATA[Hub &amp; Spoke 構成の Azure 環境で、Spoke の監視をどう設計したかを検討したので以下まとめ。扱うのは次の 3 つ。 ログ監視：Hub の Log Analytics ワークスペースに集約したログを、Spoke 側のログ検索アラートで評価する メトリクス監視：Spoke のリソースのプラットフォーム メトリクスをメトリクス アラートで評価する イベント監視：Event Grid ]]></summary>
+        <content type="html"><![CDATA[Hub &amp; Spoke 構成の Azure 環境で、Spoke の監視をどう設計したかを検討したので以下まとめ。扱うのは次の 3 つ。 ログ監視：Hub の Log Analytics ワークスペースに集約したログを、Spoke 側のログ検索アラートで評価する メトリクス監視：Spoke のリソースのプラットフォーム メトリクスをメトリクス アラートで評価する イベント監視：Event Grid でリソースのイベントを受け取って処理する この 3 つは「アラートが鳴る」という結果は同じでも、評価の仕組みがまったく違います。この記事では、それぞれの評価ロジックを技術的に解説し、その仕組みか...]]></content>
+        <author>
+            <name>okayu</name>
+        </author>
+        <published>2026-12-01T13:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Antigravity の Gemini クォータは何回リセットされた？公式リセット18回を集計してみた | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/aidevdoer/articles/a5f9e7b1077d18</id>
+        <link href="https://zenn.dev/aidevdoer/articles/a5f9e7b1077d18"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Ty-JSZC3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Antigravity%2520%25E3%2581%25AE%2520Gemini%2520%25E3%2582%25AF%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%25AF%25E4%25BD%2595%25E5%259B%259E%25E3%2583%25AA%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25EF%25BC%259F%25E5%2585%25AC%25E5%25BC%258F%25E3%2583%25AA%25E3%2582%25BB%25E3%2583%2583%25E3%2583%258818%25E5%259B%259E%25E3%2582%2592%25E9%259B%2586%25E8%25A8%2588%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AIdevdoer%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlAwSGtwSmNaWlJRdF8tQm5xN2lMa2VnMjVKLXRGdFZYREVHeklkcF9QNXc5c0Z2RT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T10:06:46.000Z</updated>
+        <summary type="html"><![CDATA[Google Antigravity で Gemini を使っていると、「上限に達しました」で手が止まることがあります。 ところが、Antigravity チームはときどき 全ユーザーの Gemini クォータを一斉にリセット しています。告知はほぼ X（旧 Twitter）だけなので、見逃しがちです。 そこで 2026年5月〜12月1日までの公式リセット告知を全部拾い、間隔や時間帯を集計してみま]]></summary>
+        <content type="html"><![CDATA[Google Antigravity で Gemini を使っていると、「上限に達しました」で手が止まることがあります。 ところが、Antigravity チームはときどき 全ユーザーの Gemini クォータを一斉にリセット しています。告知はほぼ X（旧 Twitter）だけなので、見逃しがちです。 そこで 2026年5月〜12月1日までの公式リセット告知を全部拾い、間隔や時間帯を集計してみました。 対象は Antigravity チームの公式アカウント（主に Varun Mohan さん @_mohansolo）の投稿 「リセットしました」という完了報告だけを数える（「リセットする...]]></content>
+        <author>
+            <name>AIdevdoer</name>
+        </author>
+        <published>2026-12-01T10:06:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google PlayのZero-Tap Sign-Inとは？ パスキーとの相違点を意識しよう | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/mixi/articles/9b6bc39010fe7c</id>
+        <link href="https://zenn.dev/mixi/articles/9b6bc39010fe7c"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--kbDPoKai--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520Play%25E3%2581%25AEZero-Tap%2520Sign-In%25E3%2581%25A8%25E3%2581%25AF%25EF%25BC%259F%2520%25E3%2583%2591%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%25A8%25E3%2581%25AE%25E7%259B%25B8%25E9%2581%2595%25E7%2582%25B9%25E3%2582%2592%25E6%2584%258F%25E8%25AD%2598%25E3%2581%2597%25E3%2582%2588%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:ritou%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UzY2IwNWVmMTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:MIXI%2520DEVELOPERS%2520Tech...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pRX2Zjd3NJUms2TGFsYm5qQ0hXeldmazdCa1l2WDlYQWtaUDhiOFE9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T07:26:01.000Z</updated>
+        <summary type="html"><![CDATA[ritouです。 今年もアドベントカレンダーの季節になりました。 この記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事となります。 Digital Identityに関わる様々な記事が出てくると思います。興味がある方はチェックしてみてください。 今回は、Google Play の Zero-Tap Sign-In という仕組みをとり]]></summary>
+        <content type="html"><![CDATA[ritouです。 今年もアドベントカレンダーの季節になりました。 この記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事となります。 Digital Identityに関わる様々な記事が出てくると思います。興味がある方はチェックしてみてください。 今回は、Google Play の Zero-Tap Sign-In という仕組みをとりあげます。 スマートフォンを買い替えたとき、新しいデバイスに引き継いだアプリを開くたびにサインインを求められた経験を持つ方は多いでしょう。何度も経験して慣れた操作に感じられるかもしれませんが、こ...]]></content>
+        <author>
+            <name>ritou</name>
+        </author>
+        <published>2026-12-01T07:26:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Weekly Azure アップデート情報 - 2026/11/17 | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/5a34e9a49fdee3</id>
+        <link href="https://zenn.dev/softbank/articles/5a34e9a49fdee3"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--LWFn4M4T--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Weekly%2520Azure%2520%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2583%2588%25E6%2583%2585%25E5%25A0%25B1%2520-%25202026%252F11%252F17%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E7%2589%259F%25E7%2594%25B0%2520%25E7%259E%25AD%25E5%25A4%25AA%25E9%2583%258E%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUNEcS1YZ0pVMWFiQmZheE9IVm1HQ3lqMUhnQV80U0R3dU00UGMzNXVobVVlRUE3RmlJUT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T05:54:14.000Z</updated>
+        <summary type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週も Microsoft Azure のプロダクトアップデート情報をお届けします。 先週 (2026/11/06 - 2026/11/12) の主な Azure アップデート情報をお送りいたします。 Azure Container Storage を通じて AKS 上で Distributed accelerator for cloud st]]></summary>
+        <content type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週も Microsoft Azure のプロダクトアップデート情報をお届けします。 先週 (2026/11/06 - 2026/11/12) の主な Azure アップデート情報をお送りいたします。 Azure Container Storage を通じて AKS 上で Distributed accelerator for cloud storage がプレビュー提供されました。分散キャッシュにより、AI ワークロードで繰り返し読み取る Azure Blob Storage のデータを GPU コンピューティングの近くに保持できま...]]></content>
+        <author>
+            <name>牟田 瞭太郎</name>
+        </author>
+        <published>2026-12-01T05:54:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Weekly Azure アップデート情報 - 2026/11/17 | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/softbank/articles/5a34e9a49fdee3</id>
+        <link href="https://zenn.dev/softbank/articles/5a34e9a49fdee3"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--LWFn4M4T--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Weekly%2520Azure%2520%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2583%2588%25E6%2583%2585%25E5%25A0%25B1%2520-%25202026%252F11%252F17%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E7%2589%259F%25E7%2594%25B0%2520%25E7%259E%25AD%25E5%25A4%25AA%25E9%2583%258E%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUNEcS1YZ0pVMWFiQmZheE9IVm1HQ3lqMUhnQV80U0R3dU00UGMzNXVobVVlRUE3RmlJUT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T05:54:14.000Z</updated>
+        <summary type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週も Microsoft Azure のプロダクトアップデート情報をお届けします。 先週 (2026/11/06 - 2026/11/12) の主な Azure アップデート情報をお送りいたします。 Azure Container Storage を通じて AKS 上で Distributed accelerator for cloud st]]></summary>
+        <content type="html"><![CDATA[皆さま、こんにちは。 Weekly Azure では、今週も Microsoft Azure のプロダクトアップデート情報をお届けします。 先週 (2026/11/06 - 2026/11/12) の主な Azure アップデート情報をお送りいたします。 Azure Container Storage を通じて AKS 上で Distributed accelerator for cloud storage がプレビュー提供されました。分散キャッシュにより、AI ワークロードで繰り返し読み取る Azure Blob Storage のデータを GPU コンピューティングの近くに保持できま...]]></content>
+        <author>
+            <name>牟田 瞭太郎</name>
+        </author>
+        <published>2026-12-01T05:54:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIエージェントに生の鍵を渡さない。Azure Container Apps Sandboxes GA実機検証で作る自分専用の検証ハーネス | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/yotan/articles/aca-sandbox-harness</id>
+        <link href="https://zenn.dev/yotan/articles/aca-sandbox-harness"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--2mUcSKJP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E7%2594%259F%25E3%2581%25AE%25E9%258D%25B5%25E3%2582%2592%25E6%25B8%25A1%25E3%2581%2595%25E3%2581%25AA%25E3%2581%2584%25E3%2580%2582Azure%2520Container%2520Apps%2520Sandboxes%2520GA%25E5%25AE%259F%25E6%25A9%259F%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%25A7%25E4%25BD%259C...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2581%259F%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ViYTdmNDg2NGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-01T01:24:05.000Z</updated>
+        <summary type="html"><![CDATA[今までの僕: 「Claude、このAzureの検証コードちょっと動かしてみて」 （心の声: 今のaz login、全サブスクリプションにOwnerだし、ghも全リポジトリに書き込めるし、ネットワークも制限なし……大丈夫、だよね……？） AIエージェントに検証作業を任せるたびに、本当はかなり広い権限を渡していました。この記事は、それにちゃんと向き合った記録です。 タイトルがまた長いですね。詰め込みす]]></summary>
+        <content type="html"><![CDATA[今までの僕: 「Claude、このAzureの検証コードちょっと動かしてみて」 （心の声: 今のaz login、全サブスクリプションにOwnerだし、ghも全リポジトリに書き込めるし、ネットワークも制限なし……大丈夫、だよね……？） AIエージェントに検証作業を任せるたびに、本当はかなり広い権限を渡していました。この記事は、それにちゃんと向き合った記録です。 タイトルがまた長いですね。詰め込みすぎた自覚はあります。 Ignite 2026で Azure Container Apps Sandboxes がGAしたのを見かけて、実際にAzureサブスクリプション上で触ってみました。 一言...]]></content>
+        <author>
+            <name>よたん</name>
+        </author>
+        <published>2026-12-01T01:24:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【2026年最新】モバイルは「見るだけ」じゃない！Google Workspace with Gemini で実現する新しい働き方 | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/densan_techblog/articles/81f7ba60a8d845</id>
+        <link href="https://zenn.dev/densan_techblog/articles/81f7ba60a8d845"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--zpXlp4O0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%25902026%25E5%25B9%25B4%25E6%259C%2580%25E6%2596%25B0%25E3%2580%2591%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%25AF%25E3%2580%258C%25E8%25A6%258B%25E3%2582%258B%25E3%2581%25A0%25E3%2581%2591%25E3%2580%258D%25E3%2581%2598%25E3%2582%2583%25E3%2581%25AA%25E3%2581%2584%25EF%25BC%2581Google%2520Workspace%2520with%2520Gemini%2520%25E3%2581%25A7%25E5%25AE%259F%25E7%258F%25BE...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Syoko%2520Aoki%2520%2540DSK%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U5Njk0MWQ5MDguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E9%259B%25BB%25E7%25AE%2597%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%2520%25E6%259C%2589%25E5%25BF%2597%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0tTTWNJNjdFdE9oTGh3QmM5X2pRMU90YU9OYWtuZmgzOUZfZmZ3Wk5iR185bDZtcnA9czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-30T22:00:09.000Z</updated>
+        <summary type="html"><![CDATA[＃これは DSKアドベントカレンダー2026 記念すべき1日目の記事です🎉 「外出先でのスマホは、メールやチャットの確認、資料を『見るだけ』……」 そんなふうに思っていませんか？ 実は今、その常識が大きく変わりつつあります。 クラウド生まれでデバイスを選ばない Google Workspace だからこそ実現できた、Gemini で進化した新しい働き方。その一部をご紹介していきます！ Gemini]]></summary>
+        <content type="html"><![CDATA[＃これは DSKアドベントカレンダー2026 記念すべき1日目の記事です🎉 「外出先でのスマホは、メールやチャットの確認、資料を『見るだけ』……」 そんなふうに思っていませんか？ 実は今、その常識が大きく変わりつつあります。 クラウド生まれでデバイスを選ばない Google Workspace だからこそ実現できた、Gemini で進化した新しい働き方。その一部をご紹介していきます！ Geminiが強化されたいま！モバイルアプリでぜひ試していただきたい便利な使い方をピックアップしました。 前提・ご注意 筆者はAndroidアプリにて検証（UIは変更となる場合があります） 筆者の利用エディ...]]></content>
+        <author>
+            <name>Syoko Aoki @DSK</name>
+        </author>
+        <published>2026-11-30T22:00:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[古い OS のまま放置されている Active Directory 環境を見直そう | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/microsoft/articles/active-directory-security-advent-calendar-2026-1</id>
+        <link href="https://zenn.dev/microsoft/articles/active-directory-security-advent-calendar-2026-1"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--pcewvinx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%25A4%25E3%2581%2584%2520OS%2520%25E3%2581%25AE%25E3%2581%25BE%25E3%2581%25BE%25E6%2594%25BE%25E7%25BD%25AE%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2520Active%2520Directory%2520%25E7%2592%25B0%25E5%25A2%2583%25E3%2582%2592%25E8%25A6%258B%25E7%259B%25B4%25E3%2581%259D%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:syuheiuda%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZDNiN2I3OGYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Microsoft%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIzMGQyZTM4NTEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-30T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[昨年に引き続き、今年も Active Directory のセキュリティに特化したアドベント カレンダーを企画することにしました。 昨年は思いのほか多くの方にご参加・ご覧いただき、無事 25 日間を完走することができました。改めて、ご参加・ご協力いただいた皆様ありがとうございました。今見返しても有用な記事が多いと思いますので、まだご覧になっていない方は昨年分も是非ご覧ください。 さて一年前を振り返]]></summary>
+        <content type="html"><![CDATA[昨年に引き続き、今年も Active Directory のセキュリティに特化したアドベント カレンダーを企画することにしました。 昨年は思いのほか多くの方にご参加・ご覧いただき、無事 25 日間を完走することができました。改めて、ご参加・ご協力いただいた皆様ありがとうございました。今見返しても有用な記事が多いと思いますので、まだご覧になっていない方は昨年分も是非ご覧ください。 さて一年前を振り返ると、2025 年は大規模なランサムウェア被害のニュースをうけて、各社でセキュリティ対策が叫ばれていたように記憶しています。 一方で、2026 年は秋頃から連日のように大規模な情報漏洩やセキュリ...]]></content>
+        <author>
+            <name>syuheiuda</name>
+        </author>
+        <published>2026-11-30T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fabric と Foundry と Discovery(クラウド) の比較 | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/leannacreate/articles/44499f75da3075</id>
+        <link href="https://zenn.dev/leannacreate/articles/44499f75da3075"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--aEpXoKcI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Fabric%2520%25E3%2581%25A8%2520Foundry%2520%25E3%2581%25A8%2520Discovery%2528%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%2529%2520%25E3%2581%25AE%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:LeannaCreate%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U3MDM2ODFiZWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-30T11:43:12.000Z</updated>
+        <summary type="html"><![CDATA[Foundary、Discovery(クラウド) で無料枠を使うには、Azure 初回200ドルクレジットを利用します。 データベースはデータを保存・管理する仕組み。 Fabric はデータの収集・保存・加工・統合・分析・AI活用を行う統合プラットフォーム。 5つの病院が、それぞれ独自のデータ保管方法を持っていると仮定します。 そしてすべての病院データを統合したい、とします。 それぞれの病院ではデ]]></summary>
+        <content type="html"><![CDATA[Foundary、Discovery(クラウド) で無料枠を使うには、Azure 初回200ドルクレジットを利用します。 データベースはデータを保存・管理する仕組み。 Fabric はデータの収集・保存・加工・統合・分析・AI活用を行う統合プラットフォーム。 5つの病院が、それぞれ独自のデータ保管方法を持っていると仮定します。 そしてすべての病院データを統合したい、とします。 それぞれの病院ではデータの管理方法も、記録形式も異なるため統合する何らかのプラットフォームが必要になります。 このプラットフォームが Fabric です。 医療を例にして、医療データ統合・AI活用基盤の構成イメージ...]]></content>
+        <author>
+            <name>LeannaCreate</name>
+        </author>
+        <published>2026-11-30T11:43:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TrustGraphをローカルで動かしてみる | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/headwaters/articles/67a260626b467c</id>
+        <link href="https://zenn.dev/headwaters/articles/67a260626b467c"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--iVIH4t1z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TrustGraph%25E3%2582%2592%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:koki%2520takeishi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjNGExY2UxMDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ3M2E2MGRhNDcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-30T11:36:44.000Z</updated>
+        <summary type="html"><![CDATA[設備台帳と保守体制の2文書を取り込み、「P-101を保守する会社と、その会社のサービス責任者」を問い合わせました。ローカルで起動したTrustGraphは、保守会社のHokuto Maintenanceと、サービス責任者のYuki Satoを返しました。 一方、回答画面のSources欄に表示されたのは設備台帳1件でした。回答が期待どおりであることと、回答全体の根拠を出典欄で確認できることは、分け]]></summary>
+        <content type="html"><![CDATA[設備台帳と保守体制の2文書を取り込み、「P-101を保守する会社と、その会社のサービス責任者」を問い合わせました。ローカルで起動したTrustGraphは、保守会社のHokuto Maintenanceと、サービス責任者のYuki Satoを返しました。 一方、回答画面のSources欄に表示されたのは設備台帳1件でした。回答が期待どおりであることと、回答全体の根拠を出典欄で確認できることは、分けて評価する必要があります。この記事では、この実演結果を手がかりに、知識を作る処理、検索する処理、根拠と権限を扱う処理を読み解きます。 TrustGraphは、文書から知識を抽出する処理、グラフと...]]></content>
+        <author>
+            <name>koki takeishi</name>
+        </author>
+        <published>2026-11-30T11:36:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[6週間の見積もりが1.5週間に——Microsoft Intuneが.NET 8移行で「AIに記憶を持たせなかった」3つのファイル | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/soliperse/articles/8bf3dedd483c25</id>
+        <link href="https://zenn.dev/soliperse/articles/8bf3dedd483c25"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--pIxDNiWD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:6%25E9%2580%25B1%25E9%2596%2593%25E3%2581%25AE%25E8%25A6%258B%25E7%25A9%258D%25E3%2582%2582%25E3%2582%258A%25E3%2581%258C1.5%25E9%2580%25B1%25E9%2596%2593%25E3%2581%25AB%25E2%2580%2594%25E2%2580%2594Microsoft%2520Intune%25E3%2581%258C.NET%25208%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%25A7%25E3%2580%258CAI%25E3%2581%25AB%25E8%25A8%2598%25E6%2586%25B6%25E3%2582%2592%25E6%258C%2581%25E3%2581%259F%25E3%2581%259B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:soliperse%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSk5YRkdobGxBWUVfZDctNnp4MWZKQXl1cS1hQW4tdDNOOC14cDhBWkpoeXVlQ1NnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-30T04:38:24.000Z</updated>
+        <summary type="html"><![CDATA[AIエージェントにレガシー移行を任せて、翌日セッションを開き直したら、昨日の分析が上書きされていた——。そんな経験はないでしょうか。 Microsoftの端末管理サービスIntuneのエンジニアが2026年10月に公開した移行記は、まさにこの問題への答えです。結論は「状態はAIに持たせず、人が持つ」。そのための仕組みが、リポジトリに置いた3つのMarkdownファイルでした。 対象：Intuneの]]></summary>
+        <content type="html"><![CDATA[AIエージェントにレガシー移行を任せて、翌日セッションを開き直したら、昨日の分析が上書きされていた——。そんな経験はないでしょうか。 Microsoftの端末管理サービスIntuneのエンジニアが2026年10月に公開した移行記は、まさにこの問題への答えです。結論は「状態はAIに持たせず、人が持つ」。そのための仕組みが、リポジトリに置いた3つのMarkdownファイルでした。 対象：Intuneのデバイス登録（エンロールメント）を支えるPaaSサービス 移行：.NET Framework 4.7.2 → .NET 8、あわせて非AKSのホスティング基盤 → Azure Kubernete...]]></content>
+        <author>
+            <name>soliperse</name>
+        </author>
+        <published>2026-11-30T04:38:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft To Do が終わる：乗り換え先を選ぶための5つの質問 | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/focus100app/articles/83955c268955aa</id>
+        <link href="https://zenn.dev/focus100app/articles/83955c268955aa"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--5wCEJb7v--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Microsoft%2520To%2520Do%2520%25E3%2581%258C%25E7%25B5%2582%25E3%2582%258F%25E3%2582%258B%25EF%25BC%259A%25E4%25B9%2597%25E3%2582%258A%25E6%258F%259B%25E3%2581%2588%25E5%2585%2588%25E3%2582%2592%25E9%2581%25B8%25E3%2581%25B6%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE5%25E3%2581%25A4%25E3%2581%25AE%25E8%25B3%25AA%25E5%2595%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Focus%2520100%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk3NDc5ZDE2N2IuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-29T11:36:35.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft To Do の終了（2027年6月30日）と代わりのアプリの比較は前回の記事にまとめました。今回は「結局どれを選べばいいのか」で止まっている人向けに、決めるための質問を5つにしぼります。 職場・学校のアカウントなら、移行先は Planner の「My tasks」です（新しいデザインは2026年12月から順次）。ただしタスクは自動では移らず、Web 版と Teams 版の Pl]]></summary>
+        <content type="html"><![CDATA[Microsoft To Do の終了（2027年6月30日）と代わりのアプリの比較は前回の記事にまとめました。今回は「結局どれを選べばいいのか」で止まっている人向けに、決めるための質問を5つにしぼります。 職場・学校のアカウントなら、移行先は Planner の「My tasks」です（新しいデザインは2026年12月から順次）。ただしタスクは自動では移らず、Web 版と Teams 版の Planner はオフラインで使えません。個人アカウントなら Planner は使えないので、次の質問へ進みます。 iPhone と Mac だけなら、Apple リマインダーや Things が自...]]></content>
+        <author>
+            <name>Focus 100</name>
+        </author>
+        <published>2026-11-29T11:36:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ACAでマイクラ統合版、5年越しの挑戦。TCPの壁は越えたが、UDPの壁は健在だった | Zennの「Azure」のフィード]]></title>
+        <id>https://zenn.dev/yotan/articles/minecraft-bedrock-aca-nethernet-defeat</id>
+        <link href="https://zenn.dev/yotan/articles/minecraft-bedrock-aca-nethernet-defeat"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--dxrtH8c5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ACA%25E3%2581%25A7%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%25E3%2583%25A9%25E7%25B5%25B1%25E5%2590%2588%25E7%2589%2588%25E3%2580%25815%25E5%25B9%25B4%25E8%25B6%258A%25E3%2581%2597%25E3%2581%25AE%25E6%258C%2591%25E6%2588%25A6%25E3%2580%2582TCP%25E3%2581%25AE%25E5%25A3%2581%25E3%2581%25AF%25E8%25B6%258A%25E3%2581%2588%25E3%2581%259F%25E3%2581%258C%25E3%2580%2581UDP%25E3%2581%25AE%25E5%25A3%2581%25E3%2581%25AF%25E5%2581%25A5%25E5%259C%25A8%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2581%259F%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ViYTdmNDg2NGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-29T07:18:02.000Z</updated>
+        <summary type="html"><![CDATA[Azure Container Apps(ACA)は2021年11月のIgniteでプレビューが発表されたサービスです。僕はそのプレビュー時代からずっと触っていて、「これでマイクラが動かせたらいいのに」とずっと思っていました。 2023年には一度、Minecraft Java Editionサーバーを立ち上げる記事を書いています。あの記事の最後、僕はこう書いています。 個人的にはMinecraft]]></summary>
+        <content type="html"><![CDATA[Azure Container Apps(ACA)は2021年11月のIgniteでプレビューが発表されたサービスです。僕はそのプレビュー時代からずっと触っていて、「これでマイクラが動かせたらいいのに」とずっと思っていました。 2023年には一度、Minecraft Java Editionサーバーを立ち上げる記事を書いています。あの記事の最後、僕はこう書いています。 個人的にはMinecraftはBedrock Editionで遊んでいるので、本当はこちらを利用したかったです。しかし、現時点ではContainer AppはIngressにUDPが利用出来ないためJava Edition...]]></content>
+        <author>
+            <name>よたん</name>
+        </author>
+        <published>2026-11-29T07:18:02.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIの性能が上がるほど歓喜し、そして絶望する | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/ogkj/articles/ai-blackbox-plain-text-and-humanity</id>
+        <link href="https://zenn.dev/ogkj/articles/ai-blackbox-plain-text-and-humanity"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--dLxAsvEH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E6%2580%25A7%25E8%2583%25BD%25E3%2581%258C%25E4%25B8%258A%25E3%2581%258C%25E3%2582%258B%25E3%2581%25BB%25E3%2581%25A9%25E6%25AD%2593%25E5%2596%259C%25E3%2581%2597%25E3%2580%2581%25E3%2581%259D%25E3%2581%2597%25E3%2581%25A6%25E7%25B5%25B6%25E6%259C%259B%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:KJ%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdmMWY2ZTlmZTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-28T15:20:59.000Z</updated>
+        <summary type="html"><![CDATA[2026 年 11 月の Microsoft Ignite 2026 で、Microsoft は従来の Copilot in Office から Office in Copilot への転換を打ち出しました。Word や Excel、PowerPoint の脇に AI が控えるのではなく、Copilot の画面の中に Office の編集機能そのものが統合され、対話の横で文書や表計算、スライドをそ]]></summary>
+        <content type="html"><![CDATA[2026 年 11 月の Microsoft Ignite 2026 で、Microsoft は従来の Copilot in Office から Office in Copilot への転換を打ち出しました。Word や Excel、PowerPoint の脇に AI が控えるのではなく、Copilot の画面の中に Office の編集機能そのものが統合され、対話の横で文書や表計算、スライドをそのまま生成・共同編集できる形になったのです。 Microsoft Copilot 公式ブログ によれば、モデル選択をシステムに委ねる Auto ルーティングはすでに Copilot クエリの 9...]]></content>
+        <author>
+            <name>KJ</name>
+        </author>
+        <published>2026-11-28T15:20:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIとの会話が競売に？42州が異議、GPT-6.2は上限が早まる | Zennの「Google」のフィード]]></title>
+        <id>https://zenn.dev/sugawara_ai/articles/ai-news-20261127</id>
+        <link href="https://zenn.dev/sugawara_ai/articles/ai-news-20261127"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--jFTRsCPM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A8%25E3%2581%25AE%25E4%25BC%259A%25E8%25A9%25B1%25E3%2581%258C%25E7%25AB%25B6%25E5%25A3%25B2%25E3%2581%25AB%25EF%25BC%259F42%25E5%25B7%259E%25E3%2581%258C%25E7%2595%25B0%25E8%25AD%25B0%25E3%2580%2581GPT-6.2%25E3%2581%25AF%25E4%25B8%258A%25E9%2599%2590%25E3%2581%258C%25E6%2597%25A9%25E3%2581%25BE%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-28T12:29:27.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月27日（金）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日は、AIに預けたものの扱いが問われる話が多い日なんですよ。GPT-6.2は計算ミスの修正で、上限に早く届くようになりました。Character.AIでは会話の履歴が競売にかけられようとしていて、42の州などの司法長官が待ったをかけています。GoogleのAI]]></summary>
+        <content type="html"><![CDATA[2026年11月27日（金）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日は、AIに預けたものの扱いが問われる話が多い日なんですよ。GPT-6.2は計算ミスの修正で、上限に早く届くようになりました。Character.AIでは会話の履歴が競売にかけられようとしていて、42の州などの司法長官が待ったをかけています。GoogleのAI接続口、数学の論文ラッシュ、AIがお客さんになる話まで、5つを順番にお話ししますね。 図解（完全解説版） 先に結論を言います。GPT-6.2、同じ使い方をしていても、先週より早く上限に届くように...]]></content>
+        <author>
+            <name>菅原友和</name>
+        </author>
+        <published>2026-11-28T12:29:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[過去の11月28日から | Zennの「Microsoft」のフィード]]></title>
+        <id>https://zenn.dev/kjunichi/articles/c27a9c3c955024</id>
+        <link href="https://zenn.dev/kjunichi/articles/c27a9c3c955024"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--AEFA3b5Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2581%258E%25E5%258E%25BB%25E3%2581%25AE11%25E6%259C%258828%25E6%2597%25A5%25E3%2581%258B%25E3%2582%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kjunichi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2NPX2VMUy15OFNnVFFGaFRqNVFVcl83ZFJKREhQUzIzRzhGVmhPRnNXMU1oTz1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-11-28T10:50:18.000Z</updated>
+        <summary type="html"><![CDATA[過去の11月28日からテック関連のブクマやツイートなど 前日 翌日 WindowsでのDLLの作り方を調べていた臭い？。]]></summary>
+        <content type="html"><![CDATA[過去の11月28日からテック関連のブクマやツイートなど 前日 翌日 WindowsでのDLLの作り方を調べていた臭い？。]]></content>
+        <author>
+            <name>kjunichi</name>
+        </author>
+        <published>2026-11-28T10:50:18.000Z</published>
+    </entry>
+</feed>

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/</id>
+    <title>Zenn Securityタグ｜企業テックブログRSS</title>
+    <updated>2026-12-05T15:05:47.735Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/feeds/atom.xml"/>
+    <subtitle>Zenn Securityタグセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[Valenfind (TryHackMe: lafb2026e10) | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/takumiooo/articles/510778e907f7e6</id>
+        <link href="https://zenn.dev/takumiooo/articles/510778e907f7e6"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--FmIc3EWS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_66:Valenfind%2520%2528TryHackMe%253A%2520lafb2026e10%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Takumiooo%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ0NWI5NWNlMGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T14:20:56.000Z</updated>
+        <summary type="html"><![CDATA[ターゲットは TryHackMe のルーム Valenfind（lafb2026e10、ターゲット IP: 10.146.171.254）であり、Ubuntu Linux 上で Python 3.12.3 および Werkzeug 3.0.1（Flask ベース）を用いたマッチング Web アプリケーションがポート 5000/tcp で稼働している環境である。本チャレンジの目標は、アプリケーション]]></summary>
+        <content type="html"><![CDATA[ターゲットは TryHackMe のルーム Valenfind（lafb2026e10、ターゲット IP: 10.146.171.254）であり、Ubuntu Linux 上で Python 3.12.3 および Werkzeug 3.0.1（Flask ベース）を用いたマッチング Web アプリケーションがポート 5000/tcp で稼働している環境である。本チャレンジの目標は、アプリケーションの挙動や実装上の弱点を特定し、最終的なフラグ（FLAG: THM{v1be_c0ding_1s_n0t_my_cup_0f_t3a}）を回収することであった。 攻撃パスは段階的な調査と情報の連鎖...]]></content>
+        <author>
+            <name>Takumiooo</name>
+        </author>
+        <published>2026-12-05T14:20:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[フィッシングは「押したあと」が本番：流入チャネルと被害段階別の初動ランブック | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/biometricvision/articles/c9064aaffeff18</id>
+        <link href="https://zenn.dev/biometricvision/articles/c9064aaffeff18"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--H866E3s7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2582%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%25AF%25E3%2580%258C%25E6%258A%25BC%25E3%2581%2597%25E3%2581%259F%25E3%2581%2582%25E3%2581%25A8%25E3%2580%258D%25E3%2581%258C%25E6%259C%25AC%25E7%2595%25AA%25EF%25BC%259A%25E6%25B5%2581%25E5%2585%25A5%25E3%2583%2581%25E3%2583%25A3%25E3%2583%258D%25E3%2583%25AB%25E3%2581%25A8%25E8%25A2%25AB%25E5%25AE%25B3%25E6%25AE%25B5%25E9%259A%258E%25E5%2588%25A5%25E3%2581%25AE%25E5%2588%259D%25E5%258B%2595%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Biometric.Vision%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZjNzA0MjI1M2IuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T12:32:13.000Z</updated>
+        <summary type="html"><![CDATA[フィッシングの話になると「怪しいURLの見分け方」に注目が集まりがちですが、実際に困るのは「もう押してしまった」「入力してしまった」あとです。この記事では、カザフスタンのKZ-CERT、警察、政府ポータルgov.kz、金融リテラシーサイトfingramota.kzが公開している情報をもとに、フィッシングを「流入チャネル」と「被害の段階」の2軸で整理し、段階ごとの初動をランブック形式にまとめます。電]]></summary>
+        <content type="html"><![CDATA[フィッシングの話になると「怪しいURLの見分け方」に注目が集まりがちですが、実際に困るのは「もう押してしまった」「入力してしまった」あとです。この記事では、カザフスタンのKZ-CERT、警察、政府ポータルgov.kz、金融リテラシーサイトfingramota.kzが公開している情報をもとに、フィッシングを「流入チャネル」と「被害の段階」の2軸で整理し、段階ごとの初動をランブック形式にまとめます。電話番号・機関はカザフスタンのものです。数値は出典の範囲内に限定しています。 KZ-CERTは2026年8月31日の勧告で、メール以外の経路としてSMS、メッセンジャーとSNS、QRコード、検索と...]]></content>
+        <author>
+            <name>Biometric.Vision</name>
+        </author>
+        <published>2026-12-05T12:32:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ラボ:ファイルパスのトラバーサル、パス開始の検証⑥ | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/x86cat/articles/ea6d4daeeb3979</id>
+        <link href="https://zenn.dev/x86cat/articles/ea6d4daeeb3979"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--pN4pd4al--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25A9%25E3%2583%259C%253A%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2591%25E3%2582%25B9%25E3%2581%25AE%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2590%25E3%2583%25BC%25E3%2582%25B5%25E3%2583%25AB%25E3%2580%2581%25E3%2583%2591%25E3%2582%25B9%25E9%2596%258B%25E5%25A7%258B%25E3%2581%25AE%25E6%25A4%259C%25E8%25A8%25BC%25E2%2591%25A5%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:x86cat%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNjY2E1MjM4ZGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T11:33:24.000Z</updated>
+        <summary type="html"><![CDATA[前回同様、クリア条件は etc/passwd ファイルを参照することです。 *ラボを起動するとこのような画面が出ます。適当に商品を選択して View detail を押します。 * Burp Suiteの HTTP history から通信の履歴を見ると、/image?filename=/var/www/image… といった GET リクエストがあるので、右クリック → Send to Repe]]></summary>
+        <content type="html"><![CDATA[前回同様、クリア条件は etc/passwd ファイルを参照することです。 *ラボを起動するとこのような画面が出ます。適当に商品を選択して View detail を押します。 * Burp Suiteの HTTP history から通信の履歴を見ると、/image?filename=/var/www/image… といった GET リクエストがあるので、右クリック → Send to Repeater を押します。 このような画面に遷移するので、filename のパラメータを /var/www/images/../../../etc/passwd に書き変えて Send を押し、書...]]></content>
+        <author>
+            <name>x86cat</name>
+        </author>
+        <published>2026-12-05T11:33:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[値を一切表示せずに .env ファイルを比較する CLI「envdiff」を作りました | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/guihakka/articles/envdiff-compare-env-files</id>
+        <link href="https://zenn.dev/guihakka/articles/envdiff-compare-env-files"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--F_w61-it--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%25A4%25E3%2582%2592%25E4%25B8%2580%25E5%2588%2587%25E8%25A1%25A8%25E7%25A4%25BA%25E3%2581%259B%25E3%2581%259A%25E3%2581%25AB%2520.env%2520%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%2592%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%2599%25E3%2582%258B%2520CLI%25E3%2580%258Cenvdiff%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258A%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:dontshowyourdude%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSy02WFV4c3hxTktXSl9EcDNFMUp6REZDT1VfbHd1YS14b2VsMUR6SkprRDJCYWhpd1Y9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T11:05:08.000Z</updated>
+        <summary type="html"><![CDATA[「本番だけ動かない」原因を調べたら、.env.production に REDIS_URL が抜けていた。こういう経験はありませんか？ diff .env.staging .env.production を打てば一瞬でわかります。でもそのとき、データベースのパスワードや API キーがターミナルにそのまま表示されます。CI のログやスクリーンショット、Pull Request に貼った瞬間に漏洩で]]></summary>
+        <content type="html"><![CDATA[「本番だけ動かない」原因を調べたら、.env.production に REDIS_URL が抜けていた。こういう経験はありませんか？ diff .env.staging .env.production を打てば一瞬でわかります。でもそのとき、データベースのパスワードや API キーがターミナルにそのまま表示されます。CI のログやスクリーンショット、Pull Request に貼った瞬間に漏洩です。 そこで、値を一切出力せずにキー名だけで差分を見せる CLI「envdiff」を作りました。 インストール不要です。 出力はこうなります。 DATABASE_URL の値が違うことはわかりま...]]></content>
+        <author>
+            <name>dontshowyourdude</name>
+        </author>
+        <published>2026-12-05T11:05:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[公開鍵から秘密鍵を作れないのはなぜ？ 素因数分解の時間を計ってみた | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/mittysan/articles/rsa-why-keys-are-safe</id>
+        <link href="https://zenn.dev/mittysan/articles/rsa-why-keys-are-safe"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--nVWx1arq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2585%25AC%25E9%2596%258B%25E9%258D%25B5%25E3%2581%258B%25E3%2582%2589%25E7%25A7%2598%25E5%25AF%2586%25E9%258D%25B5%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25AE%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%259C%25EF%25BC%259F%2520%25E7%25B4%25A0%25E5%259B%25A0%25E6%2595%25B0%25E5%2588%2586%25E8%25A7%25A3%25E3%2581%25AE%25E6%2599%2582%25E9%2596%2593%25E3%2582%2592%25E8%25A8%2588%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mittysan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhMzE2MWMzZDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T11:00:59.000Z</updated>
+        <summary type="html"><![CDATA[RSA の公開鍵と秘密鍵は、同じ2つの素数 , から作った数です。小さな数の例なら、こうなります。 , から 、 を作る 公開鍵は 、秘密鍵は 同じところから作ったのに、公開鍵から秘密鍵を計算できないのはなぜでしょうか。この記事では、どこが難しいのかを見て、その難しさを実際に時間を計って確かめます。 公開鍵から秘密鍵までの道のりで、難しいのは「 を素因数分解する」1か所だけ かけ算は桁が増えても一]]></summary>
+        <content type="html"><![CDATA[RSA の公開鍵と秘密鍵は、同じ2つの素数 , から作った数です。小さな数の例なら、こうなります。 , から 、 を作る 公開鍵は 、秘密鍵は 同じところから作ったのに、公開鍵から秘密鍵を計算できないのはなぜでしょうか。この記事では、どこが難しいのかを見て、その難しさを実際に時間を計って確かめます。 公開鍵から秘密鍵までの道のりで、難しいのは「 を素因数分解する」1か所だけ かけ算は桁が増えても一瞬。素因数分解は、桁が2つ増えるごとに約10倍の時間がかかる 本物の617桁の は、知られているどの方法でも分解できていない （コラム）速い分解の方法が見つかったらどうなるか。作りかたを間違えて...]]></content>
+        <author>
+            <name>mittysan</name>
+        </author>
+        <published>2026-12-05T11:00:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【2026年12月】「RSAが破られた」「P-256が危ない」は本当か。いま何をすればいいかの整理 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/holy_fox/articles/rsa-ecc-pqc-calm-guide-2026-12</id>
+        <link href="https://zenn.dev/holy_fox/articles/rsa-ecc-pqc-calm-guide-2026-12"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Gr6URYC3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%25902026%25E5%25B9%25B412%25E6%259C%2588%25E3%2580%2591%25E3%2580%258CRSA%25E3%2581%258C%25E7%25A0%25B4%25E3%2582%2589%25E3%2582%258C%25E3%2581%259F%25E3%2580%258D%25E3%2580%258CP-256%25E3%2581%258C%25E5%258D%25B1%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E3%2581%25AF%25E6%259C%25AC%25E5%25BD%2593%25E3%2581%258B%25E3%2580%2582%25E3%2581%2584%25E3%2581%25BE%25E4%25BD%2595%25E3%2582%2592%25E3%2581%2599%25E3%2582%258C%25E3%2581%25B0%25E3%2581%2584%25E3%2581%2584%25E3%2581%258B%25E3%2581%25AE%25E6%2595%25B4%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BB%25E3%2583%25BC%25E3%2582%258A%25E3%2583%25BC%25E3%2581%25B5%25E3%2581%2589%25E3%2581%25A3%25E3%2581%258F%25E3%2581%2599%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJkNjM5MTM0NGEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T09:24:53.000Z</updated>
+        <summary type="html"><![CDATA[まず前提として、2026年12月5日時点のでは、普通に作られた RSA-2048 の鍵も、256 ビットの楕円曲線の鍵も、解読された実証は見つかっていません。米政府は 2026年12月2日、AI 企業から「現用の一部の暗号の安全性に影響する発見」の開示を受けたと発表しました。ただし対象の方式は公表しておらず、政府自身は「即時かつ広範な脅威ではない」と評価しています。一般の利用者がすることは、OS ]]></summary>
+        <content type="html"><![CDATA[まず前提として、2026年12月5日時点のでは、普通に作られた RSA-2048 の鍵も、256 ビットの楕円曲線の鍵も、解読された実証は見つかっていません。米政府は 2026年12月2日、AI 企業から「現用の一部の暗号の安全性に影響する発見」の開示を受けたと発表しました。ただし対象の方式は公表しておらず、政府自身は「即時かつ広範な脅威ではない」と評価しています。一般の利用者がすることは、OS やブラウザ、アプリの更新を続けることです。期限つきの作業があるのは、証明書とサーバーを運用する人と、長く秘密にしたいデータを扱う組織です。Chrome は 2027年3月15日から ECDSA ...]]></content>
+        <author>
+            <name>ほーりーふぉっくす</name>
+        </author>
+        <published>2026-12-05T09:24:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Supabaseの「auth.usersへのFKが非unique参照」警告 - 紐付けの一意性が崩れて成りすます | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/seekseep/articles/supabase-fkey-to-auth-unique</id>
+        <link href="https://zenn.dev/seekseep/articles/supabase-fkey-to-auth-unique"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--OLiNFoq4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Supabase%25E3%2581%25AE%25E3%2580%258Cauth.users%25E3%2581%25B8%25E3%2581%25AEFK%25E3%2581%258C%25E9%259D%259Eunique%25E5%258F%2582%25E7%2585%25A7%25E3%2580%258D%25E8%25AD%25A6%25E5%2591%258A%2520-%2520%25E7%25B4%2590%25E4%25BB%2598%25E3%2581%2591%25E3%2581%25AE%25E4%25B8%2580%25E6%2584%258F%25E6%2580%25A7%25E3%2581%258C%25E5%25B4%25A9%25E3%2582%258C%25E3%2581%25A6%25E6%2588%2590%25E3%2582%258A%25E3%2581%2599%25E3%2581%25BE%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2581%2593%25E3%2582%2584%25E3%2581%25BE%25E3%2581%259F%25E3%2581%258F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2dHdVdiR3Z6VEQzRHJJbDNocmJvVVpOZkhtbHZSZHJzRGMzMTRGdV9BPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T08:57:46.000Z</updated>
+        <summary type="html"><![CDATA[Supabaseで自前のテーブルを auth.users に外部キーで紐付けたら、Advisorに「Foreign Key to Auth Unique」という警告が出ました。この記事では、参照先の一意性が崩れるとユーザーとデータの紐付けが壊れ、成りすましや越権につながる流れを解説します。Supabaseで auth.users を参照するテーブルを設計する方を対象としています。 Supabase]]></summary>
+        <content type="html"><![CDATA[Supabaseで自前のテーブルを auth.users に外部キーで紐付けたら、Advisorに「Foreign Key to Auth Unique」という警告が出ました。この記事では、参照先の一意性が崩れるとユーザーとデータの紐付けが壊れ、成りすましや越権につながる流れを解説します。Supabaseで auth.users を参照するテーブルを設計する方を対象としています。 SupabaseのDatabase Advisorsには 0021_fkey_to_auth_unique というチェックがあります。auth.users を参照する外部キーが、一意でない列を参照している状態を...]]></content>
+        <author>
+            <name>よこやまたく</name>
+        </author>
+        <published>2026-12-05T08:57:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[microsandbox の microVM 上で Claude Code を動かす | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/naofumimurata/articles/microsandbox-claude-code</id>
+        <link href="https://zenn.dev/naofumimurata/articles/microsandbox-claude-code"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--TcurkFMk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:microsandbox%2520%25E3%2581%25AE%2520microVM%2520%25E4%25B8%258A%25E3%2581%25A7%2520Claude%2520Code%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Naofumi%2520Murata%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3MjJhNjAzZTMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T08:48:26.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code を microVM の中で動かす構成を microsandbox で作りました。 必要な制限のほとんどは microsandbox の機能で実現できます。その設定と操作を簡単にし、足りない機能を補うために、CLI ツール mbx を自作しました。 microsandbox は、libkrun を使った microVM でコンテナイメージを動かす OSS です。Docker ]]></summary>
+        <content type="html"><![CDATA[Claude Code を microVM の中で動かす構成を microsandbox で作りました。 必要な制限のほとんどは microsandbox の機能で実現できます。その設定と操作を簡単にし、足りない機能を補うために、CLI ツール mbx を自作しました。 microsandbox は、libkrun を使った microVM でコンテナイメージを動かす OSS です。Docker Hub などの OCI イメージをそのまま使えて、macOS（Apple Silicon）、Linux（KVM）、Windows（Windows Hypervisor Platform）で動きま...]]></content>
+        <author>
+            <name>Naofumi Murata</name>
+        </author>
+        <published>2026-12-05T08:48:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Defender のケース管理に切り替える前に確認すること 連載のまとめ | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/microsoft/articles/defender-case-management-07-checklist</id>
+        <link href="https://zenn.dev/microsoft/articles/defender-case-management-07-checklist"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--cGSY5U-o--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Microsoft%2520Defender%2520%25E3%2581%25AE%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AB%25E5%2588%2587%25E3%2582%258A%25E6%259B%25BF%25E3%2581%2588%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%25E3%2581%2593%25E3%2581%25A8%2520%25E9%2580%25A3%25E8%25BC%2589%25E3%2581%25AE%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Naoki%2520Abe%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZDNiN2I3OGYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Microsoft%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA3Y2VkYjUwYzAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T08:13:12.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Defender のケース管理を整理する連載の 7 本目で、最終回です。 1〜6 本目では、ケース管理とは何か、画面、調査の手順、良くなる点、SLA、API と社内チケットとの連携を、私の検証テナントで確かめてきました。最終回ではその結果をもとに、ケース管理に切り替える前に確認しておきたいことを 1 つの表にまとめます。 確認した内容と Learn の内容は、どちらも 2026]]></summary>
+        <content type="html"><![CDATA[Microsoft Defender のケース管理を整理する連載の 7 本目で、最終回です。 1〜6 本目では、ケース管理とは何か、画面、調査の手順、良くなる点、SLA、API と社内チケットとの連携を、私の検証テナントで確かめてきました。最終回ではその結果をもとに、ケース管理に切り替える前に確認しておきたいことを 1 つの表にまとめます。 確認した内容と Learn の内容は、どちらも 2026 年 12 月 3 日の時点のものです。 Learn のケース管理のページには「インシデント ケースが Defender ポータルでインシデントを管理するときの推奨で、従来のインシデントの画面も...]]></content>
+        <author>
+            <name>Naoki Abe</name>
+        </author>
+        <published>2026-12-05T08:13:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[brew upgrade を launchd で毎日自動実行する | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/gken3/articles/homebrew-auto-upgrade-launchd</id>
+        <link href="https://zenn.dev/gken3/articles/homebrew-auto-upgrade-launchd"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--txbi_qUQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:brew%2520upgrade%2520%25E3%2582%2592%2520launchd%2520%25E3%2581%25A7%25E6%25AF%258E%25E6%2597%25A5%25E8%2587%25AA%25E5%258B%2595%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gken3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkJzMl94RXFJaUN3eG9LVm1KQUVNX1IybVJTM2FPM1g2RllDdEpCaDA5Sk04dGhnbz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T07:09:45.000Z</updated>
+        <summary type="html"><![CDATA[2026-12-05 時点の情報 Homebrew 7.0.0 以降（brew vulns を使うため） macOS（launchd を使用） 何もしないと、パッケージを更新する方法は手動で brew upgrade を実行することだけ。 例えば、これを毎朝 9:00 に自動で実行する。 スクリプトを ~/bin/brew-auto-upgrade.sh に置く（mkdir -p ~/bin で作]]></summary>
+        <content type="html"><![CDATA[2026-12-05 時点の情報 Homebrew 7.0.0 以降（brew vulns を使うため） macOS（launchd を使用） 何もしないと、パッケージを更新する方法は手動で brew upgrade を実行することだけ。 例えば、これを毎朝 9:00 に自動で実行する。 スクリプトを ~/bin/brew-auto-upgrade.sh に置く（mkdir -p ~/bin で作成）。 --formula で cask を対象から外している。 pkg 形式の cask は sudo を求められることがあり、自動実行に向かないため。 plist を作る。 $HOME はシ...]]></content>
+        <author>
+            <name>gken3</name>
+        </author>
+        <published>2026-12-05T07:09:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PerplexityへのAI攻撃と自作ハニーポットへの攻撃を比べてみた | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/null_teck/articles/followup-agentic-mcp-attack-vs-perplexity-cairn</id>
+        <link href="https://zenn.dev/null_teck/articles/followup-agentic-mcp-attack-vs-perplexity-cairn"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--0aO9CQay--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Perplexity%25E3%2581%25B8%25E3%2581%25AEAI%25E6%2594%25BB%25E6%2592%2583%25E3%2581%25A8%25E8%2587%25AA%25E4%25BD%259C%25E3%2583%258F%25E3%2583%258B%25E3%2583%25BC%25E3%2583%259D%25E3%2583%2583%25E3%2583%2588%25E3%2581%25B8%25E3%2581%25AE%25E6%2594%25BB%25E6%2592%2583%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%258C%25E3%2583%25AB%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%2540AI_Teck_PoC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSS0wZXVNMklfV0ZhWGI0VGdUekNFQ1VoRzdqbmF3YThkNGMtNFN0SjRUU0pkQVctRT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T06:56:12.000Z</updated>
+        <summary type="html"><![CDATA[先に結論を言います おとりサーバー（ハニーポット）のMCP応答を「エラーを正しく返す動的仕様」へ改修したところ、その約2時間後から 同じ送信元（2.57.122.xxx）が再訪し、12月3日未明までに計134件の追加アクセス がありました。 同時期に公表された Perplexity への自律型AI攻撃（Cairn）と実測ログを比較すると、次の3点が見えてきます。 エラー応答を見て行動を切り替えた ]]></summary>
+        <content type="html"><![CDATA[先に結論を言います おとりサーバー（ハニーポット）のMCP応答を「エラーを正しく返す動的仕様」へ改修したところ、その約2時間後から 同じ送信元（2.57.122.xxx）が再訪し、12月3日未明までに計134件の追加アクセス がありました。 同時期に公表された Perplexity への自律型AI攻撃（Cairn）と実測ログを比較すると、次の3点が見えてきます。 エラー応答を見て行動を切り替えた 改修後のハニーポットがSQL構文エラー（ダブルクォート誤用）を返したところ、約11秒後にシングルクォートへ修正して全7テーブルを抽出しました。また、足止めトラップ（Tarpit）では最大270秒...]]></content>
+        <author>
+            <name>ヌルソフト@AI_Teck_PoC</name>
+        </author>
+        <published>2026-12-05T06:56:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub の「○○ Pro Win」「デスクトップ版」を見分ける — gh コマンドで確かめる手順 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/chukidx_dev/articles/github-fake-desktop-repos-check</id>
+        <link href="https://zenn.dev/chukidx_dev/articles/github-fake-desktop-repos-check"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--_Gk_wvE6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GitHub%2520%25E3%2581%25AE%25E3%2580%258C%25E2%2597%258B%25E2%2597%258B%2520Pro%2520Win%25E3%2580%258D%25E3%2580%258C%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%2583%25E3%2583%2597%25E7%2589%2588%25E3%2580%258D%25E3%2582%2592%25E8%25A6%258B%25E5%2588%2586%25E3%2581%2591%25E3%2582%258B%2520%25E2%2580%2594%2520gh%2520%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2581%25A7%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%25E6%2589%258B%25E9%25A0%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25B8%25AD%25E5%25B0%258FDX%25E3%2583%25A9%25E3%2583%259C%2528chukidx%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UyZTIzYmM5NzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T06:52:12.000Z</updated>
+        <summary type="html"><![CDATA[この記事を読むと得られること GitHub で配られている「非公式デスクトップ版」「制限解除版」が怪しいかどうかを、数分で判断する観点がわかる gh コマンド(GitHub 公式のコマンドラインツール)で、作成日・アカウントの経歴・リリースの中身を確かめる手順が使える 社員に配れる「入れる前の確認リスト」が手に入る 社員の PC を管理している情シス・兼任 SE の方 「GitHub にあるから安]]></summary>
+        <content type="html"><![CDATA[この記事を読むと得られること GitHub で配られている「非公式デスクトップ版」「制限解除版」が怪しいかどうかを、数分で判断する観点がわかる gh コマンド(GitHub 公式のコマンドラインツール)で、作成日・アカウントの経歴・リリースの中身を確かめる手順が使える 社員に配れる「入れる前の確認リスト」が手に入る 社員の PC を管理している情シス・兼任 SE の方 「GitHub にあるから安全そう」と言われて、うまく反論できなかった方 有名ソフトの無料版・デスクトップ版を見つけて、入れてよいか迷っている個人開発者の方 有名ソフトの「Pro Win」「デスクトップ版」「制限解除版」を...]]></content>
+        <author>
+            <name>中小DXラボ(chukidx)</name>
+        </author>
+        <published>2026-12-05T06:52:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code を無人で回す前に入れる「関所」5 本 — 台帳・承認の段・フックの動く実装と試験 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/sekisyo_note/books/claude-code-sekisho-5</id>
+        <link href="https://zenn.dev/sekisyo_note/books/claude-code-sekisho-5"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--UQ7IIaL_--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci8zZTM3NDJiZTBhLnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE" type="image/jpg"/>
+        <updated>2026-12-05T06:32:13.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code に定期実行や長い作業を任せ始めると、決まりの文（CLAUDE.md）に書いた「してはいけないこと」が、会話が長くなったり変わったりしたときに抜けます。この本は、決まりを「お願い」から「改札」に移すための、動くフック 5 本と、その試験をまとめたものです。1 人の事業を Claude Code の複数の会話と定期実行で回している現場で、実際に使っているものを、名前と中身を一般]]></summary>
+        <content type="html"><![CDATA[Claude Code に定期実行や長い作業を任せ始めると、決まりの文（CLAUDE.md）に書いた「してはいけないこと」が、会話が長くなったり変わったりしたときに抜けます。この本は、決まりを「お願い」から「改札」に移すための、動くフック 5 本と、その試験をまとめたものです。1 人の事業を Claude Code の複数の会話と定期実行で回している現場で、実際に使っているものを、名前と中身を一般化して載せています。【この本で手に入るもの】・関所 1：台帳に無い定期実行を、作る・再開する直前に止める・関所 2：秘密の値（鍵・トークン・Cookie）を読ませない・表示させない・関所 3：決めたフォルダの外に書かせない／関所そのものを AI に書き換えさせない・関所 4：強制プッシュと、決めた場所以外のまとめ削除を止める・関所 5：無人の回だけ、ブラウザとウェブの行き先を許可の表に絞る・それぞれの試験（合わせて 287 件。無料の第 2 章の 22 件を含む）と、設定ファイルの見本、関所を人の手で当てる道具・「どこまで AI が自分で進め、どこから人に聞くか」を 4 段に分けた承認の表のひ]]></content>
+        <author>
+            <name>関所ノート</name>
+        </author>
+        <published>2026-12-05T06:32:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIの安全性は数学で保証できるのか――Lean 4・AWS・AnthropicとAIアシュアランス | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/dantarg/articles/ai-assurance-02-formal-verification</id>
+        <link href="https://zenn.dev/dantarg/articles/ai-assurance-02-formal-verification"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s---2km3gJH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E5%25AE%2589%25E5%2585%25A8%25E6%2580%25A7%25E3%2581%25AF%25E6%2595%25B0%25E5%25AD%25A6%25E3%2581%25A7%25E4%25BF%259D%25E8%25A8%25BC%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25E2%2580%2595%25E2%2580%2595Lean%25204%25E3%2583%25BBAWS%25E3%2583%25BBAnthropic%25E3%2581%25A8AI%25E3%2582%25A2%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B0%258F%25E9%2587%258E%2520%25E6%2598%25AD%25E4%25B9%2585%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyMjQ1NWIzNzEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T04:07:34.000Z</updated>
+        <summary type="html"><![CDATA[AIアシュアランス集中連載 第2回（全5回） 数学的に証明された、と聞くと安心します。でも、ちょっと待ってください。何が証明されたのでしょうか。 形式証明は、明示された定義と前提の下で命題が成立することを保証します。それだけでAIシステム全体の安全性、現場での性能、法令適合性まで保証するわけではありません。 AIアシュアランス（AI Assurance）の手段として、形式検証（Formal Ver]]></summary>
+        <content type="html"><![CDATA[AIアシュアランス集中連載 第2回（全5回） 数学的に証明された、と聞くと安心します。でも、ちょっと待ってください。何が証明されたのでしょうか。 形式証明は、明示された定義と前提の下で命題が成立することを保証します。それだけでAIシステム全体の安全性、現場での性能、法令適合性まで保証するわけではありません。 AIアシュアランス（AI Assurance）の手段として、形式検証（Formal Verification）は重要です。今回は、証明の価値を正しく実装へ接続する方法を考えます。 第1回：AIアシュアランスとは何かで示した評価基準のうち、数学的保証を掘り下げます。 例えば倉庫の温度が...]]></content>
+        <author>
+            <name>小野 昭久</name>
+        </author>
+        <published>2026-12-05T04:07:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rex を cmux・Orca と比較｜iPhone から Tailscale で繋ぐ安全性を、直近の脆弱性8件と自分の Mac の版で点検 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/yuyalab/articles/75cb778ec8ce0a</id>
+        <link href="https://zenn.dev/yuyalab/articles/75cb778ec8ce0a"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--zQf_K7Zb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rex%2520%25E3%2582%2592%2520cmux%25E3%2583%25BBOrca%2520%25E3%2581%25A8%25E6%25AF%2594%25E8%25BC%2583%25EF%25BD%259CiPhone%2520%25E3%2581%258B%25E3%2582%2589%2520Tailscale%2520%25E3%2581%25A7%25E7%25B9%258B%25E3%2581%2590%25E5%25AE%2589%25E5%2585%25A8%25E6%2580%25A7%25E3%2582%2592%25E3%2580%2581%25E7%259B%25B4%25E8%25BF%2591%25E3%2581%25AE%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A78%25E4%25BB%25B6%25E3%2581%25A8...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yuyalab%2540%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYxMzI5MDkzYzkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T03:31:15.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code や Codex を、外出先の iPhone から見たり承認したりしたい人向けです。Rex・cmux・Orca を公式情報で比べ、「Tailscale 経由で iPhone から繋いで大丈夫か」を、直近の Tailscale の脆弱性 8 件（TS-2026-012〜019）の bulletin と、自分の Mac の版・設定で点検しました。iPhone 側の版と、Rex の]]></summary>
+        <content type="html"><![CDATA[Claude Code や Codex を、外出先の iPhone から見たり承認したりしたい人向けです。Rex・cmux・Orca を公式情報で比べ、「Tailscale 経由で iPhone から繋いで大丈夫か」を、直近の Tailscale の脆弱性 8 件（TS-2026-012〜019）の bulletin と、自分の Mac の版・設定で点検しました。iPhone 側の版と、Rex の接続方式は、この点検では未確認です。 凡例です。表の「判断」「優先度」「今回の影響」列と、【判断】の付いた見出しが自分の判断です。自分の Mac の版と設定は「自分の環境を点検したら」の節の実測...]]></content>
+        <author>
+            <name>yuyalab@個人開発</name>
+        </author>
+        <published>2026-12-05T03:31:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【2026/11/17】agent-frameworkのPyPI侵害——importせずに動く.pthフックと手元の点検方法 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/sktt_panda/articles/pypi-agent-framework-pth-stealer-2026-11</id>
+        <link href="https://zenn.dev/sktt_panda/articles/pypi-agent-framework-pth-stealer-2026-11"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--cTot36yW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%25902026%252F11%252F17%25E3%2580%2591agent-framework%25E3%2581%25AEPyPI%25E4%25BE%25B5%25E5%25AE%25B3%25E2%2580%2594%25E2%2580%2594import%25E3%2581%259B%25E3%2581%259A%25E3%2581%25AB%25E5%258B%2595%25E3%2581%258F.pth%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A8%25E6%2589%258B%25E5%2585%2583...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B5%25E3%2582%25AF%25E3%2583%2583%25E3%2581%25A8%25E3%2581%25B1%25E3%2582%2593%25E3%2581%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZmQ3ZjA3ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T03:10:38.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月17日、Microsoft の AI エージェント用フレームワーク agent-framework の PyPI パッケージに、認証情報を盗むコードが入ったバージョン（1.26.1・1.26.2）が公開された。月に約19万回ダウンロードされるパッケージで、約1時間で削除された 仕込まれたのは .pth ファイルだ。Python は起動のたびに site-packages の .pt]]></summary>
+        <content type="html"><![CDATA[2026年11月17日、Microsoft の AI エージェント用フレームワーク agent-framework の PyPI パッケージに、認証情報を盗むコードが入ったバージョン（1.26.1・1.26.2）が公開された。月に約19万回ダウンロードされるパッケージで、約1時間で削除された 仕込まれたのは .pth ファイルだ。Python は起動のたびに site-packages の .pth を読み、import で始まる行を実行する。そのため、agent_framework を一度も import しなくても、インストールした環境で Python を起動しただけで盗み出しが動い...]]></content>
+        <author>
+            <name>サクッとぱんだ</name>
+        </author>
+        <published>2026-12-05T03:10:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CAバンドルを固定しても、通信がそれを読むとは限らない | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/miyakona/articles/ca-bundle-does-not-select-trust-store</id>
+        <link href="https://zenn.dev/miyakona/articles/ca-bundle-does-not-select-trust-store"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--glDfv8vn--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:CA%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%25E3%2583%25AB%25E3%2582%2592%25E5%259B%25BA%25E5%25AE%259A%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E9%2580%259A%25E4%25BF%25A1%25E3%2581%258C%25E3%2581%259D%25E3%2582%258C%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2580%25E3%2581%25A8%25E3%2581%25AF%25E9%2599%2590%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:miyakona%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0MzEzNDFiODYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T03:10:36.000Z</updated>
+        <summary type="html"><![CDATA[CAを信頼する一覧から外すために、Pythonのcertifiを修正版へ固定しました。certifiは、TLSでサーバー証明書を検証するときに使う、信頼する認証局の証明書をまとめたパッケージです。 AIエージェントが作った最初の変更説明には「どの通信もこのバンドルで検証しているので、対象のCAを信頼している状態ではない」とありました。ところが、実行イメージの中で確かめ直すと、標準ライブラリのurl]]></summary>
+        <content type="html"><![CDATA[CAを信頼する一覧から外すために、Pythonのcertifiを修正版へ固定しました。certifiは、TLSでサーバー証明書を検証するときに使う、信頼する認証局の証明書をまとめたパッケージです。 AIエージェントが作った最初の変更説明には「どの通信もこのバンドルで検証しているので、対象のCAを信頼している状態ではない」とありました。ところが、実行イメージの中で確かめ直すと、標準ライブラリのurllib、SDK同梱のHTTPクライアント、curl_cffiはOSのCAストアを読んでいました。最初の説明は誤りでした。 きっかけは、eMudhra / emSignの中間CAの鍵に関する問題を...]]></content>
+        <author>
+            <name>miyakona</name>
+        </author>
+        <published>2026-12-05T03:10:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[pnpm 12.24 以降の pnpm approve は CI で exit 1。置き換え先と版を上げる判断 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/nabeyan_dev/articles/fsfn-pnpm-approve-ci-exit1</id>
+        <link href="https://zenn.dev/nabeyan_dev/articles/fsfn-pnpm-approve-ci-exit1"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--lWT7SvP_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:pnpm%252012.24%2520%25E4%25BB%25A5%25E9%2599%258D%25E3%2581%25AE%2520pnpm%2520approve%2520%25E3%2581%25AF%2520CI%2520%25E3%2581%25A7%2520exit%25201%25E3%2580%2582%25E7%25BD%25AE%25E3%2581%258D%25E6%258F%259B%25E3%2581%2588%25E5%2585%2588%25E3%2581%25A8%25E7%2589%2588%25E3%2582%2592%25E4%25B8%258A%25E3%2581%2592%25E3%2582%258B%25E5%2588%25A4%25E6%2596%25AD%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%258A%25E3%2583%2599%25E3%2582%2584%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdhZmMyZTkyYWMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T02:50:05.000Z</updated>
+        <summary type="html"><![CDATA[pnpm 12.24.0 で pnpm approve の扱いが変わったと聞いて、CI のスクリプトに pnpm approve を置いてる身としては気になったんで試した。12.23.0・12.24.0・12.25.1 を同じ小さなプロジェクトで動かして、終了コードと pnpm-workspace.yaml に書かれる中身を比べてる。手順の全部は正本に任せて、ここでは「で、自分のリポジトリはどうす]]></summary>
+        <content type="html"><![CDATA[pnpm 12.24.0 で pnpm approve の扱いが変わったと聞いて、CI のスクリプトに pnpm approve を置いてる身としては気になったんで試した。12.23.0・12.24.0・12.25.1 を同じ小さなプロジェクトで動かして、終了コードと pnpm-workspace.yaml に書かれる中身を比べてる。手順の全部は正本に任せて、ここでは「で、自分のリポジトリはどうするの」を決めるところだけ書くで。 2026-11-30 時点で npm の latest は 12.23.0 のままで、12.24 以降は next-12 タグや。12.24 以降を...]]></content>
+        <author>
+            <name>ナベやん</name>
+        </author>
+        <published>2026-12-05T02:50:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【Gemini × AWS】JSONキーを置かずにセキュアに呼び出す構成をまとめてみた | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/solvio/articles/83a70ae7569365</id>
+        <link href="https://zenn.dev/solvio/articles/83a70ae7569365"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--I7Q_Cocd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Gemini%2520%25C3%2597%2520AWS%25E3%2580%2591JSON%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%2592%25E7%25BD%25AE%25E3%2581%258B%25E3%2581%259A%25E3%2581%25AB%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2582%25A2%25E3%2581%25AB%25E5%2591%25BC%25E3%2581%25B3%25E5%2587%25BA%25E3%2581%2599%25E6%25A7%258B%25E6%2588%2590%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:sho_%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhlNjEyZGFhZWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Solvio%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiNzlmZTE0Y2MuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T01:40:11.000Z</updated>
+        <summary type="html"><![CDATA[前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持]]></summary>
+        <content type="html"><![CDATA[前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持ち続けることになりますし、JSONキーにいたっては発行したときのファイルが手元に残っていたりします。 GCPのWorkload Identity Federation（以下WIF）を使うと、キー...]]></content>
+        <author>
+            <name>sho_</name>
+        </author>
+        <published>2026-12-05T01:40:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MCPのuvx固定が5週間で15通りに変化。依存ドリフトを止めるロック手順 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/nalt/articles/mcp-uvx-dependency-drift-security</id>
+        <link href="https://zenn.dev/nalt/articles/mcp-uvx-dependency-drift-security"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s---sv1FTSF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:MCP%25E3%2581%25AEuvx%25E5%259B%25BA%25E5%25AE%259A%25E3%2581%258C5%25E9%2580%25B1%25E9%2596%2593%25E3%2581%25A715%25E9%2580%259A%25E3%2582%258A%25E3%2581%25AB%25E5%25A4%2589%25E5%258C%2596%25E3%2580%2582%25E4%25BE%259D%25E5%25AD%2598%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2595%25E3%2583%2588%25E3%2582%2592%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E6%2589%258B%25E9%25A0%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nalt%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBkZDQ3YTZmZjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-05T01:26:11.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code や Cursor の設定ファイルに uvx mcp-server-xxx==1.2.3 とバージョンを書いたから、自分の MCP サーバーは安全だと思っていませんか。 実はトップレベルのバージョンを固定しても、キャッシュの破棄や環境の再構築が起きるタイミングで裏側の依存ライブラリが PyPI から新しく解決され、中身が入れ替わることがあります。セキュリティ企業 Coreli]]></summary>
+        <content type="html"><![CDATA[Claude Code や Cursor の設定ファイルに uvx mcp-server-xxx==1.2.3 とバージョンを書いたから、自分の MCP サーバーは安全だと思っていませんか。 実はトップレベルのバージョンを固定しても、キャッシュの破棄や環境の再構築が起きるタイミングで裏側の依存ライブラリが PyPI から新しく解決され、中身が入れ替わることがあります。セキュリティ企業 Corelight の調査では、設定を一切変えていない MCP サーバーが5週間で15通りの異なる依存関係セットで動作していました。 この記事では、なぜ uvx のバージョン固定が効かないのかを仕組みから解...]]></content>
+        <author>
+            <name>nalt</name>
+        </author>
+        <published>2026-12-05T01:26:11.000Z</published>
+    </entry>
+</feed>

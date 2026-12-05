@@ -1,0 +1,830 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "GitHub Security Advisory - Translated Japanese｜企業テックブログRSS",
+    "home_page_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/",
+    "feed_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/feeds/feed.json",
+    "description": "GitHub Security Advisory - Translated Japanese：enの記事を日本語に翻訳してまとめたRSSフィード",
+    "icon": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://github.com/advisories/GHSA-9239-v992-p74f",
+            "content_html": "インフォメーション GHSA-23hp-3jrh-7fpw に追加された maxDecompressionRatio ガード tar は、既に膨脹した出力を材料化したため、バウンディングではなく割り当てを観察します。 tar.t()/tar.x() を渡すことができるリモート、未認証のパーティーは、在庫設定で 65,608 バイトでサービスを拒否することができます。 DetailsThe check は、デコンプレッサーの 'data' イベントから実行され、ノード zlib の同期 _process に呼び出して1回発火します。 チャンク — chunk の出力を全て入力すると、 src/parse.ts:550-555this[UNZIP].on('data', chunk =&gt; { if (this[CHECKDECOMPRESSIONRATIO](chunk) { この[CONSUMECHUNK](chunk) }}) 圧縮バイトは write() ごとにクレジットされますので、ガードの解像度は、コーデックの出力ではなく、コーデックの書き込みサイズです。単一の大きな書き込みは、",
+            "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+            "title": "[tar] ノード-tar: 無制限のメモリ割り当てによるサービス拒否 maxDecompressionRatio | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "インフォメーション GHSA-23hp-3jrh-7fpw に追加された maxDecompressionRatio ガード tar は、既に膨脹した出力を材料化したため、バウンディングではなく割り当てを観察します。 tar.t()/tar.x() を渡すことができるリモート、未認証のパーティーは、在庫設定で 65,608 バイトでサービスを拒否することができます。 DetailsThe chec",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-05T00:16:01.000Z",
+            "date_published": "2026-12-05T00:16:01.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[tar] node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+                "translatedTitle": "[tar] ノード-tar: 無制限のメモリ割り当てによるサービス拒否 maxDecompressionRatio",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+            "content_html": "ImpactOn Windowsは、共有された厳格なロックの主張ディレクトリへの読み取りアクセスを備えたローカルアカウントで、後でStrictSoftFileLockの買収をタイムアウトに遅れることができます。 これは、中断された買収によって残された高齢者のプライベートレコードが必要です。 観察された効果は、遅延取得でした。 欠陥のあるバージョンと緩和 確認された影響を受ける: = 4.2.12. 4.3.0 へのアップグレード。 Windows の取得は、プライベートレコードを検証し、所定の場所に残します。 ディレクトリと継承されたファイル ACL を介してアクセスを制限します。 繰り返し割込みはレコードを蓄積し、スキャンを遅くすることができます。 手動で秘密のレコードをクリーンアップする前に、ロックのすべてのユーザーを停止します。 PR #1045Creditsの修正 PR #989: REVIEW-989-private-reclaim.Referenceshttps://github.adcom/tox-dev/filelock/security/advisories/GHSA",
+            "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+            "title": "[filelock] ファイルロック: 読み取り専用ローカルアカウントは、Windows上で厳格なロック取得を固定することができます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Windowsは、共有された厳格なロックの主張ディレクトリへの読み取りアクセスを備えたローカルアカウントで、後でStrictSoftFileLockの買収をタイムアウトに遅れることができます。 これは、中断された買収によって残された高齢者のプライベートレコードが必要です。 観察された効果は、遅延取得でした。 欠陥のあるバージョンと緩和 確認された影響を受ける: = 4.2.12.",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:52:20.000Z",
+            "date_published": "2026-12-04T22:52:20.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Read-only local account can stall strict lock acquisition on Windows",
+                "translatedTitle": "[filelock] ファイルロック: 読み取り専用ローカルアカウントは、Windows上で厳格なロック取得を固定することができます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+            "content_html": "ImpactOn POSIXは、SQLiteロックデータベースの親ディレクトリへのアクセスを書き込み、ReadWriteLockの初期化と取得は、ロックがフリーであっても、要求されたタイムアウトを過ぎて実行することができます。 AsyncReadWriteLock はイベントループスレッドで同じバックエンドを構成しているため、遅い初期化は他のタスクを遅延させることもできます。 欠陥のあるバージョンと緩和 確認された影響を受ける: = 4.2.12. 4.3.0 へのアップグレード。 デッドホルダーのクリーンアップは、ディレクトリエントリ間の50 msの予算を確認し、後続の接続を再開できます。 個々のファイルシステム操作は、その予算を上回ることができ、指示されていないリンクは残ることができます。 信頼できるアカウントでのみ書き込み可能なディレクトリにデータベースを保持します。 スティッキービットは、新しいディレクトリエントリを許可します。 PR #1096Credits 11月 18, 2026 のファイルロックのセキュリティレビュー: ANT-2026-W2TXGKZX.Referen",
+            "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+            "title": "[filelock] ファイルロック: 共有ディレクトリエントリの遅延はタイムアウトを超えてロックを書き込みます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn POSIXは、SQLiteロックデータベースの親ディレクトリへのアクセスを書き込み、ReadWriteLockの初期化と取得は、ロックがフリーであっても、要求されたタイムアウトを過ぎて実行することができます。 AsyncReadWriteLock はイベントループスレッドで同じバックエンドを構成しているため、遅い初期化は他のタスクを遅延させることもできます。 欠陥のあるバージョン",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:51:58.000Z",
+            "date_published": "2026-12-04T22:51:58.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Shared-directory entries delay read-write locks beyond timeout",
+                "translatedTitle": "[filelock] ファイルロック: 共有ディレクトリエントリの遅延はタイムアウトを超えてロックを書き込みます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+            "content_html": "ImpactOn Windowsは、ドライブルートディレクトリを作成することを可能にするローカルアカウントで、SoftFileLockとMarkerSoftFileLockによって記録された所有者のアイデンティティに影響を与えることができます。 ホルダーが死ぬと、後でプロセスは、リモートホールド用のデッドオーナーのマーカーを間違いなくし、ロックを利用できなくなったままにすることができます。 欠陥のあるバージョンと緩和 確認された影響を受ける: = 4.2.12. 4.3.0 へのアップグレード。 Windows は Linux PID の名前空間プローブをスキップします。 適切なWindows FileLockを使用してください。 既存のストランドマークアでは、ブレイク_lock() を使用する前に、ホルダーが終了していることを確認します。 有限寿命は、ライブホルダーの有効期限が切れることもあります。 PR #1036CreditsScan filelock-20261116-009; ANT-2026-K9PQD1EN.Referenceshttps://github.com/tox",
+            "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+            "title": "[filelock] ファイルロック: 植えられたWindowsパスは民間のソフトロックの回復を防ぎます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Windowsは、ドライブルートディレクトリを作成することを可能にするローカルアカウントで、SoftFileLockとMarkerSoftFileLockによって記録された所有者のアイデンティティに影響を与えることができます。 ホルダーが死ぬと、後でプロセスは、リモートホールド用のデッドオーナーのマーカーを間違いなくし、ロックを利用できなくなったままにすることができます。 欠陥の",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:51:31.000Z",
+            "date_published": "2026-12-04T22:51:31.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Planted Windows path prevents private soft-lock recovery",
+                "translatedTitle": "[filelock] ファイルロック: 植えられたWindowsパスは民間のソフトロックの回復を防ぎます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+            "content_html": "ImpactOn Windowsは、SQLiteロックデータベースへのアクセスを読み取り、別のローカルアカウントは、AsyncReadWriteLock取得のキャンセルを遅らせることができます。 タスクとアプリケーションのシャットダウンは、タスクの期限を過ぎて、ロックのタイムアウトまで待つことができます。 古いデータベースと意図的に共有されたデータベースは、必要なアクセスを付与することができます。 欠陥のあるバージョンと緩和 確認された影響を受ける: = 4.2.12. 4.3.0 へのアップグレード。 中断された取得は、試行間でワーカーを停止できるようになりました。 ロック構造はまだ独自の5秒のデータベースオープン予算を持っています。 サービスアカウントへの読み取りアクセスを制限し、シャットダウンに適した有限ロックタイムアウトを設定します。 PR #1059CreditsScan filelock-20261116-009の修正; 見つける ANT-2026-YNJD4Y2W.Referenceshttps://github.com/tox-dev/filelock/security",
+            "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+            "title": "[filelock] ファイルロック: 読みやすいデータベースのoplockは、Windows上で非同期のキャンセルを遅らせます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Windowsは、SQLiteロックデータベースへのアクセスを読み取り、別のローカルアカウントは、AsyncReadWriteLock取得のキャンセルを遅らせることができます。 タスクとアプリケーションのシャットダウンは、タスクの期限を過ぎて、ロックのタイムアウトまで待つことができます。 古いデータベースと意図的に共有されたデータベースは、必要なアクセスを付与することができます。",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:51:01.000Z",
+            "date_published": "2026-12-04T22:51:01.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Readable database oplock delays async cancellation on Windows",
+                "translatedTitle": "[filelock] ファイルロック: 読みやすいデータベースのoplockは、Windows上で非同期のキャンセルを遅らせます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+            "content_html": "ImpactA Linux のユーザ名空間は、非関連ホストアカウントの UID と同じオーバーフローを報告できます。 名前空間がホストとスティッキーロックディレクトリを共有すると、SoftReadWriteLockは、別のアカウントのプロトコルツリーを信頼して、ライターがロックを保持している間にリーダーを認めることができます。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 所有権チェックは、所有権の証明として一致する数値IDを扱う代わりに、あいまいなオーバーフローUIDを拒否します。 PR #977ワークアラウンド 信頼できるアカウントがプロトコルツリーを供給または交換できない、確認された、マップされた所有者でロックディレクトリを使用します。 OSSスキャナ(ANT-2026-50TKW02X)で報告されたクレジット。参考文献https://github.com/tox-dev/filelock/security/advisories/GHSA-7mx6-8qvh-pvc4https://nvd.n",
+            "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+            "title": "[filelock] ファイルロック: Linux オーバーフロー UID は、攻撃者所有のロックツリーを認める | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactA Linux のユーザ名空間は、非関連ホストアカウントの UID と同じオーバーフローを報告できます。 名前空間がホストとスティッキーロックディレクトリを共有すると、SoftReadWriteLockは、別のアカウントのプロトコルツリーを信頼して、ライターがロックを保持している間にリーダーを認めることができます。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 で",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:50:36.000Z",
+            "date_published": "2026-12-04T22:50:36.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Linux overflow UID can admit attacker-owned lock trees",
+                "translatedTitle": "[filelock] ファイルロック: Linux オーバーフロー UID は、攻撃者所有のロックツリーを認める",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+            "content_html": "ImpactInは、スティッキービットなしでグループ書き込み可能なディレクトリで、StrictSoftFileLockは、そのコーディネートディレクトリのロックアカウントが所有する関連のないディレクトリを間違えるでしょう。 そのディレクトリの権限を変更し、その中のクレームディレクトリを作成し、他のユーザーへのアクセスを中断することができます。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 ロックは、許可を変更する前に、クレームディレクトリとそのエントリをチェックします。 広報 #978Workaround 他のアカウントがエントリの名前を変更できない信頼できる親ディレクトリを使用します。 OSSスキャナ(ANT-2026-8ERL4V7J)の報告。参考文献https://github.com/tox-dev/filelock/security/advisories/GHSA-gqj6-5294-r46rhttps://nvd.nist.govv/vuln/detail/CVE-2026-144381",
+            "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+            "title": "[filelock] ファイルロック: 厳密な柔らかいロックはchmod無関係のディレクトリできます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactInは、スティッキービットなしでグループ書き込み可能なディレクトリで、StrictSoftFileLockは、そのコーディネートディレクトリのロックアカウントが所有する関連のないディレクトリを間違えるでしょう。 そのディレクトリの権限を変更し、その中のクレームディレクトリを作成し、他のユーザーへのアクセスを中断することができます。 欠陥のあるバージョンと修正 影響を受けたバージョンは ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:50:04.000Z",
+            "date_published": "2026-12-04T22:50:04.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Strict soft lock can chmod unrelated directory",
+                "translatedTitle": "[filelock] ファイルロック: 厳密な柔らかいロックはchmod無関係のディレクトリできます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+            "content_html": "ImpactA ReadWriteLock データベースは、共有されたディレクトリがプライベートに変更された後、信頼できないSQLiteジャーナルを保持することができます。 データベースを開くと、ロックアカウントが読み取り、削除する権限を持つ関連のないファイルを削除できます。 ディレクトリのパーミッションの変更は、既存のジャーナルを削除しません。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 SQLite 側ファイルが存在する場合、ロックはプライベートなハードリンクを介してデータベースを開きます。 PR #976WorkaroundBeforeのアップグレードは、新しいプライベートロックディレクトリとデータベースを使用します。 ロックが保持されていないまま全ての参加者と移動を調整します。 OSSスキャナ(ANT-2026-J39GB53S)の報告。参考URLhttps://github.com/tox-dev/filelock/security/advisories/GHSA-hjx8-83j4-9",
+            "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+            "title": "[filelock] ファイルロック: ReadWriteLock は、左上 SQLite ジャーナルからプライベートファイルを削除できます。 | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactA ReadWriteLock データベースは、共有されたディレクトリがプライベートに変更された後、信頼できないSQLiteジャーナルを保持することができます。 データベースを開くと、ロックアカウントが読み取り、削除する権限を持つ関連のないファイルを削除できます。 ディレクトリのパーミッションの変更は、既存のジャーナルを削除しません。 欠陥のあるバージョンと修正 影響を受けたバージョン",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:44:03.000Z",
+            "date_published": "2026-12-04T22:44:03.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+                "translatedTitle": "[filelock] ファイルロック: ReadWriteLock は、左上 SQLite ジャーナルからプライベートファイルを削除できます。",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+            "content_html": "ImpactA SoftReadWriteLockハートビートは、ホルダーレコードデータと関連のないファイルの先頭を上書きできます。 これは、別のアカウントがエントリの名前を変更できる共有ディレクトリと、 inode 番号を再利用するファイルシステムが必要です。 ext4 で上書きが確認されました。 Affected version and Fix影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 ハートビートは、書き込み前のオープン記述子でホルダートークンを検証します。 ミスマッチは、紛失したままホールドをマークします。 修正は、別のアカウントが置換できるロックディレクトリを保護しません。 広報 #982回避 信頼できるアカウントのみがエントリの名前を変更できるディレクトリにロックとそのレコードを保持します。 OSSスキャナ(ANT-2026-CC0VMGLC)の報告。参考文献https://github.com/tox-dev/filelock/security/advisories/GHSA-x3f4-g3q6-f985htt",
+            "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+            "title": "[filelock] ファイルロック: SoftReadWriteLockハートビートは、inode再利用後に犠牲者所有のファイルを上書き | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactA SoftReadWriteLockハートビートは、ホルダーレコードデータと関連のないファイルの先頭を上書きできます。 これは、別のアカウントがエントリの名前を変更できる共有ディレクトリと、 inode 番号を再利用するファイルシステムが必要です。 ext4 で上書きが確認されました。 Affected version and Fix影響を受けたバージョンは 4.2.12 です。 f",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:43:14.000Z",
+            "date_published": "2026-12-04T22:43:14.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+                "translatedTitle": "[filelock] ファイルロック: SoftReadWriteLockハートビートは、inode再利用後に犠牲者所有のファイルを上書き",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+            "content_html": "ImpactDuring stale-markerの回復、SoftFileLockは、別のアカウントが共有されたスティッキーロックディレクトリにエントリを作成することができれば、2つの所有者を認めることができます。 原子名交換をサポートするPOSIXファイルシステムが必要です。 影響を受けた発信者は、そのピアがロックを保持している間、重要なセクションを入力することができます。 感染したバージョンと修正バージョン 4.2.1 から 4.2.12 が影響されます。 filelock 4.3.0以降にアップグレードします。 回復は、公のロックパスから外国の記録を保持します。 広報 #975Workaround 信頼できる参加者だけに書き込み可能なディレクトリにロックを保ちます。 OSSスキャナー(ANT-2026-5VU02NND)によるクレジット報告 参考:https://github.com/tox-dev/filelock/security/advisories/GHSA-69rv-9gxw-r2jhhttps://nvd.nist.gov/vuln/detail/CVE-2026-1",
+            "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+            "title": "[filelock] ファイルロック: SoftFileLockの回復は、外国所有のレコードを介して2つのホルダーを認めることができます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactDuring stale-markerの回復、SoftFileLockは、別のアカウントが共有されたスティッキーロックディレクトリにエントリを作成することができれば、2つの所有者を認めることができます。 原子名交換をサポートするPOSIXファイルシステムが必要です。 影響を受けた発信者は、そのピアがロックを保持している間、重要なセクションを入力することができます。 感染したバージョンと",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:42:51.000Z",
+            "date_published": "2026-12-04T22:42:51.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+                "translatedTitle": "[filelock] ファイルロック: SoftFileLockの回復は、外国所有のレコードを介して2つのホルダーを認めることができます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+            "content_html": "ImpactOn POSIXファイルシステムとアトミックな名前交換、SoftFileLockはアクティブリカバリレコードを放棄として誤認することができます。 別のローカルアカウントが共有されたスティッキーロックディレクトリにマーカーを作成できる場合、Recoveriesは2つの所有者が同じ重要なセクションに入ることができます。 感染したバージョンと修正バージョン 4.2.1 から 4.2.12 が影響されます。 filelock 4.3.0以降にアップグレードします。 回復は、その名前で識別されたプロセスが実行されている間、所定の位置にブレイクレコードを残します。 そのため、PIDの再利用はクリーンアップを遅らせることができます。 広報 #974Workaround 信頼できる参加者だけに書き込み可能なディレクトリにロックを保ちます。 OSSスキャナ(ANT-2026-01PM0HYF)の報告。参考文献https://github.com/tox-dev/filelock/security/advisories/GHSA-gvhc-qmqx-22pqhttps://nvd.nist.g",
+            "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+            "title": "[filelock] ファイルロック: SoftFileLockの回復は、ライブブレイクの名前を介して2つのホルダーを認めることができます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn POSIXファイルシステムとアトミックな名前交換、SoftFileLockはアクティブリカバリレコードを放棄として誤認することができます。 別のローカルアカウントが共有されたスティッキーロックディレクトリにマーカーを作成できる場合、Recoveriesは2つの所有者が同じ重要なセクションに入ることができます。 感染したバージョンと修正バージョン 4.2.1 から 4.2.12 が",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:42:12.000Z",
+            "date_published": "2026-12-04T22:42:12.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: SoftFileLock recovery can admit two holders through a live break name",
+                "translatedTitle": "[filelock] ファイルロック: SoftFileLockの回復は、ライブブレイクの名前を介して2つのホルダーを認めることができます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+            "content_html": "ImpactTwo ReadWriteLock の呼び出し側は、別のアカウントが共有された SQLite ロックデータベースを変更できる場合、書き込みの重要なセクションを入力することができます。 取得が待っている間、データベースが書き込み・アヘッド・ロギング(WAL)に変化すると、重複が発生することがあります。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 トランザクションを開始した後、ロックはSQLiteのアクティブジャーナルモードを確認し、WALトランザクションを拒否します。 PR #980Workaround信頼される参加者に、ロックデータベースとそのディレクトリへのアクセスを制限します。 OSSスキャナ(ANT-2026-HQPO34NX)の報告。参考文献https://github.com/tox-dev/filelock/security/advisories/GHSA-vggp-mrgc-7g8jhttps://nvd.nist.govvvuln/detail/CVE-2026-144",
+            "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+            "title": "[filelock] ファイルロック: ReadWriteLock は WAL ヘッダレース後のオーバーラップを保持している | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactTwo ReadWriteLock の呼び出し側は、別のアカウントが共有された SQLite ロックデータベースを変更できる場合、書き込みの重要なセクションを入力することができます。 取得が待っている間、データベースが書き込み・アヘッド・ロギング(WAL)に変化すると、重複が発生することがあります。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filel",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:41:08.000Z",
+            "date_published": "2026-12-04T22:41:08.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: ReadWriteLock write holds overlap after WAL header race",
+                "translatedTitle": "[filelock] ファイルロック: ReadWriteLock は WAL ヘッダレース後のオーバーラップを保持している",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+            "content_html": "ImpactWriteLock 生成ディレクトリへのアクセスを記述したアカウントは、タイムアウトを超えて取得スキャンを維持し、CPUを消費することができます。 書き込み取得時にオーバーランを確認しました。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 各世代のスキャンには作業限界があり、スキャン間での期限を確認することができます。 進行中のスキャンは、タイムアウトを遅らせることができます。 PR #981Workaroundロックの生成ディレクトリとその親へのアクセスを信頼できる参加者に制限します。 OSSスキャナ(ANT-2026-9RZ0TW4O)で報告されたクレジット。参照https://github.com/tox-dev/filelock/security/advisories/GHSA-j77v-qg7h-37qrhttps://nvd.nist.govvuln/detail/CVE-2026-144387https://github.com/tox-dev/filelock/pull/",
+            "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+            "title": "[filelock] ファイルロック: SoftReadWriteLock のタイムアウトは、成長した世代ログでオーバーラン | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactWriteLock 生成ディレクトリへのアクセスを記述したアカウントは、タイムアウトを超えて取得スキャンを維持し、CPUを消費することができます。 書き込み取得時にオーバーランを確認しました。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 各世代のスキャンには作業限界があり、スキャン間での期限を確認",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:40:47.000Z",
+            "date_published": "2026-12-04T22:40:47.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: SoftReadWriteLock timeout overrun on growing generation log",
+                "translatedTitle": "[filelock] ファイルロック: SoftReadWriteLock のタイムアウトは、成長した世代ログでオーバーラン",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+            "content_html": "ImpactTwo ReadWriteLock 発信者は、共有 SQLite データベースが SQLite が読み取り専用として扱う書き込み形式を広告する場合、書き込みロックを両方取得できます。 別のアカウントは、ロックデータベースへのアクセスを書く必要があります。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。 ロックは、ホールドを付与する前にサポートされていないSQLite書き込みフォーマットを拒否します。 PR #979Workaround 信頼できる参加者に、ロックデータベースとそのディレクトリへのアクセスを制限します。 OSSスキャナ(ANT-2026-8CJFU5GI)の報告。参考文献https://github.com/tox-dev/filelock/security/advisories/GHSA-v72p-9mx4-gh3chttps://nvd.nist.govvv/vuln/detail/CVE-2026-144352://github.com/tox-dev-filelock",
+            "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+            "title": "[filelock] ファイルロック: ReadWriteLock の書き込みは、読み取り専用の SQLite ヘッダーの重複を保持します | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactTwo ReadWriteLock 発信者は、共有 SQLite データベースが SQLite が読み取り専用として扱う書き込み形式を広告する場合、書き込みロックを両方取得できます。 別のアカウントは、ロックデータベースへのアクセスを書く必要があります。 欠陥のあるバージョンと修正 影響を受けたバージョンは 4.2.12 です。 filelock 4.3.0以降にアップグレードします。",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:40:23.000Z",
+            "date_published": "2026-12-04T22:40:23.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+                "translatedTitle": "[filelock] ファイルロック: ReadWriteLock の書き込みは、読み取り専用の SQLite ヘッダーの重複を保持します",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+            "content_html": "ImpactOn Linuxは、ロックプロセスが異なるPIDネームスペースから/procマウントを参照したときに、ロックが固定用のライブホルダーを間違っている可能性があります。 同じ数値の PID がその名前空間に関連のないプロセスを識別する場合、そのプロセスの変更は 2 つの所有者を同時に保護されたセクションに許可することができます。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 ロックを4.3.0以降に共有するすべてのプロセスをアップグレードします。 各プロセスの /proc マウントを PID 名空間に合わせて構成します。 Filelockは、マウントが信頼性の高いプロセス開始トークンを供給できないときにPIDベースのライブネスチェックを使用します。 その構成では、PID はデッドホルダーのマーカーを所定の期限が切れるか、オペレータがロックが放棄され、それをクリアしていることを検証するまで、所定の位置に残すことができます。 PR #983 で修正。 CreditsOSS Scanner: ANT-2026-3MQM64BY.Refer",
+            "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+            "title": "[filelock] ファイルロック: 柔らかいロックは外国のprocfsの台紙が付いている重複のホールダーを認めます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Linuxは、ロックプロセスが異なるPIDネームスペースから/procマウントを参照したときに、ロックが固定用のライブホルダーを間違っている可能性があります。 同じ数値の PID がその名前空間に関連のないプロセスを識別する場合、そのプロセスの変更は 2 つの所有者を同時に保護されたセクションに許可することができます。 欠陥のあるバージョンと緩和 影響を受けたリリースは file",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:39:17.000Z",
+            "date_published": "2026-12-04T22:39:17.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+                "translatedTitle": "[filelock] ファイルロック: 柔らかいロックは外国のprocfsの台紙が付いている重複のホールダーを認めます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+            "content_html": "ImpactOn Windowsは、局所的なアカウントで、局所的なソフトロックマーカーへのアクセスを読み取り、呼び出し者の買収タイムアウトを超えて回復を遅らせることができます。 これは、SoftFileLock、MarkerSoftFileLockとSoftFileに影響を与えます 別のプロセスが階段のマーカーの読み取りハンドルの弾道ロックを保持するときリース。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 4.3.0以降へのアップグレード Filelock は、 stale-marker の名前を変更し、キャンセルされた名前を contention として扱います。 ブロックされていないものを含む単一の試みは、名前を変更して約半分の秒を費やすことができます。 親ディレクトリの ACL を介してマーカーへのアクセスを制限します。 PR #984 で修正。 Creditsは、ファイルロックスキャナによって報告: ANT-2026-82MUV4ZM.Referenceshttps://github.com/tox-dev/filelock/se",
+            "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+            "title": "[filelock] ファイルロック: 窓の読書ハンドルのOplockは階段柔らかいロックの回復過去のタイムアウトを保持します | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Windowsは、局所的なアカウントで、局所的なソフトロックマーカーへのアクセスを読み取り、呼び出し者の買収タイムアウトを超えて回復を遅らせることができます。 これは、SoftFileLock、MarkerSoftFileLockとSoftFileに影響を与えます 別のプロセスが階段のマーカーの読み取りハンドルの弾道ロックを保持するときリース。 欠陥のあるバージョンと緩和 影響を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:38:32.000Z",
+            "date_published": "2026-12-04T22:38:32.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+                "translatedTitle": "[filelock] ファイルロック: 窓の読書ハンドルのOplockは階段柔らかいロックの回復過去のタイムアウトを保持します",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+            "content_html": "ImpactOn Unix、ファイルロックのインポート中に一時的なディレクトリの排気は、StrictSoftFileLock出版物で保護を無効にすることができます。 共有された非粘着性ロックディレクトリ内のエントリへのアクセスの名前を変更したローカルアカウントは、同じファイルシステム上のファイルへのアクセスを読むことができます。 確認されたケースは、ディレクトリがアクセスを防止する世界的に読みやすいファイルです。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 4.3.0以降へのアップグレード 機能チェック中の環境障害は、次のリンクなしでリンクするためのランタイムの広告支援を保存します。 Filelockは、ランタイムがそのオプションを高く評価できない場合、取得を拒否することができます。 エントリや祖先の他のアカウントが名前を変更できないロックディレクトリを使用して、機密ファイルの読み取り権限を制限します。 PR #990 で修正。 CreditsOSS Scanner: ANT-2026-E88H6SCI.Referenceshttps:/",
+            "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+            "title": "[filelock] ファイルロック: 一時的な強制排気は、厳密なロック出版物を通してファイルを露出できます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Unix、ファイルロックのインポート中に一時的なディレクトリの排気は、StrictSoftFileLock出版物で保護を無効にすることができます。 共有された非粘着性ロックディレクトリ内のエントリへのアクセスの名前を変更したローカルアカウントは、同じファイルシステム上のファイルへのアクセスを読むことができます。 確認されたケースは、ディレクトリがアクセスを防止する世界的に読みやす",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:22:32.000Z",
+            "date_published": "2026-12-04T22:22:32.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+                "translatedTitle": "[filelock] ファイルロック: 一時的な強制排気は、厳密なロック出版物を通してファイルを露出できます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+            "content_html": "ImpactOn Windows、idle StrictSoftFileLock sendinelへのアクセスを読み取り、ローカルアカウントは、要求されたタイムアウトを超えて取得を遅らせることができます。 パステルのWindowsのオポチュニスティックロック(oplock)は、ノンブロッキング取得中に、オペレーティングシステム内での呼び出し者のスレッドを待機させることができます。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 4.3.0以降へのアップグレード Filelock は、受信者の処理内容、キャンセル、タイムアウトを待ち受けずに、送信インテルを開きます。 参加アカウントへのアクセスを制限する。 この修正は、取得中に送信機を開くカバーします。 PR #987 で修正。 Creditsは、 ANT-2026-9GI58YA1.Referenceshttps://github.com/tox-dev/filelock/security/advisories/GHSA-f37p-fqrx-f498https://nvd.nist.govv/",
+            "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+            "title": "[filelock] ファイルロック: 読み取り専用Oplockは、タイムアウト過去に厳格なロック取得を保持することができます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn Windows、idle StrictSoftFileLock sendinelへのアクセスを読み取り、ローカルアカウントは、要求されたタイムアウトを超えて取得を遅らせることができます。 パステルのWindowsのオポチュニスティックロック(oplock)は、ノンブロッキング取得中に、オペレーティングシステム内での呼び出し者のスレッドを待機させることができます。 欠陥のあるバージ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:22:02.000Z",
+            "date_published": "2026-12-04T22:22:02.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+                "translatedTitle": "[filelock] ファイルロック: 読み取り専用Oplockは、タイムアウト過去に厳格なロック取得を保持することができます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+            "content_html": "ImpactOn POSIX、新しいStrictSoftFileLock sendinelは、グループまたは他の書き込み権限を継承できます。 そのアクセスを持つアカウントは、SoftFileLockクライアントが保護されたセクションに入り、厳格なロックが保持されている間、送信機を変更することができます。 これは、厳しいと遺産のソフトロック間のパスを共有するアプリケーションに影響を与えます。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 4.3.0以降へのアップグレード Filelock は、厳密な感情や主張を作成するときにグループやその他の書き込み権限を削除します。 既存のファイルは、その許可を保持します。 プライベートロックディレクトリを使用します。 別のアカウントが既存の送信者へのアクセスを記述していた場合は、すべてのクライアントを停止し、パスを再利用する前に、送信者を交換してください。 PR #985 で修正。 Creditsは、ファイルロックスキャナによって報告: ANT-2026-IHP04UFY.Referenceshttps:",
+            "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+            "title": "[filelock] ファイルロック: Writable の厳密な sendinel はホールダーの横の柔らかいロックを認めることができます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn POSIX、新しいStrictSoftFileLock sendinelは、グループまたは他の書き込み権限を継承できます。 そのアクセスを持つアカウントは、SoftFileLockクライアントが保護されたセクションに入り、厳格なロックが保持されている間、送信機を変更することができます。 これは、厳しいと遺産のソフトロック間のパスを共有するアプリケーションに影響を与えます。 欠陥の",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:21:35.000Z",
+            "date_published": "2026-12-04T22:21:35.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Writable strict sentinel can admit a soft lock beside its holder",
+                "translatedTitle": "[filelock] ファイルロック: Writable の厳密な sendinel はホールダーの横の柔らかいロックを認めることができます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+            "content_html": "ソリューション async lock は、リリース中に executor 投稿が上昇した後、相互の排除を失うことができます。 スレッドプールは既にリリースをキューに入れている可能性があります。 アプリケーションが同じロックインスタンスを再利用する場合、そのリリースは後で保持し、別のプロセスが入力できるようにすることができます。 Linux では、アプリケーションのプロセスとスレッドの quota を共有するローカルアカウントで、投稿の失敗をトリガーできます。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 4.3.0以降へのアップグレード 排他的なおよびリーダー/ライターのロックを非同期化すると、投稿が失敗したときにキュートなバックエンドコールを解除したり、既に開始したときに結果を解決したりできます。 信頼できないアカウントからアプリケーションのスレッド許容を分離します。 影響を受けるバージョンでは、ロックに依存し、送信失敗後にプロセスを再起動する作業を停止します。 PR #986 の修正。 Creditsは、 ANT-2026-BZ7APG",
+            "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+            "title": "[filelock] ファイルロック: 失敗した非同期リリースは、後者の所有者の下でロック解除することができます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ソリューション async lock は、リリース中に executor 投稿が上昇した後、相互の排除を失うことができます。 スレッドプールは既にリリースをキューに入れている可能性があります。 アプリケーションが同じロックインスタンスを再利用する場合、そのリリースは後で保持し、別のプロセスが入力できるようにすることができます。 Linux では、アプリケーションのプロセスとスレッドの quota ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:21:11.000Z",
+            "date_published": "2026-12-04T22:21:11.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: Failed async release can unlock under a later holder",
+                "translatedTitle": "[filelock] ファイルロック: 失敗した非同期リリースは、後者の所有者の下でロック解除することができます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+            "content_html": "ImpactOn POSIX、SoftReadWriteLockは、その所有者が信頼するプロトコルディレクトリを受け入れることができますが、その許可により、別のアカウントが書き込むことができます。 共有のスティッキーロックの場所では、そのようなディレクトリをコントロールするアカウントは、妥協通知なしで同時ロックを書き込み続けるために2つのプロセスを引き起こす可能性があります。 欠陥のあるバージョンと緩和 影響を受けたリリースは filelock 4.2.12 です。 4.3.0以降へのアップグレード Filelockは、すべてのプロトコルディレクトリの所有権と権限をスティッキーロックの親から確認し、安全でないツリーを拒否します。 プライベートロックディレクトリを使用します。 未安全なツリーが存在している場合は、削除する前にすべてのクライアントを停止し、ファイルロックを再作成します。 PR #988.CreditsOSS スキャナ: ANT-2026-UHV8G0TA.Referenceshttps://github.com/tox-dev/filelock/security/advis",
+            "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+            "title": "[filelock] ファイルロック: SoftReadWriteLock は、移動した書き込み可能なツリーを通して、ライターをオーバーラップすることを認めます | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ImpactOn POSIX、SoftReadWriteLockは、その所有者が信頼するプロトコルディレクトリを受け入れることができますが、その許可により、別のアカウントが書き込むことができます。 共有のスティッキーロックの場所では、そのようなディレクトリをコントロールするアカウントは、妥協通知なしで同時ロックを書き込み続けるために2つのプロセスを引き起こす可能性があります。 欠陥のあるバージョン",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:20:30.000Z",
+            "date_published": "2026-12-04T22:20:30.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[filelock] filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+                "translatedTitle": "[filelock] ファイルロック: SoftReadWriteLock は、移動した書き込み可能なツリーを通して、ライターをオーバーラップすることを認めます",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/shared] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/shared] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/shared] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/shared] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/共有] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/vue-i18n-core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/vue-i18n-core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/vue-i18n-core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/vue-i18n-core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/vue-i18nコア] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core] は、 Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更することができます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core-base] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core-base] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core-base] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@intlify/core-base] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[@intlify/core-base] Vue I18n:エスケープパラメータサニタイザーは要素を開いたままにして、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[petite-vue-i18n] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[petite-vue-i18n] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[petite-vue-i18n] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[petite-vue-i18n] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[petite-vue-i18n] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[petite-vue-i18n] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "content_html": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を閉じるエンドタグは、結果にとどまります。 サーバ(SSR)でページがレンダリングされると、ページの残りの部分は同じHTMLの翻訳に従っており、ブラウザはまだ開いている部分としてそれを解析します。 閉じていない &lt;template&gt; はページの残りの部分を非表示にし、閉じていない &lt;select&gt; はそれを取ります。 &lt;object&gt;&lt;svg&gt;、&lt;table&gt;&lt;svg&gt;、&lt;math&gt;&lt;mi&gt;&lt;svg&gt; で、残りのページは SVG として解析され、後続の &lt;script&gt; は SVG スクリプトになります。その文字参照は実行前にデコードされます。 このページは、&amp;quot などのデータとして、この",
+            "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+            "title": "[petite-vue-i18n] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更できます | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要エスケープパラメータが有効になっている場合(レガシー API の escapeParameterHtml)、Vue I18n は翻訳された HTML を sanitizeTranslatedHtml() でサニタイズします。 sanitizer は HTML のトークナイザーと同じ方法でタグを読み込みますが、要素が開き、閉じる方法ではありません。 翻訳が開いている要素、または翻訳の外側の要素を",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-04T22:15:28.000Z",
+            "date_published": "2026-12-04T22:15:28.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[petite-vue-i18n] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+                "translatedTitle": "[petite-vue-i18n] Vue I18n:エスケープパラメータサニタイザーは要素が開いているので、SSRページの残りの部分が解析される方法を変更できます",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc",
+            "content_html": "概要 CredSweeper GitHub Action は、ユーザ制御の入力を CredSweeper CLI に未加工引数として渡します。 これらのアクション入力に影響を与えることができる攻撃者は、CredSweeper のロード攻撃者-chosen ロギング構成を生成し、Python の logging.config.dictConfig(...) に渡します。 ログ構成は、() キーを介してコール可能な工場をサポートしているため、GitHub Actions ランナーで任意のコマンド実行につながります。 現在の上流チェックアウトに対してテスト:リポジトリ: https://github.com/Samsung/CredSweepercommit: ed491f25ea4d6f766a0b89b5e0a5eb6dc01ae1version: 1.16.0 このアドバイザリーは、影響を受ける範囲を &gt;= 1.11.6 にスコープ付けします。このコンポジット GitHub アクション フォームを含む最初のリリースは、エラーを通過し、未加工 CLI トークンとして直接ハッシュされたもの",
+            "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc",
+            "title": "[サムスン/CredSweeper] CredSweeper GitHub Action 引数のインジェクションにより、 --log_config による任意のコマンド実行が可能 | Security Advisory for Github Actions",
+            "summary": "概要 CredSweeper GitHub Action は、ユーザ制御の入力を CredSweeper CLI に未加工引数として渡します。 これらのアクション入力に影響を与えることができる攻撃者は、CredSweeper のロード攻撃者-chosen ロギング構成を生成し、Python の logging.config.dictConfig(...) に渡します。 ログ構成は、() キーを介し",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-03T01:22:37.000Z",
+            "date_published": "2026-12-03T01:22:37.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[Samsung/CredSweeper] CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+                "translatedTitle": "[サムスン/CredSweeper] CredSweeper GitHub Action 引数のインジェクションにより、 --log_config による任意のコマンド実行が可能",
+                "blogTitle": "Security Advisory for Github Actions",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Aactions",
+                "blogLinkMd5Hash": "087871ca82b856eb22fbc0e3c58220c4",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        }
+    ]
+}
