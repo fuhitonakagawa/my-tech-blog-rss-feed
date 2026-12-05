@@ -11,10 +11,27 @@ const pageUrl = 'https://engineering.mercari.com/blog/';
 const scalar = (value: unknown): string | undefined =>
   Array.isArray(value) && value[0] === 0 && typeof value[1] === 'string' ? value[1] : undefined;
 
-/** 公式一覧の公開時刻は日本時間として解釈し、日付のみのカードを代用しない。 */
+/** 公式一覧の公開時刻は日本時間として解釈し、日付だけの場合は日本時間の0時を使う。 */
 export const parseMercariIndex = (html: string): CustomRssParserFeed => {
   const $ = load(html);
   const items = new Map<string, CustomRssParserItem>();
+  const add = (slug: string, rawTitle: string, isoDate: string): void => {
+    const title = removeInvalidUnicode(rawTitle).trim();
+    const link = `${pageUrl}entry/${slug}/`;
+    if (!title || items.has(link)) return;
+    items.set(link, {
+      link,
+      guid: link,
+      title,
+      isoDate,
+      pubDate: new Date(isoDate).toUTCString(),
+      blogTitle: 'メルカリエンジニアリングブログ',
+      blogLink: pageUrl,
+      sectionId: '',
+      sourceLanguage: 'ja',
+      sourceFeedUrl: mercariFeedUrl,
+    });
+  };
   $('astro-island[props]').each((_, element) => {
     let props: unknown;
     try {
@@ -29,26 +46,24 @@ export const parseMercariIndex = (html: string): CustomRssParserFeed => {
       if (!Array.isArray(entry) || entry[0] !== 0 || !entry[1] || typeof entry[1] !== 'object') continue;
       const post = entry[1] as Record<string, unknown>;
       const slug = scalar(post.slug);
-      const title = removeInvalidUnicode(scalar(post.title) ?? '').trim();
+      const title = scalar(post.title);
       const published = scalar(post.published);
       if (!slug || !/^[a-zA-Z0-9_-]+$/.test(slug) || !title || !published) continue;
       if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/.test(published)) continue;
       const isoDate = parsePublicationDate(`${published}+09:00`);
       if (!isoDate) continue;
-      const link = `${pageUrl}entry/${slug}/`;
-      items.set(link, {
-        link,
-        guid: link,
-        title,
-        isoDate,
-        pubDate: new Date(isoDate).toUTCString(),
-        blogTitle: 'メルカリエンジニアリングブログ',
-        blogLink: pageUrl,
-        sectionId: '',
-        sourceLanguage: 'ja',
-        sourceFeedUrl: mercariFeedUrl,
-      });
+      add(slug, title, isoDate);
     }
+  });
+  // 表示用カードは公開日だけを持つ。公開時刻付きの構造化データがあればそちらを優先する。
+  $('a[href]').each((_, element) => {
+    const card = $(element);
+    const slug = /^\/blog\/entry\/([a-zA-Z0-9_-]+)\/$/.exec(card.attr('href') ?? '')?.[1];
+    const day = card.find('time[datetime]').first().attr('datetime');
+    const title = card.find('h2, h3').first().text();
+    if (!slug || !day || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return;
+    const isoDate = parsePublicationDate(`${day}T00:00:00+09:00`);
+    if (isoDate) add(slug, title, isoDate);
   });
   if (!items.size) throw new Error('メルカリ公式一覧に公開日時を確認できる記事がありません');
   return { title: 'メルカリエンジニアリングブログ', link: pageUrl, sectionId: '', items: [...items.values()] };

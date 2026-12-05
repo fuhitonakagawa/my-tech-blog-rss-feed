@@ -38,3 +38,30 @@ it('欠落日付・不正日付・外部URL・階層移動を公開記事にし�
   expect(() => parseMercariIndex('<html>Access denied</html>')).toThrow();
   expect(() => parseMercariIndex('<astro-island props="broken"></astro-island>')).toThrow();
 });
+
+const card = (href: string, day: string, title = '記事タイトル'): string =>
+  `<a href="${href}"><div><time datetime="${day}">${day}</time><div><h3>${title}</h3></div></div></a>`;
+
+it('HTMLカードの公開日を日本時間の0時に正規化し、同じ記事URLとGUIDを使う', () => {
+  const link = '/blog/entry/article/';
+  const feed = parseMercariIndex(
+    card(link, '2026-11-19') +
+      card(link, '2026-11-19') +
+      card('/blog/entry/invalid/', '2026-02-30') +
+      card('/blog/entry/empty-title/', '2026-11-19', '') +
+      card('https://example.com/blog/entry/other/', '2026-11-19'),
+  );
+  expect(feed.items).toHaveLength(1);
+  expect(feed.items[0]).toMatchObject({
+    link: 'https://engineering.mercari.com/blog/entry/article/',
+    guid: 'https://engineering.mercari.com/blog/entry/article/',
+    isoDate: '2026-11-18T15:00:00.000Z',
+    title: '記事タイトル',
+  });
+});
+
+it('同じ記事の構造化データに時刻があればカードの日付より優先する', () => {
+  const feed = parseMercariIndex(card('/blog/entry/article/', '2026-09-30') + html([post('article')]));
+  expect(feed.items).toHaveLength(1);
+  expect(feed.items[0]?.isoDate).toBe('2026-09-30T05:54:45.000Z');
+});
