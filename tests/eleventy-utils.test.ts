@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { imageIconShortcode, minifyCssFilter, relativeUrlFilter } from '../src/common/eleventy-utils';
+import {
+  imageIconShortcode,
+  minifyCssFilter,
+  minifyHtmlTransform,
+  relativeUrlFilter,
+} from '../src/common/eleventy-utils';
 
 describe('relativeUrlFilter', () => {
   it('ルート（/）は ./ を返す', () => {
@@ -22,6 +27,20 @@ describe('minifyCssFilter', () => {
 
   it('空文字は空文字を返す', () => {
     expect(minifyCssFilter('')).toEqual('');
+  });
+});
+
+describe('minifyHtmlTransform', () => {
+  it('長いフィード一覧を行分割せず、記事と最小化を維持する', async () => {
+    const article = '<article><h2>記事のタイトル</h2><p>記事の概要</p></article>';
+    const articles = Array.from({ length: 120 }, () => article);
+    const html = `<!DOCTYPE html><html><body><!-- comment -->
+${articles.join('\n')}
+</body></html>`;
+
+    await expect(minifyHtmlTransform(html, '/index.html')).resolves.toBe(
+      `<!doctype html><html><body>${articles.join('')}</body></html>`,
+    );
   });
 });
 

@@ -120,7 +120,7 @@ export const minifyHtmlTransform = (content: string, outputPath: string) => {
       collapseWhitespace: true,
       minifyCSS: true,
       minifyJS: true,
-      maxLineLength: 1000,
+      // 行長制限は内部で配列の先頭削除を繰り返すため、大きい一覧ページでは使わない。
     });
   }
 
