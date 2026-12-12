@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/</id>
+    <title>GitHub Security Advisory - Translated Japanese｜企業テックブログRSS</title>
+    <updated>2026-12-12T12:07:29.584Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/feeds/atom.xml"/>
+    <subtitle>GitHub Security Advisory - Translated Japanese：enの記事を日本語に翻訳してまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[[convex] convex: DNS のリバインドは、開発者のコンピューターに匿名モードでコードを実行できます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-qw8j-4xj7-6f28</id>
+        <link href="https://github.com/advisories/GHSA-qw8j-4xj7-6f28"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-12T00:40:34.000Z</updated>
+        <summary type="html"><![CDATA[概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.41.0 から 1.47.0 では、npx の convex dev が匿名モードで機能するローカルダッシュボード(エージェントモードを含む)が DNS のリバインドに脆弱でした。 悪意のあるウェブサイトは、デプロイメントの管理者キーをダッシュボードサーバーから読み、コードをロー]]></summary>
+        <content type="html"><![CDATA[概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.41.0 から 1.47.0 では、npx の convex dev が匿名モードで機能するローカルダッシュボード(エージェントモードを含む)が DNS のリバインドに脆弱でした。 悪意のあるウェブサイトは、デプロイメントの管理者キーをダッシュボードサーバーから読み、コードをローカル展開にデプロイし、開発者のコンピュータ上で実行できます。 クラウド展開、セルフホスト展開、ローカインユーザーのローカル展開は影響しません。 convex@1.48.0 以降へのアップデートを強くお勧めします。 DetailsIn 匿名モードでは、CLI は、ダッシュボードを提供する 127.0.0.1 (デフォルトでは 6790 ポート) で HTTP サーバーを開始します。 ダッシュボードは、同じサーバーのエンドポイント/api/current_deploymentからデプロイメントのURLと管理者キーを取得します。https://github.com/convex/convex-bac]]></content>
+        <published>2026-12-12T00:40:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[convex] コンベックス: 匿名展開キーのクロスオリジン露出により、ローカルコードの実行が可能 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-p8mc-r577-q897</id>
+        <link href="https://github.com/advisories/GHSA-p8mc-r577-q897"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-12T00:38:49.000Z</updated>
+        <summary type="html"><![CDATA[概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.22.0 から 1.40.0 まで、npx の convex dev は匿名モード (エージェントモードを含む) で、すべての匿名展開の URL と admin キーを返すローカル HTTP サーバを、Access-Control-Allow-Origin で起動しました。 実行]]></summary>
+        <content type="html"><![CDATA[概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.22.0 から 1.40.0 まで、npx の convex dev は匿名モード (エージェントモードを含む) で、すべての匿名展開の URL と admin キーを返すローカル HTTP サーバを、Access-Control-Allow-Origin で起動しました。 実行中に訪問したウェブサイトは、管理者キーを単一のフェッチで読み込み、コードをローカル展開にデプロイし、開発者のコンピュータ上でそのコードを実行できます。 Convex クラウドの展開とセルフホストのデプロイメントは影響を受けません。convex@1.41.0 は部分的にこの問題を修正しましたが、バージョン1.41.0 から 1.47.0 はまだ DNS のリバインド(GHSA-qw8j-4xj7-6f28)を介して公開されています。 convex@1.48.0 以降へのアップデートを強くお勧めします。 DetailsIn 匿名モードでは、CLI は 127.0.0.1:6790 のダッシュボード]]></content>
+        <published>2026-12-12T00:38:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[convex-helpers] convex-helpers: デフォルト拒否 RLS は ID のみのデータベース呼び出しを介してバイパスします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-wpxp-gqx6-4p5w</id>
+        <link href="https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-12T00:21:24.000Z</updated>
+        <summary type="html"><![CDATA[インフォメーション convex-helpers/server/rowLevelSecurity から行レベルのセキュリティ (RLS) が { defaultPolicy: "deny" } で設定されたとき、デフォルトで拒否されたポリシーは db.get(id) に適用されなかったため、ドキュメントが規則オブジェクトにエントリのないテーブルに所属するテーブル名を省略した。 ラップされたリーダー]]></summary>
+        <content type="html"><![CDATA[インフォメーション convex-helpers/server/rowLevelSecurity から行レベルのセキュリティ (RLS) が { defaultPolicy: "deny" } で設定されたとき、デフォルトで拒否されたポリシーは db.get(id) に適用されなかったため、ドキュメントが規則オブジェクトにエントリのないテーブルに所属するテーブル名を省略した。 ラップされたリーダーは、nullの代わりに文書を返し、ラップされたライターはdb.patch(id、...)、db.replace(id、...)、db.delete(id)がその文書に進みます。 詳細読み方を確認するには、RLS のラッパーは、文書がどのテーブルにあるかを知る必要があります。 db.get が ID のみで呼び出されると、ラッパーはルールを持つ各テーブルに対して ID をテストすることでテーブルをインフェールします。 ID がルールのないテーブルに属している場合、そのルックアップは何も返しず、ラッパーはポリシーチェックをスキップし、デフォルトポリシーに関係なく文書を返しました。 Writes は]]></content>
+        <published>2026-12-12T00:21:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@convex-dev/auth] は、 Convex-dev/auth: 認証コードブルトフォースによるアカウントの買収 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-hmvv-g278-4x95</id>
+        <link href="https://github.com/advisories/GHSA-hmvv-g278-4x95"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-12T00:16:36.000Z</updated>
+        <summary type="html"><![CDATA[概要私たちは、@convex-dev/auth@0.0.98 以降に更新することを強くお勧めします。 0.0.25 から 0.0.96 までのconvex-dev/auth には、電子メールと電話認証コードの認証の弱点が含まれています。 影響を受けた構成では、未認証の攻撃者は、バイトフォース攻撃を実行することで、アプリケーションの別のユーザーとしてサインインできます。 電子メールまたは電話認証コー]]></summary>
+        <content type="html"><![CDATA[概要私たちは、@convex-dev/auth@0.0.98 以降に更新することを強くお勧めします。 0.0.25 から 0.0.96 までのconvex-dev/auth には、電子メールと電話認証コードの認証の弱点が含まれています。 影響を受けた構成では、未認証の攻撃者は、バイトフォース攻撃を実行することで、アプリケーションの別のユーザーとしてサインインできます。 電子メールまたは電話認証コードを任意のフォーム(OTPサインイン、電子メール検証、またはパスワードリセット)で使用するアプリケーションは、更新する必要があります。 すべての構成が悪用されるわけではありませんが、差別化は、完全なアドバイザリーで公開する実装の詳細に依存しているため、すべてのユーザが設定を評価するのではなく更新することを推奨します。 完全な詳細と概念の証明は、この諮問の30日後に公開されます。 詳細30日更新まで対応可能 概念の証拠 30日更新まで対応 アプリケーションのユーザーのインパクトフルアカウントの買収。 攻撃者は、ユーザーができることを全て読み替えることができます。 これは次の場合に起こります: ア]]></content>
+        <published>2026-12-12T00:16:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: メールサービステンプレートの名前は、テンプレートディレクトリ(パスtraversal/out-of-rootテンプレートレンダー)に定義されていない | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-mf59-3w52-vvfv</id>
+        <link href="https://github.com/advisories/GHSA-mf59-3w52-vvfv"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-12T00:00:13.000Z</updated>
+        <summary type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #540 で d9 で固定。 概要 Mail Service の renderTemplate は、user-influenced テンプレート名を path.resolve/path.join で解決し、結果がテンプレートディレクトリ内のままになっていることを確認しないため、 ../ ]]></summary>
+        <content type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #540 で d9 で固定。 概要 Mail Service の renderTemplate は、user-influenced テンプレート名を path.resolve/path.join で解決し、結果がテンプレートディレクトリ内のままになっていることを確認しないため、 ../ 値または絶対パスは、テンプレートのルート外にある .liquid ファイルをメール本文にレンダリングします。 テンプレート値は、フロー「送信メール」操作を構成できるユーザーによって制御されます。 壊れた封入は、分離されたローカルd9 v12.0.27(127.0.0.1のみ)で動的に確認しました。 正直なスコープ: .liquid で終わるファイルだけがテンプレートのルートの外側からレンダリングできるため、ホストファイルの完全な開示は不可能です。そのため、主に防衛的なギャップです。 直接的アドバイザリーへの対応 GHSA-5h38-6755-g83w.Detailsapi/src/servic]]></content>
+        <published>2026-12-12T00:00:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] d9: メールサービステンプレート名は、テンプレートディレクトリ(パストラバール/アウトオブルートテンプレートレンダー)に定義されていない | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-mf59-3w52-vvfv</id>
+        <link href="https://github.com/advisories/GHSA-mf59-3w52-vvfv"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-12T00:00:13.000Z</updated>
+        <summary type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #540 で d9 で固定。 概要 Mail Service の renderTemplate は、user-influenced テンプレート名を path.resolve/path.join で解決し、結果がテンプレートディレクトリ内のままになっていることを確認しないため、 ../ ]]></summary>
+        <content type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #540 で d9 で固定。 概要 Mail Service の renderTemplate は、user-influenced テンプレート名を path.resolve/path.join で解決し、結果がテンプレートディレクトリ内のままになっていることを確認しないため、 ../ 値または絶対パスは、テンプレートのルート外にある .liquid ファイルをメール本文にレンダリングします。 テンプレート値は、フロー「送信メール」操作を構成できるユーザーによって制御されます。 壊れた封入は、分離されたローカルd9 v12.0.27(127.0.0.1のみ)で動的に確認しました。 正直なスコープ: .liquid で終わるファイルだけがテンプレートのルートの外側からレンダリングできるため、ホストファイルの完全な開示は不可能です。そのため、主に防衛的なギャップです。 直接的アドバイザリーへの対応 GHSA-5h38-6755-g83w.Detailsapi/src/servic]]></content>
+        <published>2026-12-12T00:00:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: 更新/削除-by-query は、読み取り権限のないフィルタを評価します(hidden-field/row またはacle) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-j4r8-p2w5-vqg7</id>
+        <link href="https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:57:45.000Z</updated>
+        <summary type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #534 で d9 で固定。 概要 任意のコレクションに更新(または削除)権限を持つ認証されたユーザーは、読み取り権限のないフィールドと行に「クエリ」をフィルタリングできます。 キーレゾリューション読み取りは、呼び出し主の説明責任なしで実行されます。そのため、応答は、どの項目が一致するか]]></summary>
+        <content type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #534 で d9 で固定。 概要 任意のコレクションに更新(または削除)権限を持つ認証されたユーザーは、読み取り権限のないフィールドと行に「クエリ」をフィルタリングできます。 キーレゾリューション読み取りは、呼び出し主の説明責任なしで実行されます。そのため、応答は、どの項目が一致するかを明らかにします。これは、隠れたフィールドの正確な値と隠れた行の存在を回復するブール式です。 更新や削除の許可は必要ありません: リクエストは、少なくとも1つの項目が一致したときにのみ403で拒否され、誰がしないと成功するので、不正な発信者も同じ軌道を取得します。 隔離されたローカルd9 v12.0.27 (127.0.0.1 だけ)で動的に確認される。 これは、このリポジトリの上流脆弱性/フォルダに覆われていない上流指令諮問GHSA-2xcm-7h22-3m66に対応する。 Detailsapi/src/services/items.ts, getKeysByQuery (updateByQ]]></content>
+        <published>2026-12-11T23:57:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] d9: 更新/削除-by-query は、読み取り権限のないフィルタを評価します(hidden-field/row oracle) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-j4r8-p2w5-vqg7</id>
+        <link href="https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:57:45.000Z</updated>
+        <summary type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #534 で d9 で固定。 概要 任意のコレクションに更新(または削除)権限を持つ認証されたユーザーは、読み取り権限のないフィールドと行に「クエリ」をフィルタリングできます。 キーレゾリューション読み取りは、呼び出し主の説明責任なしで実行されます。そのため、応答は、どの項目が一致するか]]></summary>
+        <content type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #534 で d9 で固定。 概要 任意のコレクションに更新(または削除)権限を持つ認証されたユーザーは、読み取り権限のないフィールドと行に「クエリ」をフィルタリングできます。 キーレゾリューション読み取りは、呼び出し主の説明責任なしで実行されます。そのため、応答は、どの項目が一致するかを明らかにします。これは、隠れたフィールドの正確な値と隠れた行の存在を回復するブール式です。 更新や削除の許可は必要ありません: リクエストは、少なくとも1つの項目が一致したときにのみ403で拒否され、誰がしないと成功するので、不正な発信者も同じ軌道を取得します。 隔離されたローカルd9 v12.0.27 (127.0.0.1 だけ)で動的に確認される。 これは、このリポジトリの上流脆弱性/フォルダに覆われていない上流指令諮問GHSA-2xcm-7h22-3m66に対応する。 Detailsapi/src/services/items.ts, getKeysByQuery (updateByQ]]></content>
+        <published>2026-12-11T23:57:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: 直接グラフQLフィールド重複サービス拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-xgcf-vwwf-555c</id>
+        <link href="https://github.com/advisories/GHSA-xgcf-vwwf-555c"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:55:22.000Z</updated>
+        <summary type="html"><![CDATA[上流の港 GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895)。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #528 で固定。 概要 グラフQLのフィールド重複によるサービス(DoS)攻撃の拒否は、攻撃者が1つのクエリで同じフィールドを複数回要]]></summary>
+        <content type="html"><![CDATA[上流の港 GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895)。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #528 で固定。 概要 グラフQLのフィールド重複によるサービス(DoS)攻撃の拒否は、攻撃者が1つのクエリで同じフィールドを複数回要求することによって、GramQLの柔軟性を圧倒するタイプの攻撃です。 これにより、サーバーが冗長な計算を実行し、過度のリソースを消費し、正当なユーザーのためのサービス拒否につながる可能性があります。 Detailsダッシュボードで生成されたグラフを視覚化する際にエンドポイント/graphqlへのリクエストが送信されます。 送信されたデータを変更し、DoS攻撃のフィールドを何度も重複させることが可能となります。 'max' フィールドは 'id' フィールドが 'id' フィールドに 'query' を 'query' と 'query' で id id id id id id id id id]]></content>
+        <published>2026-12-11T23:55:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] d9: 直接グラフQLフィールド重複サービス拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-xgcf-vwwf-555c</id>
+        <link href="https://github.com/advisories/GHSA-xgcf-vwwf-555c"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:55:22.000Z</updated>
+        <summary type="html"><![CDATA[上流の港 GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895)。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #528 で固定。 概要 グラフQLのフィールド重複によるサービス(DoS)攻撃の拒否は、攻撃者が1つのクエリで同じフィールドを複数回要]]></summary>
+        <content type="html"><![CDATA[上流の港 GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895)。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #528 で固定。 概要 グラフQLのフィールド重複によるサービス(DoS)攻撃の拒否は、攻撃者が1つのクエリで同じフィールドを複数回要求することによって、GramQLの柔軟性を圧倒するタイプの攻撃です。 これにより、サーバーが冗長な計算を実行し、過度のリソースを消費し、正当なユーザーのためのサービス拒否につながる可能性があります。 Detailsダッシュボードで生成されたグラフを視覚化する際にエンドポイント/graphqlへのリクエストが送信されます。 送信されたデータを変更し、DoS攻撃のフィールドを何度も重複させることが可能となります。 'max' フィールドは 'id' フィールドが 'id' フィールドに 'query' を 'query' と 'query' で id id id id id id id id id]]></content>
+        <published>2026-12-11T23:55:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: `deep` クエリパラメータにおけるプロトタイプ汚染による不正なサービス拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-3422-566c-6jgv</id>
+        <link href="https://github.com/advisories/GHSA-3422-566c-6jgv"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:39:20.000Z</updated>
+        <summary type="html"><![CDATA[上流GHSA-gwv-rr68-cmv6のポート。 d9はDirectus 9.から脆弱なコードを継承します。 @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29 でリリースされた #527 で固定 Directus アイテム API への単一の unauthenticated GET リクエストは、Node.js プロセスをクラッシュし、ダウンし続ける]]></summary>
+        <content type="html"><![CDATA[上流GHSA-gwv-rr68-cmv6のポート。 d9はDirectus 9.から脆弱なコードを継承します。 @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29 でリリースされた #527 で固定 Directus アイテム API への単一の unauthenticated GET リクエストは、Node.js プロセスをクラッシュし、ダウンし続けることができます。 JSON 文字列として供給されたディープ・クエリ・パラメータは解析され、そのキーはプロトタイプ・ウォーク・セッターで書かれているオブジェクト・パスをビルドするのに使われ、キー名を検証しません。 製造されたペイロードは、継承された組み込みメソッド名(_proto__、コンストラクタ、またはプロトタイプよりもむしろ)を使用して、共有されたJavaScriptの組み込みを破損させます。 その後、ログパスに組み込まれたDirectus を呼び出すと、リクエストハンドラの外に投げ、サーバーを終了します。 インスタンスは再起動されるまでダウンし、同じリクエストは再び終了します。 Deta]]></content>
+        <published>2026-12-11T23:39:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: `deep` クエリパラメータのプロトタイプ汚染による不正なパーシステント拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-3422-566c-6jgv</id>
+        <link href="https://github.com/advisories/GHSA-3422-566c-6jgv"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:39:20.000Z</updated>
+        <summary type="html"><![CDATA[上流GHSA-gwv-rr68-cmv6のポート。 d9はDirectus 9.から脆弱なコードを継承します。 @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29 でリリースされた #527 で固定 Directus アイテム API への単一の unauthenticated GET リクエストは、Node.js プロセスをクラッシュし、ダウンし続ける]]></summary>
+        <content type="html"><![CDATA[上流GHSA-gwv-rr68-cmv6のポート。 d9はDirectus 9.から脆弱なコードを継承します。 @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29 でリリースされた #527 で固定 Directus アイテム API への単一の unauthenticated GET リクエストは、Node.js プロセスをクラッシュし、ダウンし続けることができます。 JSON 文字列として供給されたディープ・クエリ・パラメータは解析され、そのキーはプロトタイプ・ウォーク・セッターで書かれているオブジェクト・パスをビルドするのに使われ、キー名を検証しません。 製造されたペイロードは、継承された組み込みメソッド名(_proto__、コンストラクタ、またはプロトタイプよりもむしろ)を使用して、共有されたJavaScriptの組み込みを破損させます。 その後、ログパスに組み込まれたDirectus を呼び出すと、リクエストハンドラの外に投げ、サーバーを終了します。 インスタンスは再起動されるまでダウンし、同じリクエストは再び終了します。 Deta]]></content>
+        <published>2026-12-11T23:39:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: Directus は、unauthenticated Argon2 hash ユーティリティエンドポイントを介してサービス拒否に脆弱です | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-vj8w-6ggc-jp53</id>
+        <link href="https://github.com/advisories/GHSA-vj8w-6ggc-jp53"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:35:14.000Z</updated>
+        <summary type="html"><![CDATA[上流の港 GHSA-xw72-c69j-h2rj. d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #529 によって d9 で固定されます。SummaryDirectus は、ユーティリティエンドポイント POST /utils/hash/generate および P]]></summary>
+        <content type="html"><![CDATA[上流の港 GHSA-xw72-c69j-h2rj. d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #529 によって d9 で固定されます。SummaryDirectus は、ユーティリティエンドポイント POST /utils/hash/generate および POST /utils/hash/verify を未認証の発信者に公開しました。 検証エンドポイントは、呼び出し主がArgon2ハッシュを直接検証しました。 Argon2は、符号化されたハッシュ文字列からコストパラメータ(記憶、反復、並列)を読み取り、未認証の攻撃者は、非常に高いコストパラメータでハッシュを供給し、各リクエストに対して高価な検証を実行するためにサーバーを強制することができます。 ImpactUnauthenticated攻撃者は、大量のリクエストで高コストなパスワード検証作業をトリガーできます。 各検証は大量のメモリとCPUを割り当てるために構成できるため、同時リクエストの少ない]]></content>
+        <published>2026-12-11T23:35:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: Directus は、unauthenticated Argon2 hash ユーティリティエンドポイントによるサービスの拒否に脆弱です。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-vj8w-6ggc-jp53</id>
+        <link href="https://github.com/advisories/GHSA-vj8w-6ggc-jp53"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:35:14.000Z</updated>
+        <summary type="html"><![CDATA[上流の港 GHSA-xw72-c69j-h2rj. d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #529 によって d9 で固定されます。SummaryDirectus は、ユーティリティエンドポイント POST /utils/hash/generate および P]]></summary>
+        <content type="html"><![CDATA[上流の港 GHSA-xw72-c69j-h2rj. d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #529 によって d9 で固定されます。SummaryDirectus は、ユーティリティエンドポイント POST /utils/hash/generate および POST /utils/hash/verify を未認証の発信者に公開しました。 検証エンドポイントは、呼び出し主がArgon2ハッシュを直接検証しました。 Argon2は、符号化されたハッシュ文字列からコストパラメータ(記憶、反復、並列)を読み取り、未認証の攻撃者は、非常に高いコストパラメータでハッシュを供給し、各リクエストに対して高価な検証を実行するためにサーバーを強制することができます。 ImpactUnauthenticated攻撃者は、大量のリクエストで高コストなパスワード検証作業をトリガーできます。 各検証は大量のメモリとCPUを割り当てるために構成できるため、同時リクエストの少ない]]></content>
+        <published>2026-12-11T23:35:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: 無効なターゲット寸法を受け入れる画像トランスフォームエンドポイントによるサービス拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-x6rf-prwv-q8pp</id>
+        <link href="https://github.com/advisories/GHSA-x6rf-prwv-q8pp"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:34:40.000Z</updated>
+        <summary type="html"><![CDATA[上流GHSA-7vcx-mhxq-9j96の港。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #530 で d9 で固定します。Directus で GET /assets/&lt;id&gt; でサービスの概要。 AssetsService の変換資格チェック。 お問い合わせ]]></summary>
+        <content type="html"><![CDATA[上流GHSA-7vcx-mhxq-9j96の港。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #530 で d9 で固定します。Directus で GET /assets/&lt;id&gt; でサービスの概要。 AssetsService の変換資格チェック。 お問い合わせ アセットは、ソースイメージの保存された寸法だけを ASSETS_ に検証します。 TRANSFORM_IMAGE_MAX_DIMENSION (デフォルト6000)。 幅と高さのクエリパラメータのユーザー提案対象寸法は、Shar'sのサイズ変更操作に同等なキャップなしで渡されますので、小さなソースイメージは非常に大きなラスターに変形し、gigabyte-scale RGBA ピクセルバッファをリクエストごとに材料化できます。 4つのdirectus_settingsブランディング・イメージ・フィールド(project_logo、public_background、public_foregro]]></content>
+        <published>2026-12-11T23:34:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: 無効なターゲット次元を受け入れるイメージトランスフォームのエンドポイントによるサービスの拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-x6rf-prwv-q8pp</id>
+        <link href="https://github.com/advisories/GHSA-x6rf-prwv-q8pp"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:34:40.000Z</updated>
+        <summary type="html"><![CDATA[上流GHSA-7vcx-mhxq-9j96の港。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #530 で d9 で固定します。Directus で GET /assets/&lt;id&gt; でサービスの概要。 AssetsService の変換資格チェック。 お問い合わせ]]></summary>
+        <content type="html"><![CDATA[上流GHSA-7vcx-mhxq-9j96の港。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #530 で d9 で固定します。Directus で GET /assets/&lt;id&gt; でサービスの概要。 AssetsService の変換資格チェック。 お問い合わせ アセットは、ソースイメージの保存された寸法だけを ASSETS_ に検証します。 TRANSFORM_IMAGE_MAX_DIMENSION (デフォルト6000)。 幅と高さのクエリパラメータのユーザー提案対象寸法は、Shar'sのサイズ変更操作に同等なキャップなしで渡されますので、小さなソースイメージは非常に大きなラスターに変形し、gigabyte-scale RGBA ピクセルバッファをリクエストごとに材料化できます。 4つのdirectus_settingsブランディング・イメージ・フィールド(project_logo、public_background、public_foregro]]></content>
+        <published>2026-12-11T23:34:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: バッチにおけるQuadraticのパーミッションルールの成長は、データベース接続プール(サービス拒否)を排出します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8fq9-3c25-x53p</id>
+        <link href="https://github.com/advisories/GHSA-8fq9-3c25-x53p"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:00:55.000Z</updated>
+        <summary type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #539 によって d9 で固定されます。SummaryAuthorizationService.validatePayload は、リクエストの責任のパーミッションオブジェクトに戻すバリデーションルールを書きます。 バッチの全ての項目は、そのオブジェクトを再利用するので、項目の k は]]></summary>
+        <content type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #539 によって d9 で固定されます。SummaryAuthorizationService.validatePayload は、リクエストの責任のパーミッションオブジェクトに戻すバリデーションルールを書きます。 バッチの全ての項目は、そのオブジェクトを再利用するので、項目の k は、規則のネストされた k レベルに対して検証され、N 項目は O(N2) を負担します。 2,000の小項目のバッチは、6の代わりに1つのデータベース接続を維持します。 デフォルト接続プールサイズの10件について — ログイン、タイムアウトを含む他のすべてのデータベースバックリクエストを処理します。 必要なフィールドまたはフィールドバリデーションルールを持つコレクションに(または更新)パーミッションを作成(または更新)したロールは、それを実行できます。 公開権限で、アカウントは必要ありません。 DetailsIn api/src/services/authorization.ts (valid]]></content>
+        <published>2026-12-11T23:00:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: バッチのQuadraticのパーミッションルールの成長は、データベース接続プール(サービスの拒否)を排出します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8fq9-3c25-x53p</id>
+        <link href="https://github.com/advisories/GHSA-8fq9-3c25-x53p"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:00:55.000Z</updated>
+        <summary type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #539 によって d9 で固定されます。SummaryAuthorizationService.validatePayload は、リクエストの責任のパーミッションオブジェクトに戻すバリデーションルールを書きます。 バッチの全ての項目は、そのオブジェクトを再利用するので、項目の k は]]></summary>
+        <content type="html"><![CDATA[@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #539 によって d9 で固定されます。SummaryAuthorizationService.validatePayload は、リクエストの責任のパーミッションオブジェクトに戻すバリデーションルールを書きます。 バッチの全ての項目は、そのオブジェクトを再利用するので、項目の k は、規則のネストされた k レベルに対して検証され、N 項目は O(N2) を負担します。 2,000の小項目のバッチは、6の代わりに1つのデータベース接続を維持します。 デフォルト接続プールサイズの10件について — ログイン、タイムアウトを含む他のすべてのデータベースバックリクエストを処理します。 必要なフィールドまたはフィールドバリデーションルールを持つコレクションに(または更新)パーミッションを作成(または更新)したロールは、それを実行できます。 公開権限で、アカウントは必要ありません。 DetailsIn api/src/services/authorization.ts (valid]]></content>
+        <published>2026-12-11T23:00:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@wbce-d9/directus9] d9: 公開登録は、一致するアカウントの代わりに、提出されたアドレスに検証メールを送信します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8882-8vh7-g5jc</id>
+        <link href="https://github.com/advisories/GHSA-8882-8vh7-g5jc"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-11T23:00:24.000Z</updated>
+        <summary type="html"><![CDATA[上流GHSA-8xp8-xrh2-88vrの港。 同じ脆弱性は d9 の公開登録 (#375) に影響します。 @wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #533 による d9 で修正しました。SummaryPublic の登録は、既存のアカウントをケース正規のメール比較で解決しますが、メール検証トークンを構築し、リクエストに送]]></summary>
+        <content type="html"><![CDATA[上流GHSA-8xp8-xrh2-88vrの港。 同じ脆弱性は d9 の公開登録 (#375) に影響します。 @wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #533 による d9 で修正しました。SummaryPublic の登録は、既存のアカウントをケース正規のメール比較で解決しますが、メール検証トークンを構築し、リクエストに送信されたアドレスからのメール受信者を選択します。 MySQL と MariaDB では、デフォルトのコレーションがアクセントになり、既存のアドレスのアクセントにされたバリアントは、認証リンクが送信されたバリアントのメールボックスに配信されます。 これは、検証リンクを受信するアドレスから検証されるアカウントを分離します。 DetailsRegistration は、保存されたメールと比較して、既存のアカウントにマッチします。 マッチングアカウントが見つかり、そのステータスが統一されると、拒否するのではなく、リクエストは検証として扱われます。 トークンのペイロードとメールの受信者は、一致したアカウ]]></content>
+        <published>2026-12-11T23:00:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[unzipper] unzipper: zip スリップ 任意のファイル 書き込み 経由 兄弟プレフィックス パス検証 バイパス | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-2756-j7rr-9464</id>
+        <link href="https://github.com/advisories/GHSA-2756-j7rr-9464"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-07T22:12:24.000Z</updated>
+        <summary type="html"><![CDATA[ZIP アーカイブエントリが意図した抽出ディレクトリの外側に書き込むことを可能にする、unzipperにパストラバースの脆弱性が存在します。 CVE-2018-1002203は定番ですが .././ traversal 攻撃は、現在の保護は、ディレクトリ境界を強制しない文字列プレフィックスチェックに依存します。 攻撃者は、抽出ディレクトリのプレフィックスを共有する兄弟のディレクトリにエスケープする]]></summary>
+        <content type="html"><![CDATA[ZIP アーカイブエントリが意図した抽出ディレクトリの外側に書き込むことを可能にする、unzipperにパストラバースの脆弱性が存在します。 CVE-2018-1002203は定番ですが .././ traversal 攻撃は、現在の保護は、ディレクトリ境界を強制しない文字列プレフィックスチェックに依存します。 攻撃者は、抽出ディレクトリのプレフィックスを共有する兄弟のディレクトリにエスケープするアーカイブエントリを作成できます。 例えば: 抽出ディレクトリ: /tmp/destMalicious アーカイブエントリ: ../dest-evil/escaped.txt この結果は:/tmp/dest-evil/escaped.txt に書かれているファイルです。 意図した抽出根の外側にある。 欠陥のあるバージョン バージョン 0.12.5Vulnerability TypeCWE-22 で 0.12.4Patched を含むすべてのバージョン: 制限されたディレクトリ (「Path Traversal」) へのパス名の不適切な制限 (Zip スリップ / Arbitrary File ]]></content>
+        <published>2026-12-07T22:12:24.000Z</published>
+    </entry>
+</feed>

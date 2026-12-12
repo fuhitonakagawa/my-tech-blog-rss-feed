@@ -1,0 +1,390 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "GitHub Security Advisory｜企業テックブログRSS",
+    "home_page_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/",
+    "feed_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/feeds/feed.json",
+    "description": "GitHub Security Advisoryセクションのブログ更新をまとめたRSSフィード",
+    "icon": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+            "content_html": "SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.In convex 1.41.0 to 1.47.0, the local dashboard that npx convex dev serves in anonymous mode (including agent mode) was vulnerable to DNS rebinding. A malicious website could read the deployment's admin key from the dashboard server, then deploy code to the local deployment and run it on the developer's computer.Convex cloud deployments, self-hosted deployments and local deployments of logged-in users are not affected.We str",
+            "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+            "title": "[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.In convex 1.41.0 to 1.47.0, the local dashboard that npx convex dev serves in anonymous mode (including agent mode) was vulnerab",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-12T00:40:34.000Z",
+            "date_published": "2026-12-12T00:40:34.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+            "content_html": "SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.From convex 1.22.0 to 1.40.0, npx convex dev in anonymous mode (including agent mode) started a local HTTP server that returned the URL and admin key of every anonymous deployment, with Access-Control-Allow-Origin: *. Any website visited while it ran could read the admin keys with a single fetch, deploy code to the local deployment, and run that code on the developer's computer.Convex cloud deployments and self-hosted deploy",
+            "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+            "title": "[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.From convex 1.22.0 to 1.40.0, npx convex dev in anonymous mode (including agent mode) started a local HTTP server that returned ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-12T00:38:49.000Z",
+            "date_published": "2026-12-12T00:38:49.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+            "content_html": "SummaryWhen row-level security (RLS) from convex-helpers/server/rowLevelSecurity was configured with { defaultPolicy: \"deny\" }, the default-deny policy was not applied to db.get(id) calls that omit the table name when the document belongs to a table with no entry in the rules object. The wrapped reader returned the document instead of null, and the wrapped writer let db.patch(id, …), db.replace(id, …) and db.delete(id) proceed on that document.DetailsTo check a read, the RLS wrapper needs to kno",
+            "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+            "title": "[convex-helpers] convex-helpers: Default-deny RLS bypass via ID-only database calls | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "SummaryWhen row-level security (RLS) from convex-helpers/server/rowLevelSecurity was configured with { defaultPolicy: \"deny\" }, the default-deny policy was not applied to db.get(id) calls that omit th",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-12T00:21:24.000Z",
+            "date_published": "2026-12-12T00:21:24.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[convex-helpers] convex-helpers: Default-deny RLS bypass via ID-only database calls",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+            "content_html": "SummaryWe strongly recommend updating to @convex-dev/auth@0.0.98 or later.@convex-dev/auth from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the application by performing a brute-force attack.Applications that use email or phone verification codes in any form (OTP sign-in, email verification, or password reset) should update. Not every configuration is exploita",
+            "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+            "title": "[@convex-dev/auth] Convex-dev/auth: Account takeover via verification-code brute force | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "SummaryWe strongly recommend updating to @convex-dev/auth@0.0.98 or later.@convex-dev/auth from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affect",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-12T00:16:36.000Z",
+            "date_published": "2026-12-12T00:16:36.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@convex-dev/auth] Convex-dev/auth: Account takeover via verification-code brute force",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+            "content_html": "Fixed in d9 by #540, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute path renders a .liquid file outside the templates root into the email body. The template value is controlled by any user who can configure a Flow \"Send Email\" operation. Broken containment confirmed dynamically on",
+            "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+            "title": "[@wbce-d9/directus9] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render) | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Fixed in d9 by #540, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-12T00:00:13.000Z",
+            "date_published": "2026-12-12T00:00:13.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+            "content_html": "Fixed in d9 by #540, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute path renders a .liquid file outside the templates root into the email body. The template value is controlled by any user who can configure a Flow \"Send Email\" operation. Broken containment confirmed dynamically on",
+            "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+            "title": "[@wbce-d9/api] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render) | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Fixed in d9 by #540, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-12T00:00:13.000Z",
+            "date_published": "2026-12-12T00:00:13.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+            "content_html": "Fixed in d9 by #534, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller's accountability, so the response reveals which items matched — a boolean oracle that recovers the exact values of hidden fields and the existence of hidden rows. No update or delete permission is needed: the reque",
+            "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+            "title": "[@wbce-d9/directus9] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle) | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Fixed in d9 by #534, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and r",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:57:45.000Z",
+            "date_published": "2026-12-11T23:57:45.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+            "content_html": "Fixed in d9 by #534, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller's accountability, so the response reveals which items matched — a boolean oracle that recovers the exact values of hidden fields and the existence of hidden rows. No update or delete permission is needed: the reque",
+            "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+            "title": "[@wbce-d9/api] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle) | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Fixed in d9 by #534, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and r",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:57:45.000Z",
+            "date_published": "2026-12-11T23:57:45.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+            "content_html": "Port of upstream GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA denial of service (DoS) attack by field duplication in GraphQL is a type of attack where an attacker exploits the flexibility of GraphQL to overwhelm a server by requesting the same field multiple times in a single query. This can cause the server to perform redundant computations and consume excessive re",
+            "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+            "title": "[@wbce-d9/directus9] d9: Directus GraphQL Field Duplication Denial of Service | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA denial",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:55:22.000Z",
+            "date_published": "2026-12-11T23:55:22.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Directus GraphQL Field Duplication Denial of Service",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+            "content_html": "Port of upstream GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA denial of service (DoS) attack by field duplication in GraphQL is a type of attack where an attacker exploits the flexibility of GraphQL to overwhelm a server by requesting the same field multiple times in a single query. This can cause the server to perform redundant computations and consume excessive re",
+            "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+            "title": "[@wbce-d9/api] d9: Directus GraphQL Field Duplication Denial of Service | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA denial",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:55:22.000Z",
+            "date_published": "2026-12-11T23:55:22.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Directus GraphQL Field Duplication Denial of Service",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+            "content_html": "Port of upstream GHSA-gwvv-rr68-cmv6. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA single unauthenticated GET request to the Directus items API can crash the Node.js process and keep it down. The deep query parameter, when supplied as a JSON string, is parsed and its keys are used to build an object path that is written with a prototype-walking setter, with no validation of the key names. A crafted payl",
+            "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+            "title": "[@wbce-d9/directus9] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-gwvv-rr68-cmv6. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA single unauthenticated ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:39:20.000Z",
+            "date_published": "2026-12-11T23:39:20.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+            "content_html": "Port of upstream GHSA-gwvv-rr68-cmv6. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA single unauthenticated GET request to the Directus items API can crash the Node.js process and keep it down. The deep query parameter, when supplied as a JSON string, is parsed and its keys are used to build an object path that is written with a prototype-walking setter, with no validation of the key names. A crafted payl",
+            "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+            "title": "[@wbce-d9/api] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-gwvv-rr68-cmv6. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA single unauthenticated ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:39:20.000Z",
+            "date_published": "2026-12-11T23:39:20.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+            "content_html": "Port of upstream GHSA-xw72-c69j-h2rj. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDirectus exposed the utility endpoints POST /utils/hash/generate and POST /utils/hash/verify to unauthenticated callers. The verify endpoint validated a caller-supplied Argon2 hash directly. Because Argon2 reads its cost parameters (memory, iterations, parallelism) from the encoded hash string, an unauthenticated attacker c",
+            "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+            "title": "[@wbce-d9/directus9] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-xw72-c69j-h2rj. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDirectus exposed the util",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:35:14.000Z",
+            "date_published": "2026-12-11T23:35:14.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+            "content_html": "Port of upstream GHSA-xw72-c69j-h2rj. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDirectus exposed the utility endpoints POST /utils/hash/generate and POST /utils/hash/verify to unauthenticated callers. The verify endpoint validated a caller-supplied Argon2 hash directly. Because Argon2 reads its cost parameters (memory, iterations, parallelism) from the encoded hash string, an unauthenticated attacker c",
+            "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+            "title": "[@wbce-d9/api] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-xw72-c69j-h2rj. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDirectus exposed the util",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:35:14.000Z",
+            "date_published": "2026-12-11T23:35:14.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+            "content_html": "Port of upstream GHSA-7vcx-mhxq-9j96. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDenial of service on GET /assets/&lt;id&gt; in Directus. The transform-eligibility check in AssetsService.getAsset validates only the source image's stored dimensions against ASSETS_TRANSFORM_IMAGE_MAX_DIMENSION (default 6000). The user-supplied target dimensions in the width and height query parameters are passed to Sharp's resi",
+            "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+            "title": "[@wbce-d9/directus9] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-7vcx-mhxq-9j96. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDenial of service on GET ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:34:40.000Z",
+            "date_published": "2026-12-11T23:34:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+            "content_html": "Port of upstream GHSA-7vcx-mhxq-9j96. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDenial of service on GET /assets/&lt;id&gt; in Directus. The transform-eligibility check in AssetsService.getAsset validates only the source image's stored dimensions against ASSETS_TRANSFORM_IMAGE_MAX_DIMENSION (default 6000). The user-supplied target dimensions in the width and height query parameters are passed to Sharp's resi",
+            "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+            "title": "[@wbce-d9/api] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-7vcx-mhxq-9j96. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDenial of service on GET ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:34:40.000Z",
+            "date_published": "2026-12-11T23:34:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+            "content_html": "Fixed in d9 by #539, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k is validated against a rule nested k levels deep and validating N items costs O(N²). A batch of 2,000 small items keeps one database connection for about 70 seconds instead of 6. About ten such requests at once — t",
+            "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+            "title": "[@wbce-d9/directus9] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service) | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Fixed in d9 by #539, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of th",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:00:55.000Z",
+            "date_published": "2026-12-11T23:00:55.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+            "content_html": "Fixed in d9 by #539, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k is validated against a rule nested k levels deep and validating N items costs O(N²). A batch of 2,000 small items keeps one database connection for about 70 seconds instead of 6. About ten such requests at once — t",
+            "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+            "title": "[@wbce-d9/api] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service) | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Fixed in d9 by #539, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of th",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:00:55.000Z",
+            "date_published": "2026-12-11T23:00:55.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/api] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+            "content_html": "Port of upstream GHSA-8xp8-xrh2-88vr. The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryPublic registration resolves existing accounts with a case-normalized email comparison, but it builds the email verification token and selects the email recipient from the address exactly as submitted in the request. On MySQL and MariaDB, whose default collations are accent insensitive, an accented variant of",
+            "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+            "title": "[@wbce-d9/directus9] d9: Public registration sends the verification email to the submitted address instead of the matched account | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "Port of upstream GHSA-8xp8-xrh2-88vr. The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryPublic reg",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-11T23:00:24.000Z",
+            "date_published": "2026-12-11T23:00:24.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@wbce-d9/directus9] d9: Public registration sends the verification email to the submitted address instead of the matched account",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-2756-j7rr-9464",
+            "content_html": "A path traversal vulnerability exists in unzipper that allows ZIP archive entries to be written outside the intended extraction directory.Although CVE-2018-1002203 addressed classic ../../ traversal attacks, the current protection relies on a string-prefix check that does not enforce directory boundaries. An attacker can craft archive entries that escape into sibling directories whose names share the extraction directory's prefix.For example:Extraction directory: /tmp/destMalicious archive entry",
+            "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
+            "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "A path traversal vulnerability exists in unzipper that allows ZIP archive entries to be written outside the intended extraction directory.Although CVE-2018-1002203 addressed classic ../../ traversal a",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-07T22:12:24.000Z",
+            "date_published": "2026-12-07T22:12:24.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        }
+    ]
+}
