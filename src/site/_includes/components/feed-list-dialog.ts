@@ -14,6 +14,8 @@ import type { EleventyPage } from './types';
 
 const GENERATED_FEEDS_OUTPUT_DIR_PATH = fileURLToPath(new URL('../../feeds/generated/', import.meta.url));
 
+export const feedListDialogPath = 'feed-list-dialog.html';
+
 export type GeneratedFeedDisplayStatus = 'ok' | 'stale';
 
 /** RSSを公開できる生成フィードの状態を取得する */
@@ -166,8 +168,8 @@ const createCategory = (
   };
 };
 
-/** 配信元・テーマの表示順で、カテゴリと取得元を一覧するモーダル。 */
-export const renderFeedListDialog = (
+/** 配信元・テーマの表示順でカテゴリと取得元を描画する。 */
+const renderFeedListContents = (
   page: EleventyPage,
   generatedFeedStatuses: ReadonlyMap<string, GeneratedFeedDisplayStatus> = loadGeneratedFeedStatuses(),
 ): string => {
@@ -188,7 +190,20 @@ export const renderFeedListDialog = (
     page,
   );
 
-  return `<dialog id="feed-list-dialog" class="ui-feed-list-dialog" aria-labelledby="feed-list-dialog-title" aria-describedby="feed-list-dialog-description">
+  return `${categories}${statistics}`;
+};
+
+/** 共通の一覧ファイルと、各ページのモーダル枠を同じ構造から生成する。 */
+export const renderFeedListDialog = (
+  page: EleventyPage,
+  generatedFeedStatuses?: ReadonlyMap<string, GeneratedFeedDisplayStatus>,
+  sharedPath?: string,
+): string => {
+  const source = sharedPath ? ` data-feed-list-source="${escapeHtml(sharedPath)}"` : '';
+  const contents = sharedPath
+    ? '<p role="status">取得元の一覧を読み込み中です。</p>'
+    : renderFeedListContents(page, generatedFeedStatuses);
+  return `<dialog id="feed-list-dialog" class="ui-feed-list-dialog" aria-labelledby="feed-list-dialog-title" aria-describedby="feed-list-dialog-description"${source}>
     <div class="ui-feed-list-dialog__panel">
         <div class="ui-feed-list-dialog__header">
             <div>
@@ -197,7 +212,7 @@ export const renderFeedListDialog = (
             </div>
             <button type="button" class="ui-feed-list-dialog__close" aria-label="登録フィード一覧を閉じる" autofocus>×</button>
         </div>
-        <div class="ui-feed-list-dialog__body">${categories}${statistics}</div>
+        <div class="ui-feed-list-dialog__body">${contents}</div>
     </div>
 </dialog>`;
 };
