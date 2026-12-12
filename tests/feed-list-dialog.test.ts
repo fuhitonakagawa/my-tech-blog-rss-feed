@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { DISPLAY_SECTION_LIST } from '../src/resources/display-section-list';
 import { renderFeedListButton, renderFeedListDialog } from '../src/site/_includes/components/feed-list-dialog';
 import { feedListDialogScript } from '../src/site/_includes/components/scripts';
+import { data as feedListDialogData, render as renderSharedDialog } from '../src/site/feed-list-dialog.11ty';
 
 it('一覧の操作スクリプトをブラウザー用JavaScriptとして解釈できる', () => {
   expect(() => new Script(feedListDialogScript)).not.toThrow();
@@ -92,4 +93,15 @@ describe('登録フィード一覧のカテゴリ構造', () => {
     expect(translated.find('.ui-feed-list-dialog__sources a').text()).toBe('Robotics（中国語）');
     expect(translated.find('.ui-feed-list-dialog__feeds')).toHaveLength(0);
   });
+});
+
+it('ブログページには一覧を複製せず、サイト直下に共通の一覧を出力する', () => {
+  const shell = load(renderFeedListDialog({ url: '/blogs/example/' }, undefined, '../../feed-list-dialog.html'));
+  expect(shell('dialog').attr('data-feed-list-source')).toBe('../../feed-list-dialog.html');
+  expect(shell('details')).toHaveLength(0);
+  expect(feedListDialogData.permalink).toBe('/feed-list-dialog.html');
+  const shared = load(renderSharedDialog());
+  expect(shared('details')).toHaveLength(DISPLAY_SECTION_LIST.length + 1);
+  expect(shared('details[open]')).toHaveLength(0);
+  expect(shared('#feed-list-section-publickey .ui-feed-list-dialog__page-link').attr('href')).toBe('./rss/publickey/');
 });

@@ -1,7 +1,7 @@
 import constants from '../../../common/constants';
 import { relativeUrlFilter } from '../../../common/eleventy-utils';
 import { siteStylesheet } from '../../../common/site-styles';
-import { renderFeedListButton, renderFeedListDialog } from '../components/feed-list-dialog';
+import { feedListDialogPath, renderFeedListButton, renderFeedListDialog } from '../components/feed-list-dialog';
 import { escapeHtml } from '../components/html-utils';
 import { renderNav } from '../components/nav';
 import { feedListDialogScript, relativeTimeScript } from '../components/scripts';
@@ -94,7 +94,7 @@ export function render(data: MainLayoutData): string {
 </head>
 <body>
 
-    ${renderFeedListDialog(page)}
+    ${renderFeedListDialog(page, undefined, `${relativeUrlFilter(page.url)}${feedListDialogPath}`)}
     <div class="ui-browse-layout">
     <header role="banner" class="ui-section-header">
         <div class="ui-layout-container">
