@@ -17,6 +17,6 @@ export const relativeTimeScript = fs.readFileSync(
  * ヘッダーの登録フィード一覧モーダルを制御するクライアントスクリプト。
  */
 export const feedListDialogScript = fs.readFileSync(
-  fileURLToPath(new URL('../scripts/feed-list-dialog.ts', import.meta.url)),
+  fileURLToPath(new URL('../scripts/feed-list-dialog.js', import.meta.url)),
   'utf-8',
 );
