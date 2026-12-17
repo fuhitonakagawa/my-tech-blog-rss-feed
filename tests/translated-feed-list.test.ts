@@ -11,8 +11,9 @@ import {
 describe('翻訳対象の定義', () => {
   it('通常フィードと生成フィードの英語指定を解決する', () => {
     const ai = FEED_INFO_LIST.filter((feed) => feed.sectionId === 'my-tech-blog-ai');
-    expect(ai).toHaveLength(20);
-    expect(ai.every((feed) => feed.language === 'en')).toBe(true);
+    expect(ai).toHaveLength(21);
+    expect(ai.filter((feed) => feed.language === 'en')).toHaveLength(20);
+    expect(ai).toContainEqual(expect.objectContaining({ url: 'https://sakana.ai/feed.xml', language: 'mixed' }));
     const aws = FEED_INFO_LIST.filter((feed) => feed.sectionId === 'aws');
     expect(aws).toHaveLength(44);
     expect(aws.every((feed) => feed.language === 'en')).toBe(true);
