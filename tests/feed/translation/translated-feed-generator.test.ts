@@ -8,7 +8,11 @@ import { FeedGenerator } from '../../../src/feed/feed-generator';
 import { FeedStorer } from '../../../src/feed/feed-storer';
 import { logger } from '../../../src/feed/logger';
 import { generateTranslatedFeeds } from '../../../src/feed/translation/translated-feed-generator';
-import type { TranslatedFeedDefinition } from '../../../src/resources/translated-feed-list';
+import { FEED_SECTION_LIST } from '../../../src/resources/feed-info-list';
+import {
+  TRANSLATED_FEED_DEFINITION_LIST,
+  type TranslatedFeedDefinition,
+} from '../../../src/resources/translated-feed-list';
 import { makeSourceItem } from '../../helpers/translation-fixtures';
 
 const definitions: TranslatedFeedDefinition[] = [
@@ -121,6 +125,51 @@ describe('generateTranslatedFeeds', () => {
     expect(rss.items).toHaveLength(2);
     expect(rss.items[0].guid).toBe('source-guid');
     expect(rss.items[0].link).toBe(items[1].link);
+  });
+
+  it('日本語のHacker Newsは再翻訳せず、既存の購読URL・記事ID・公開日時を維持する', async () => {
+    const id = 'hacker-news-translated-jp';
+    const definition = TRANSLATED_FEED_DEFINITION_LIST.find((feed) => feed.id === id);
+    if (!definition) throw new Error('Hacker Newsの派生定義がありません');
+    const section = FEED_SECTION_LIST.find((feed) => feed.id === definition.sourceSectionId);
+    const language = section?.feedInfoList[0]?.language;
+    expect(language).toBe('ja');
+    expect(definition.sourceLanguage).toBe('ja');
+    const item = makeSourceItem({
+      sectionId: definition.sourceSectionId,
+      sourceLanguage: language,
+      title: 'ループエンジニアリングの原則',
+      summary: '公開済みの日本語概要です',
+    });
+    const items = [item, makeSourceItem({ ...item, sourceLanguage: 'en', link: 'https://example.com/other' })];
+    const createService = vi.fn();
+    const generated = await generateTranslatedFeeds(items, [definition], new Map(), new Map(), createService);
+    expect(createService).not.toHaveBeenCalled();
+    const result = generated.get(id);
+    expect(result?.rss).toContain('/rss/hacker-news-jp/feeds/rss.xml');
+    const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'hn-feed-'));
+    try {
+      const storer = new FeedStorer();
+      const output = path.join(directory, 'hacker-news-jp', 'feeds/rss.xml');
+      await storer.storeSectionFeeds(generated, directory);
+      const clean = await fs.readFile(output, 'utf-8');
+      await fs.writeFile(output, clean.replace(item.title ?? '', '以前の誤訳'));
+      await storer.storeSectionFeeds(generated, directory);
+      const warm = await fs.readFile(output, 'utf-8');
+      expect(warm).toBe(clean);
+      const rss = await new Parser().parseString(warm);
+      expect(rss.items).toHaveLength(1);
+      expect(rss.items[0]).toMatchObject({
+        guid: item.guid,
+        isoDate: item.isoDate,
+        link: item.link,
+        title: `${item.title} | ${item.blogTitle}`,
+        content: item.summary,
+      });
+      expect(JSON.parse(result?.json ?? '').items[0]._custom).not.toHaveProperty('translatedTitle');
+    } finally {
+      await fs.rm(directory, { recursive: true, force: true });
+    }
   });
 
   it('翻訳器の初期化失敗でも全記事を原文で配信する', async () => {

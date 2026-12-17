@@ -467,9 +467,9 @@ AIの翻訳フィードのURL例です。管理用IDは`my-tech-blog-ai-translat
 
 翻訳フィードのローカル保存先は`translated-feeds/`、公開URLは`/rss/`配下です。HTML由来の単独フィードは`/feeds/generated/`配下となります。フォーク先では、URL先頭を自分の公開サイトの基点に置き換えます。
 
-Hacker Newsの取得元は [Hacker News - Japanese](https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml) です。取得元の名前とURLは日本語版ですが、実際のタイトル・概要が英語のため、登録言語は`en`とします。`hacker-news`は取得元の記事、`hacker-news-translated-jp`は本リポジトリの翻訳機による日本語の記事を配信します。
+Hacker Newsの取得元は [Hacker News - Japanese](https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml) です。取得元ですでに日本語化された記事を、`hacker-news`と既存の`hacker-news-translated-jp`の両方から配信します。派生側でも再翻訳せず、公開パスと購読URLは維持します。
 
-各派生フィードは、指定元セクションかつ定義の`sourceLanguage`（`en`または`zh`）に一致するソースを対象とします。日本語・混在・言語未指定のソースは含めません。記事の集約期間は通常フィードと同じで、取得記事に公開日時がなければ翻訳対象にも入りません。
+各派生フィードは、指定元セクションかつ定義の`sourceLanguage`に一致するソースを対象とします。`en`・`zh`は日本語に翻訳し、`ja`は再翻訳せずに配信します。混在・言語未指定のソースは含めません。記事の集約期間は通常フィードと同じで、取得記事に公開日時がなければ翻訳対象にも入りません。
 
 Google Cloudの日本語派生では、Google Cloud Release Notes（`https://cloud.google.com/feeds/gcp-release-notes.xml`）に限り、サービス名を原文表記でタイトルに含めます。タイトルは`Google Cloud更新：API Gateway、BigQuery、Cloud Interconnectほか（2026-09-29）`の形式で、先頭3サービスと元記事の公開日（UTC）を表示します。本文先頭には重複を除いた全サービス名を付け、その後に翻訳概要を1回掲載します。通常の概要・本文の文字数上限は適用されるため、配信内容は末尾が省略される場合があります。サービス見出しがない記事は通常の翻訳表示です。翻訳器を利用できない場合もサービス名の表示形式は共通で、概要は原文になります。元の通常カテゴリ、原文タイトル、記事の単位・ID・URL・公開日時、購読URLは保持します。
 

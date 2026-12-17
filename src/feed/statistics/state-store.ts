@@ -55,7 +55,7 @@ const isCount = (value: unknown, schemaVersion: number): value is CategoryCount 
       isRecord(value.languageCounts) &&
       Object.entries(value.languageCounts).every(
         ([language, count]) =>
-          ['en', 'zh'].includes(language) &&
+          ['en', 'zh', 'ja'].includes(language) &&
           typeof count === 'number' &&
           Number.isSafeInteger(count) &&
           count >= 0 &&

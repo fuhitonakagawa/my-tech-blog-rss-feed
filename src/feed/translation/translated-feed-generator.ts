@@ -50,6 +50,10 @@ export const generateTranslatedFeeds = async (
   // 少量の言語も予算内で処理できるよう、対象件数順に共有の期限を使う。
   for (const { language, sourceItems } of groups) {
     if (!sourceItems.length) continue;
+    if (language === 'ja') {
+      translatedItems.push(...sourceItems);
+      continue;
+    }
     let output = sourceItems;
     try {
       output = await createService(language, budget).translateItems(sourceItems, language, 'ja');
@@ -77,7 +81,10 @@ export const generateTranslatedFeeds = async (
       constants.maxFeedContentLength,
       {
         title: `${definition.title}｜${constants.feedTitle}`,
-        description: `${definition.title}：${definition.sourceLanguage}の記事を日本語に翻訳してまとめたRSSフィード`,
+        description:
+          definition.sourceLanguage === 'ja'
+            ? `${definition.title}：取得元の日本語記事をまとめたRSSフィード`
+            : `${definition.title}：${definition.sourceLanguage}の記事を日本語に翻訳してまとめたRSSフィード`,
         language: definition.targetLanguage,
         pageUrl: sectionPageUrl(definition.id),
         feedUrls: sectionFeedUrls(definition.id),
