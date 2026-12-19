@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/programming/</id>
+    <title>Programming｜企業テックブログRSS</title>
+    <updated>2026-12-19T11:05:08.476Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/programming/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/programming/feeds/atom.xml"/>
+    <subtitle>Programmingセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[crates.io: API changes for crate versions | Rust Blog]]></title>
+        <id>https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/</id>
+        <link href="https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/"/>
+        <link rel="enclosure" href="https://www.rust-lang.org/static/images/rust-social-wide.jpg" type="image/jpg"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[TL;DROn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 ver]]></summary>
+        <content type="html"><![CDATA[TL;DROn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.API clients that ignore meta.next_page will silently miss versions after this change.If you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits.cargo does not use these endpoints and is unaffected.What is changing?GET /api]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 27.0.0-alpha.0.4.0 (Alpha) | Node.js Blog]]></title>
+        <id>https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0</id>
+        <link href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0"/>
+        <link rel="enclosure" href="https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.4.0%20(Alpha)" type="image/0%20(Alpha)"/>
+        <updated>2026-12-17T17:29:37.000Z</updated>
+        <published>2026-12-17T17:29:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 (LTS) | Node.js Blog]]></title>
+        <id>https://nodejs.org/en/blog/release/v26.15.1</id>
+        <link href="https://nodejs.org/en/blog/release/v26.15.1"/>
+        <link rel="enclosure" href="https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.1%20(LTS)" type="image/1%20(LTS)"/>
+        <updated>2026-12-17T15:18:49.000Z</updated>
+        <published>2026-12-17T15:18:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 fixes a critical vulnerability in JSON.parse | Node.js Blog]]></title>
+        <id>https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability</id>
+        <link href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"/>
+        <link rel="enclosure" href="https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse" type="image/parse"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Announcing rustup 1.29.4 | Rust Blog]]></title>
+        <id>https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/</id>
+        <link href="https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/"/>
+        <link rel="enclosure" href="https://www.rust-lang.org/static/images/rust-social-wide.jpg" type="image/jpg"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The rustup team has published a new point release of rustup, 1.29.4.Rustup is the recommended tool to install Rust, aprogramming language that empowers everyone to build reliable and efficientsoftware]]></summary>
+        <content type="html"><![CDATA[The rustup team has published a new point release of rustup, 1.29.4.Rustup is the recommended tool to install Rust, aprogramming language that empowers everyone to build reliable and efficientsoftware.What's new in rustup 1.29.4This is a small release which brings the following changes:rustls and OpenSSL are updated to make rustup use post-quantum cryptographykey exchange algorithms whenever possible.See also Rust, Post-Quantum Cryptography, and You.rustup-init's auto-installation of MSVC on Win]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Go, 256-bit ECC, and Post-Quantum Cryptography | The Go Blog]]></title>
+        <id>https://go.dev/blog/go-256ecc-pqc</id>
+        <link href="https://go.dev/blog/go-256ecc-pqc"/>
+        <link rel="enclosure" href="https://go.dev/doc/gopher/gopher5logo.jpg" type="image/jpg"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[How the latest Go release incorporates the NSA’s guidance towards post-quantum cryptography.]]></summary>
+        <content type="html"><![CDATA[How the latest Go release incorporates the NSA’s guidance towards post-quantum cryptography.]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python 3.16.0 alpha 3 is now available | Python Insider]]></title>
+        <id>https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/</id>
+        <link href="https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/"/>
+        <link rel="enclosure" href="https://blog.python.org/og/python-3160-alpha-3-is-now-available.png" type="image/png"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.]]></summary>
+        <content type="html"><![CDATA[Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.]]></content>
+        <author>
+            <name>Savannah Ostrowski</name>
+        </author>
+        <category label="releases"/>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stable ABI for Free-Threaded Builds | Python Insider]]></title>
+        <id>https://blog.python.org/2026/12/abi3t/</id>
+        <link href="https://blog.python.org/2026/12/abi3t/"/>
+        <link rel="enclosure" href="https://blog.python.org/og/abi3t.png" type="image/png"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <author>
+            <name>Petr Viktorin</name>
+        </author>
+        <category label="c-api"/>
+        <category label="free-threading"/>
+        <published>2026-12-14T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Go Contributions in the LLM Era | The Go Blog]]></title>
+        <id>https://go.dev/blog/llm-era</id>
+        <link href="https://go.dev/blog/llm-era"/>
+        <link rel="enclosure" href="https://go.dev/doc/gopher/gopher5logo.jpg" type="image/jpg"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Expectations of and policy for LLM-generated contributions to Go.]]></summary>
+        <content type="html"><![CDATA[Expectations of and policy for LLM-generated contributions to Go.]]></content>
+        <published>2026-12-14T00:00:00.000Z</published>
+    </entry>
+</feed>

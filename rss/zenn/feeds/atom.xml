@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn/</id>
+    <title>Zenn トレンド｜企業テックブログRSS</title>
+    <updated>2026-12-19T11:05:08.200Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn/feeds/atom.xml"/>
+    <subtitle>Zenn トレンドセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[Unityでニューラルシェーディングを実装してみた | Zennのトレンド]]></title>
+        <id>https://zenn.dev/romgameclient/articles/f5058db7c280d6</id>
+        <link href="https://zenn.dev/romgameclient/articles/f5058db7c280d6"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--DKh9I7aX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Unity%25E3%2581%25A7%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25AB%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Rom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1Qtc3NldEpOODNNV0VJVERXdjMyXzhfUktSeXhRZTZMYTFmN2F6WFVsUnlsZEE5ST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T02:27:36.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Unity Advent Calendar 2026 19日目の記事です。 Unity 6.7でNeural Texture Compression（NTC）が実験的な機能として導入されました。これをきっかけに、画像上の位置（UV）から色（RGB）を求めるニューラルネットワークをUnityで動かしてみました。 Pythonで画像を学習して結果をJSONに保存し、UnityのShader]]></summary>
+        <content type="html"><![CDATA[この記事は Unity Advent Calendar 2026 19日目の記事です。 Unity 6.7でNeural Texture Compression（NTC）が実験的な機能として導入されました。これをきっかけに、画像上の位置（UV）から色（RGB）を求めるニューラルネットワークをUnityで動かしてみました。 Pythonで画像を学習して結果をJSONに保存し、UnityのShaderで画像を復元します。 今回は通常のHLSLで実装し、公式NTCパッケージは使いません。 ニューラルシェーディングの仕組みを理解するうえで、CEDEC 2026でCygamesが発表した「グラフィ...]]></content>
+        <author>
+            <name>Rom</name>
+        </author>
+        <published>2026-12-19T02:27:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる | Zennのトレンド]]></title>
+        <id>https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d</id>
+        <link href="https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s---xXd74K5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cloudflare%2520Workers%2520%25E3%2581%25A7%25E3%2580%2581VPC%2520%25E3%2582%2582%2520API%2520%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%2582%25E3%2581%25AA%25E3%2581%2597%25E3%2581%25AB%25E5%2586%2585%25E9%2583%25A8%2520API%2520%25E3%2582%2592%25E9%2596%2589%25E3%2581%2598%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yasuaki%2520Omokawa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNmOTUyODI3YjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T11:38:19.000Z</updated>
+        <summary type="html"><![CDATA[自分は認証のサービス taimei-auth を個人で開発していて、それを呼ぶ app と合わせて 2 つの Cloudflare Worker を動かしています。app だけが呼ぶ API をインターネットから届く URL に置き、共有の API キーで守っていました。この API を service binding だけで受ける形に変えて API キーを無くしたので、決めたことと、気をつける所]]></summary>
+        <content type="html"><![CDATA[自分は認証のサービス taimei-auth を個人で開発していて、それを呼ぶ app と合わせて 2 つの Cloudflare Worker を動かしています。app だけが呼ぶ API をインターネットから届く URL に置き、共有の API キーで守っていました。この API を service binding だけで受ける形に変えて API キーを無くしたので、決めたことと、気をつける所を残します。 Cloudflare Workers を deploy したことがある人に向けて書きます。 サービス間の API をインターネットに出さないこと自体は、珍しくありません。AWS な...]]></content>
+        <author>
+            <name>Yasuaki Omokawa</name>
+        </author>
+        <published>2026-12-18T11:38:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rustでホットリロードを実現する仕組みを追う | Zennのトレンド]]></title>
+        <id>https://zenn.dev/uniquevision/articles/e1509097c79e8d</id>
+        <link href="https://zenn.dev/uniquevision/articles/e1509097c79e8d"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--rV21nz0m--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rust%25E3%2581%25A7%25E3%2583%259B%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AA%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E5%25AE%259F%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E8%25BF%25BD%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:nakagawa-hayana%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFjZjVkYTVkNjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25A6%25E3%2583%258B%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%2593%25E3%2582%25B8%25E3%2583%25A7%25E3%2583%25B3%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEwOGRlZmY0MjAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T09:40:47.000Z</updated>
+        <summary type="html"><![CDATA[Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo]]></summary>
+        <content type="html"><![CDATA[Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo-watchのような変更を検知すると自動で再コンパイルを走らせるツールとは異なり、全体を再コンパイルすることなく変更を適用できるツールになっています。「Rustでホットリロードができる」と聞くと...]]></content>
+        <author>
+            <name>nakagawa-hayana</name>
+        </author>
+        <published>2026-12-18T09:40:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？ | Zennのトレンド]]></title>
+        <id>https://zenn.dev/karamage/books/bd6fad78f81c42</id>
+        <link href="https://zenn.dev/karamage/books/bd6fad78f81c42"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--WGaJJslq--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci83NmJlMWI5Njg5LmpwZWc=%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE" type="image/jpg"/>
+        <updated>2026-12-18T08:40:17.000Z</updated>
+        <summary type="html"><![CDATA[「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明]]></summary>
+        <content type="html"><![CDATA[「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。エンジニア向けにLeanをひとことで言うなら「TypeScriptやRustの型チェックを、仕様の正しさまで確かめられるように強化した言語」です。この本で扱う題材は、現場で誰もが書く認可（権限チェック）ロジックです。「許可ルールと拒否ルールが競合したら、必ず拒否を優先する」という仕様を、ブラウザで1行目のコードを動かすところから始めて、ルールが何件あっても破られないことの証明、AIと組んだ証明レビュー、CIへの組み込みまで一気通貫で体験します。この本を読むと、次のことができるようになります。- Lean 4を動かし、仕様違反を型エラーとして捕まえる- テストケースを]]></content>
+        <author>
+            <name>karamage</name>
+        </author>
+        <published>2026-12-18T08:40:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった | Zennのトレンド]]></title>
+        <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
+        <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--N7wQ5TbP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520Projects%25E3%2581%25AB%25E3%2581%2599%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25AE%25E4%25BD%259C%25E6%25A5%25AD%25E3%2582%2592%25E7%25A7%25BB%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%259F%25E3%2583%258A%25E3%2583%25AB%25E3%2581%25A7Claude%2520Code%25E3%2582%2592%25E8%25B5%25B7%25E5%258B%2595%25E3%2581%2597%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yutake27%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RjOTM3M2I1YWUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:atama%2520plus%2520techblog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyNTc2ZTM0OTQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T08:03:09.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使って]]></summary>
+        <content type="html"><![CDATA[こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使っていたのですが、Projectsのおかげでほぼすべての作業がクラウドでできるようになりました。この記事では、どんなところを気に入っているかを書きます。 Projectsは、指示、メモリ、ファイル、...]]></content>
+        <author>
+            <name>yutake27</name>
+        </author>
+        <published>2026-12-18T08:03:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI駆動開発の認知負荷を下げるために自分がやっている工夫 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</id>
+        <link href="https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--8NflF98B--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E8%25AA%258D%25E7%259F%25A5%25E8%25B2%25A0%25E8%258D%25B7%25E3%2582%2592%25E4%25B8%258B%25E3%2581%2592%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2587%25AA%25E5%2588%2586%25E3%2581%258C%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E5%25B7%25A5%25E5%25A4%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:choimake%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwYTQzYjhhZjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T04:25:45.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない ]]></summary>
+        <content type="html"><![CDATA[こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 まずベースにあるのは、生成された情報を自分の目で直接読まないという方針です...]]></content>
+        <author>
+            <name>choimake</name>
+        </author>
+        <published>2026-12-18T04:25:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ECS Fargate の踏み台に移行した話 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/levtech/articles/99358abbdbb87f</id>
+        <link href="https://zenn.dev/levtech/articles/99358abbdbb87f"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--CUg6DlpN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ECS%2520Fargate%2520%25E3%2581%25AE%25E8%25B8%258F%25E3%2581%25BF%25E5%258F%25B0%25E3%2581%25AB%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Gardener%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1YzcxZDY5NDkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AC%25E3%2583%2590%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjd2b0tYWU01YU1tN1o5REZKZGg0MTNWV3ZQNXpOTnVCaVB5UHBPeDZMaTFJc1NMcz1zOTYtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T03:00:06.000Z</updated>
+        <summary type="html"><![CDATA[この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、A]]></summary>
+        <content type="html"><![CDATA[この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon Linux 2（AL2）のサポート終了をきっかけに、環境ごとに分かれていた EC2 の踏み台を整理し、主な踏み台を ECS Fargate のコンテナに移行しました。あわせて、Ans...]]></content>
+        <author>
+            <name>Gardener</name>
+        </author>
+        <published>2026-12-18T03:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</id>
+        <link href="https://zenn.dev/noetra_techblog/articles/090c0938ed32b7"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--5_dPDrm5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25A4%25A7%25E8%25A6%258F%25E6%25A8%25A1%25E8%25A8%2580%25E8%25AA%259E%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%2528Noetra-226B-A20%2529%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25EF%25BC%259A%25E4%25BA%258B%25E5%25BE%258C%25E5%25AD%25A6%25E7%25BF%2592%25E3%2581%25A8%25E7%2594%259F%25E6%2588%2590%25E3%2581%25AE%25E9%25AB%2598%25E9%2580%259F%25E5%258C%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Noetra%25E9%2596%258B%25E7%2599%25BA%25E6%2588%25A6%25E7%2595%25A5%25E5%25AE%25A4%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0M2ZkOGQ4NDAuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Noetra%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0MTc0OTkyNTEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T01:55:42.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの]]></summary>
+        <content type="html"><![CDATA[こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの1つです。日本語での対話応答や指示追従の能力に加え、今後の応用で重要になるエージェント能力の向上を目指して開発しました。 本記事では、開発の中心となった事後学習、ベンチマークの結果、Specul...]]></content>
+        <author>
+            <name>Noetra開発戦略室</name>
+        </author>
+        <published>2026-12-18T01:55:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</id>
+        <link href="https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--NkLyqdR7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2581%258A%25E5%2589%258D%25E3%2581%25AE%25E3%2581%259D%25E3%2582%258C%25E3%2581%25AF%25E7%25B5%25B6%25E5%25AF%25BE%25E3%2581%25AB%25E5%25A3%25B2%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2582%2592%25E3%2583%25AA%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E5%2596%25B6%25E6%25A5%25AD%25E8%2581%25B7%25E3%2581%25AE%25E5%258F%258B%25E9%2581%2594%25E3%2581%25AB2%25E6%2599%2582%25E9%2596%2593%25E8%25AA%25AC%25E6%2595%2599%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2586%25E3%2581%25A3%25E3%2581%258D%25E3%2583%25BC%25E3%2580%2582%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzliMzE0MmEyM2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T01:46:27.000Z</updated>
+        <summary type="html"><![CDATA[先日MCP連携できる食材・レシピ管理アプリ「フリッジー」をリリースしました 🎉 食材・レシピ管理アプリは世の中に溢れているものの、自分が気にしているような レシピ(+ 献立)と在庫での食材の共通パラメータ化 動作が軽い AI連携できる id・パスワード方式以外の認証をサポートしている 辺りを満たすアプリに巡り会えなかったため、自分で作ってみたと言った感じです！ さて、そんなこんなで各所にリリース報]]></summary>
+        <content type="html"><![CDATA[先日MCP連携できる食材・レシピ管理アプリ「フリッジー」をリリースしました 🎉 食材・レシピ管理アプリは世の中に溢れているものの、自分が気にしているような レシピ(+ 献立)と在庫での食材の共通パラメータ化 動作が軽い AI連携できる id・パスワード方式以外の認証をサポートしている 辺りを満たすアプリに巡り会えなかったため、自分で作ってみたと言った感じです！ さて、そんなこんなで各所にリリース報告などをしていたところ、営業職をやっている友達から電話がかかってきました。 友「お前こんなもの作れるんだなー、すげーじゃん！」 友「アクティブに行動している時点ですごいわ」 友「でも、お前のそれ...]]></content>
+        <author>
+            <name>ゆっきー。</name>
+        </author>
+        <published>2026-12-18T01:46:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか | Zennのトレンド]]></title>
+        <id>https://zenn.dev/hacobu/articles/a072cd829f43cd</id>
+        <link href="https://zenn.dev/hacobu/articles/a072cd829f43cd"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Z7vo_neV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2585%25A5%25E7%25A4%25BE%25202%2520%25E3%2581%258B%25E6%259C%2588%25E3%2580%2581AI%2520%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E8%25AA%258D%25E7%259F%25A5%25E8%25B2%25A0%25E8%258D%25B7%25E3%2581%25A8%25E3%2581%25A9%25E3%2581%2586%25E4%25BB%2598%25E3%2581%258D%25E5%2590%2588%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kackey%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RiMzRmYzhkYzcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Hacobu%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M1MDBhOTI0MDguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T01:00:07.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Hacobu Advent Calendar 2026 の 18 日目の記事です。 私は、Hacobu の請求突合サービス MOVO Billing の開発に関わっています。請求書と支払予定のデータを AI で照合し、ズレのある明細を抜き出すサービスです。 10 月に入社し、リリースされたばかりのこのプロダクトに関わることになりました。開発は AI 駆動で速く進んでいて、それ以来 AI]]></summary>
+        <content type="html"><![CDATA[この記事は Hacobu Advent Calendar 2026 の 18 日目の記事です。 私は、Hacobu の請求突合サービス MOVO Billing の開発に関わっています。請求書と支払予定のデータを AI で照合し、ズレのある明細を抜き出すサービスです。 10 月に入社し、リリースされたばかりのこのプロダクトに関わることになりました。開発は AI 駆動で速く進んでいて、それ以来 AI 駆動開発の認知負荷を感じながら過ごしてきました。その中で続けている工夫を書いておきます。 認知負荷を感じていたとき、私の中にあったのは「わからない」という感覚でした。この記事を書くにあたって振...]]></content>
+        <author>
+            <name>kackey</name>
+        </author>
+        <published>2026-12-18T01:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イラストシステムをClaudeでツール化して、任せたこと、任せなかったこと | Zennのトレンド]]></title>
+        <id>https://zenn.dev/port_inc/articles/322c17e0690a14</id>
+        <link href="https://zenn.dev/port_inc/articles/322c17e0690a14"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--PyO67yk---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25A4%25E3%2583%25A9%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2582%2592Claude%25E3%2581%25A7%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E5%258C%2596%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2580%2581%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kon%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcyNzc0NTRhOWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVhYzVhN2ZmMzUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T00:00:06.000Z</updated>
+        <summary type="html"><![CDATA[🎄この記事はポート株式会社 サービス開発部 Advent Calendar 2026の18日目の記事です🎄 就活会議デザイナーのkonです。 AIが出てきてから、デザイナーの仕事ってこの先どうなるんだろう、と日々考えています。 そんな中、Figmaの中で眠っていたキャラクターのイラストシステムを、AIを使ってブラウザで誰でも使えるツールにしました。コードは一行も書かず、Claudeとの会話だけで作]]></summary>
+        <content type="html"><![CDATA[🎄この記事はポート株式会社 サービス開発部 Advent Calendar 2026の18日目の記事です🎄 就活会議デザイナーのkonです。 AIが出てきてから、デザイナーの仕事ってこの先どうなるんだろう、と日々考えています。 そんな中、Figmaの中で眠っていたキャラクターのイラストシステムを、AIを使ってブラウザで誰でも使えるツールにしました。コードは一行も書かず、Claudeとの会話だけで作っています。 作ってみると、コードはもちろん、UIの設計までAIに任せられました。正直、UIは自分で考えるより良い案が返ってきたこともあります。それでも、自分でやらないといけないことはちゃんとあ...]]></content>
+        <author>
+            <name>kon</name>
+        </author>
+        <published>2026-12-18T00:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare Workers の OIDC Bindings を試してみる | Zennのトレンド]]></title>
+        <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
+        <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--BOpf1QXU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cloudflare%2520Workers%2520%25E3%2581%25AE%2520OIDC%2520Bindings%2520%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:NEKOYASAN%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAyNDdjMTQzMmUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:MIERUNE%25E3%2581%25AEZenn%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I2YTllZTA0ZWUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T16:26:54.000Z</updated>
+        <summary type="html"><![CDATA[Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見]]></summary>
+        <content type="html"><![CDATA[Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見ないトークンなら漏洩させようがないよね」という話です。 Workers から AWS や GCP、Anthropic、OpenAI などの外部サービスを叩くとき、これまでは API キーやシーク...]]></content>
+        <author>
+            <name>NEKOYASAN</name>
+        </author>
+        <published>2026-12-17T16:26:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ローカルLLMのコーディングエージェントを試してみた | Zennのトレンド]]></title>
+        <id>https://zenn.dev/mediba/articles/bda41840a0f52f</id>
+        <link href="https://zenn.dev/mediba/articles/bda41840a0f52f"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--pWsmd79v--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABLLM%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:mdbr92%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkMjEzMTljZmYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:mediba%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2OTBmZGJmZmUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T15:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、mediba Advent Calendar 2026 の18日目の記事です。 この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデル]]></summary>
+        <content type="html"><![CDATA[この記事は、mediba Advent Calendar 2026 の18日目の記事です。 この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデルが出たので、ローカルLLMも試せるようメモリを多めにして購入しました。 この記事では、ローカルLLMを使ったコーディングエージェントがどこまで実用的に使えるのか、普段自分が使っているクラウドのエ...]]></content>
+        <author>
+            <name>mdbr92</name>
+        </author>
+        <published>2026-12-17T15:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる | Zennのトレンド]]></title>
+        <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+        <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--QNdwoQuV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cloudflare%2520%25E5%2585%25AC%25E5%25BC%258F%2520MCP%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2582%2592%2520Claude%2520%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A7%25E3%2580%2581%25E4%25B8%258D%25E6%25AD%25A3%25E3%2582%25A2%25E3%2582%25AF%25E3%2582%25BB%25E3%2582%25B9%25E3%2581%25AE%25E8%25AA%25BF%25E6%259F%25BB%25E3%2582%2592%25E4%25B8%2580%25E5%25BA%25A6%25E3%2581%25AE%25E8%25B3%25AA%25E5%2595%258F%25E3%2581%25A7%25E6%25B8%2588%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kentaro%2520Ohkouchi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU3ZTBiYjEwMDcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T14:04:30.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して]]></summary>
+        <content type="html"><![CDATA[この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来していた調査が、一度の質問で済むようになりました。 この記事では、Cloudflare の MCP サーバーの種類を整理したうえで、Claud...]]></content>
+        <author>
+            <name>Kentaro Ohkouchi</name>
+        </author>
+        <published>2026-12-17T14:04:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[私の結婚披露宴と脅威分析とリスクマネジメント | Zennのトレンド]]></title>
+        <id>https://zenn.dev/usuginu/articles/65cf9d5d3133e3</id>
+        <link href="https://zenn.dev/usuginu/articles/65cf9d5d3133e3"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--_teAwYih--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A7%2581%25E3%2581%25AE%25E7%25B5%2590%25E5%25A9%259A%25E6%258A%25AB%25E9%259C%25B2%25E5%25AE%25B4%25E3%2581%25A8%25E8%2584%2585%25E5%25A8%2581%25E5%2588%2586%25E6%259E%2590%25E3%2581%25A8%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2586%25E3%2581%2599%25E3%2581%258E%25E3%2581%25AC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFkNTZmODkxZmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T13:47:35.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「脆弱エンジニアの日常 Advent Calendar 2026」18日目の記事である。 先日、結婚式を挙げた。披露宴の余興をアスースン・オンラインさんにお願いしたところ、こうなった。 個人情報の件は、まあ、あまり掘り下げないでおこう。YouTubeでの公開にあたってはずいぶん気を遣ってもらった。ありがたい。 さて、実はこの披露宴、もう一つ余興を用意していた。結婚式でよくある、新郎新婦に]]></summary>
+        <content type="html"><![CDATA[この記事は「脆弱エンジニアの日常 Advent Calendar 2026」18日目の記事である。 先日、結婚式を挙げた。披露宴の余興をアスースン・オンラインさんにお願いしたところ、こうなった。 個人情報の件は、まあ、あまり掘り下げないでおこう。YouTubeでの公開にあたってはずいぶん気を遣ってもらった。ありがたい。 さて、実はこの披露宴、もう一つ余興を用意していた。結婚式でよくある、新郎新婦にまつわるクイズだ。 各自手元のスマホで回答してもらって、その場で採点・集計できると便利そうだったので、クイズシステムを自作した。 先ほどの動画では自分の個人情報が笑いのネタになっていたが、クイズ...]]></content>
+        <author>
+            <name>うすぎぬ</name>
+        </author>
+        <published>2026-12-17T13:47:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[その個人情報、手放せます。住所を持たずに配送できる設計 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/pandanoir/articles/payment-token-official-name</id>
+        <link href="https://zenn.dev/pandanoir/articles/payment-token-official-name"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--THV2Kfap--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%259D%25E3%2581%25AE%25E5%2580%258B%25E4%25BA%25BA%25E6%2583%2585%25E5%25A0%25B1%25E3%2580%2581%25E6%2589%258B%25E6%2594%25BE%25E3%2581%259B%25E3%2581%25BE%25E3%2581%2599%25E3%2580%2582%25E4%25BD%258F%25E6%2589%2580%25E3%2582%2592%25E6%258C%2581%25E3%2581%259F%25E3%2581%259A%25E3%2581%25AB%25E9%2585%258D%25E9%2580%2581%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AF%25E3%2583%25AD%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZhZDU2MWNjM2YuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T12:46:58.000Z</updated>
+        <summary type="html"><![CDATA[昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても]]></summary>
+        <content type="html"><![CDATA[昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録してもらうとき、カード情報は決済代行事業者に送信され、代わりに決済トークンが発行されます。各サービスはこのトークンで決済しているのです。 クレカそれ自体の情報を持たなくても決済が行える、これは大きなヒ...]]></content>
+        <author>
+            <name>クロパンダ</name>
+        </author>
+        <published>2026-12-17T12:46:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自作RDBで学ぶストレージ管理 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
+        <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--u_fG_OFw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E4%25BD%259CRDB%25E3%2581%25A7%25E5%25AD%25A6%25E3%2581%25B6%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B8%25E7%25AE%25A1%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%25B9%25E3%2583%259E%25E3%2582%25B5%25E3%2583%2586%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzExNGM4OTVjMzguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25B9%25E3%2583%259E%25E3%2582%25B5%25E3%2583%2586%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEwZjA1ZDcwODYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T05:18:08.000Z</updated>
+        <summary type="html"><![CDATA[スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま]]></summary>
+        <content type="html"><![CDATA[スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思います。 SimpleDBでは、ファイルのどこからデータを読み込むのかを以下のように計算しています。 ファイル内の開始位置 = ブロック番号 × ブロックサイズ ここでのブロックは、DBMSがファイ...]]></content>
+        <author>
+            <name>スマサテ株式会社</name>
+        </author>
+        <published>2026-12-17T05:18:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub の新機能 PR artifacts を色々試してみた | Zennのトレンド]]></title>
+        <id>https://zenn.dev/peoplex_blog/articles/github-pr-artifacts</id>
+        <link href="https://zenn.dev/peoplex_blog/articles/github-pr-artifacts"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--YRu-QM_S--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GitHub%2520%25E3%2581%25AE%25E6%2596%25B0%25E6%25A9%259F%25E8%2583%25BD%2520PR%2520artifacts%2520%25E3%2582%2592%25E8%2589%25B2%25E3%2580%2585%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Aki%2520%2520%2520Product%2520Engi...%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2YjYwNDBmMmMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:PeopleX%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg2ZGEwZmE3MzMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T01:54:45.000Z</updated>
+        <summary type="html"><![CDATA[PeopleX でプロダクト開発をしている Aki です🚀 GitHub の PR に、Markdown や HTML のページを添付できるようになりました。添付したページは PR の Artifacts タブにまとまって表示され、レビュアーに見せられます。2026年12月15日に公開プレビューとして始まりました。 私は普段、見た目を変える PR では本文にビフォーアフターのスクショを貼っています]]></summary>
+        <content type="html"><![CDATA[PeopleX でプロダクト開発をしている Aki です🚀 GitHub の PR に、Markdown や HTML のページを添付できるようになりました。添付したページは PR の Artifacts タブにまとまって表示され、レビュアーに見せられます。2026年12月15日に公開プレビューとして始まりました。 私は普段、見た目を変える PR では本文にビフォーアフターのスクショを貼っています。今回、仕事の PR でビフォーアフターをスライダーで見比べられる HTML を作って Artifacts タブに載せてみたところ、本文に画像を並べるより見比べやすくなりました。 ほかにどんな使...]]></content>
+        <author>
+            <name>Aki 🚀 Product Engineer @ PeopleX</name>
+        </author>
+        <published>2026-12-17T01:54:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今年使ったGo周りの技術スタック | Zennのトレンド]]></title>
+        <id>https://zenn.dev/aqyuki/articles/2026-go-tech-stack</id>
+        <link href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--qUpOzZXy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%258A%25E5%25B9%25B4%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%259FGo%25E5%2591%25A8%25E3%2582%258A%25E3%2581%25AE%25E6%258A%2580%25E8%25A1%2593%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2583%25E3%2582%25AF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2582%258D%25E3%2581%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RiN2JlYWMwOGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-17T01:01:59.000Z</updated>
+        <summary type="html"><![CDATA[この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物とし]]></summary>
+        <content type="html"><![CDATA[この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物として楽しんでください。 Go TypeScript Rust 多分去年もこんな感じだった気がしますが、一番よく書いたのはGo、次点でTypeScript、その次ぐらいにRustを書いていましたね。...]]></content>
+        <author>
+            <name>しろね</name>
+        </author>
+        <published>2026-12-17T01:01:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[E2EをAIに丸投げする前の整備 | Zennのトレンド]]></title>
+        <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+        <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--eJS0ciL8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2582%2592AI%25E3%2581%25AB%25E4%25B8%25B8%25E6%258A%2595%25E3%2581%2592%25E3%2581%2599%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AE%25E6%2595%25B4%25E5%2582%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25AB%25E3%2582%2593%25E3%2581%25B5%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1YzcxZDY5NDkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AC%25E3%2583%2590%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y3ZjU1YzQ5ZWQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-16T03:00:06.000Z</updated>
+        <summary type="html"><![CDATA[この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース]]></summary>
+        <content type="html"><![CDATA[この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェクトの中で無条件に画面遷移しない」「待機に固定秒数を使わない」といった、どこに何を書くかの取り決めだ。この種の規約はたいてい文書に書かれる。README、...]]></content>
+        <author>
+            <name>にんふ</name>
+        </author>
+        <published>2026-12-16T03:00:06.000Z</published>
+    </entry>
+</feed>

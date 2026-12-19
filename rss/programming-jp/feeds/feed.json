@@ -1,0 +1,197 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Programming - Translated Japanese｜企業テックブログRSS",
+    "home_page_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/programming-jp/",
+    "feed_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/programming-jp/feeds/feed.json",
+    "description": "Programming - Translated Japanese：enの記事を日本語に翻訳してまとめたRSSフィード",
+    "icon": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+            "content_html": "TL;DROn 2027-02-01, GET /api/v1/crates/{name} は、デフォルトでは、バージョン、キーワード、カテゴリの返送を停止します。 同じ日に、GET /api/v1/crates/{name}/versions は、デフォルトで 10 個のバージョンでページごとに常に paginated されます。 meta.next_page を無視する API クライアントは、この変更後のバージョンをサイレントに見逃します。 crate のバージョンのリストが必要な場合は、代わりに sparse インデックスを使用して検討してください。 貨物はこれらのエンドポイントを使用せず、影響を受けません。 変化とは? GET /api/v1/crates/{name} は、クエリパラメータが何かより具体的に要求しない限り、現在、crate について知っているすべてを返します。 変更後、デフォルト応答は?include=downloads と同じになります。 バージョン、キーワード、カテゴリフィールドは、トップレベルとクレートオブジェクトの内部の両方で、nullになります。 ",
+            "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+            "title": "crates.io: crateバージョンのAPI変更 | Rust Blog",
+            "summary": "TL;DROn 2027-02-01, GET /api/v1/crates/{name} は、デフォルトでは、バージョン、キーワード、カテゴリの返送を停止します。 同じ日に、GET /api/v1/crates/{name}/versions は、デフォルトで 10 個のバージョンでページごとに常に paginated されます。 meta.next_page を無視する API クライアントは",
+            "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "date_published": "2026-12-18T00:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "crates.io: API changes for crate versions",
+                "translatedTitle": "crates.io: crateバージョンのAPI変更",
+                "blogTitle": "Rust Blog",
+                "blogLink": "https://blog.rust-lang.org/",
+                "blogLinkMd5Hash": "7c10e450b50413a1bd33ba8fb390cbb5",
+                "favicon": "https://blog.rust-lang.org/images/favicon-16x16.png"
+            }
+        },
+        {
+            "id": "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
+            "content_html": "",
+            "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+            "title": "Node.js 27.0.0-alpha.0.4.0 (アルファ) | Node.js Blog",
+            "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.4.0%20(Alpha)",
+            "date_modified": "2026-12-17T17:29:37.000Z",
+            "date_published": "2026-12-17T17:29:37.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+                "translatedTitle": "Node.js 27.0.0-alpha.0.4.0 (アルファ)",
+                "blogTitle": "Node.js Blog",
+                "blogLink": "https://nodejs.org/en",
+                "blogLinkMd5Hash": "f9713e9e82354fa90a736db84b4c485e",
+                "favicon": "https://nodejs.org/static/images/favicons/favicon.png"
+            }
+        },
+        {
+            "id": "/blog/release/v26.15.1?1797520729512",
+            "content_html": "",
+            "url": "https://nodejs.org/en/blog/release/v26.15.1",
+            "title": "Node.js 26.15.1(LTS) | Node.js Blog",
+            "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.1%20(LTS)",
+            "date_modified": "2026-12-17T15:18:49.000Z",
+            "date_published": "2026-12-17T15:18:49.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "Node.js 26.15.1 (LTS)",
+                "translatedTitle": "Node.js 26.15.1(LTS)",
+                "blogTitle": "Node.js Blog",
+                "blogLink": "https://nodejs.org/en",
+                "blogLinkMd5Hash": "f9713e9e82354fa90a736db84b4c485e",
+                "favicon": "https://nodejs.org/static/images/favicons/favicon.png"
+            }
+        },
+        {
+            "id": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+            "content_html": "rustup チームは rustup, 1.29.4 の新しいポイントリリースを発表しました。 Rustupは、Rustをインストールするための推奨ツールです, 誰もが信頼性と効率的なソフトウェアを構築するために役立つプログラム言語. ラストアップ1.29.4の新機能 これは、次の変更をもたらす小さなリリースです。:rustls と OpenSSL は、いつでも、いつでもrustup の使用ポスト量子の暗号化アルゴリズムを更新します。 また、Windows上でMSVCのRust、Post-Quantum Cryptography、You.rustup-initのオートインストールは VisualStudio 2026にデフォルトで、ARM64ホストをサポートしています。 更新方法 以前のバージョンの rustup がインストールされている場合、新しいものを入手するのは、 rustup (たとえば、IDE を閉じる) と実行している可能性のあるプログラムを停止するのと同じくらい簡単です。:$ rustup self updateRustup は、通常のツールチェーン更新の最後に自動的に更",
+            "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+            "title": "進水の錆1.29.4 | Rust Blog",
+            "summary": "rustup チームは rustup, 1.29.4 の新しいポイントリリースを発表しました。 Rustupは、Rustをインストールするための推奨ツールです, 誰もが信頼性と効率的なソフトウェアを構築するために役立つプログラム言語. ラストアップ1.29.4の新機能 これは、次の変更をもたらす小さなリリースです。:rustls と OpenSSL は、いつでも、いつでもrustup の使用ポスト",
+            "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "date_published": "2026-12-17T00:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Announcing rustup 1.29.4",
+                "translatedTitle": "進水の錆1.29.4",
+                "blogTitle": "Rust Blog",
+                "blogLink": "https://blog.rust-lang.org/",
+                "blogLinkMd5Hash": "7c10e450b50413a1bd33ba8fb390cbb5",
+                "favicon": "https://blog.rust-lang.org/images/favicon-16x16.png"
+            }
+        },
+        {
+            "id": "https://go.dev/blog/go-256ecc-pqc",
+            "content_html": "最新情報 NSAのポスト量子暗号化に関するガイダンスを取り入れたリリースです。",
+            "url": "https://go.dev/blog/go-256ecc-pqc",
+            "title": "256ビットECC、およびポスト量子暗号化 | The Go Blog",
+            "summary": "最新情報 NSAのポスト量子暗号化に関するガイダンスを取り入れたリリースです。",
+            "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "date_published": "2026-12-17T00:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+                "translatedTitle": "256ビットECC、およびポスト量子暗号化",
+                "blogTitle": "The Go Blog",
+                "blogLink": "https://go.dev/blog/feed.atom",
+                "blogLinkMd5Hash": "2f02a05b9ae2b09d6abb5aa771db4a68",
+                "favicon": "https://go.dev/images/favicon-gopher.png"
+            }
+        },
+        {
+            "id": "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000",
+            "content_html": "",
+            "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+            "title": "Node.js 26.15.1 は、JSON の重要な脆弱性を修正しました。 パセア | Node.js Blog",
+            "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "date_published": "2026-12-17T00:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 28,
+                "originalTitle": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+                "translatedTitle": "Node.js 26.15.1 は、JSON の重要な脆弱性を修正しました。 パセア",
+                "blogTitle": "Node.js Blog",
+                "blogLink": "https://nodejs.org/en",
+                "blogLinkMd5Hash": "f9713e9e82354fa90a736db84b4c485e",
+                "favicon": "https://nodejs.org/static/images/favicons/favicon.png"
+            }
+        },
+        {
+            "id": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+            "content_html": "Python 3.16.0 alpha 3 を試してみましょう。新しい ?? 値が None の場合、フォールバックを供給するための演算子。",
+            "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+            "title": "Python 3.16.0 アルファ 3 が利用可能になりました | Python Insider",
+            "summary": "Python 3.16.0 alpha 3 を試してみましょう。新しい ?? 値が None の場合、フォールバックを供給するための演算子。",
+            "image": "https://blog.python.org/og/python-3160-alpha-3-is-now-available.png",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "date_published": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Savannah Ostrowski"
+            },
+            "tags": [
+                "releases"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Python 3.16.0 alpha 3 is now available",
+                "translatedTitle": "Python 3.16.0 アルファ 3 が利用可能になりました",
+                "blogTitle": "Python Insider",
+                "blogLink": "https://blog.python.org/",
+                "blogLinkMd5Hash": "7434f8f9c1940a7fecba4104191e2627",
+                "favicon": "https://blog.python.org/favicon.svg"
+            }
+        },
+        {
+            "id": "https://blog.python.org/2026/12/abi3t/",
+            "content_html": "",
+            "url": "https://blog.python.org/2026/12/abi3t/",
+            "title": "無料ビルドのための安定した ABI | Python Insider",
+            "image": "https://blog.python.org/og/abi3t.png",
+            "date_modified": "2026-12-14T00:00:00.000Z",
+            "date_published": "2026-12-14T00:00:00.000Z",
+            "author": {
+                "name": "Petr Viktorin"
+            },
+            "tags": [
+                "c-api",
+                "free-threading"
+            ],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "Stable ABI for Free-Threaded Builds",
+                "translatedTitle": "無料ビルドのための安定した ABI",
+                "blogTitle": "Python Insider",
+                "blogLink": "https://blog.python.org/",
+                "blogLinkMd5Hash": "7434f8f9c1940a7fecba4104191e2627",
+                "favicon": "https://blog.python.org/favicon.svg"
+            }
+        },
+        {
+            "id": "https://go.dev/blog/llm-era",
+            "content_html": "LLM-generated 貢献のための政策と政策の期待",
+            "url": "https://go.dev/blog/llm-era",
+            "title": "LLM Eraへの貢献 | The Go Blog",
+            "summary": "LLM-generated 貢献のための政策と政策の期待",
+            "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+            "date_modified": "2026-12-14T00:00:00.000Z",
+            "date_published": "2026-12-14T00:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 44,
+                "originalTitle": "Go Contributions in the LLM Era",
+                "translatedTitle": "LLM Eraへの貢献",
+                "blogTitle": "The Go Blog",
+                "blogLink": "https://go.dev/blog/feed.atom",
+                "blogLinkMd5Hash": "2f02a05b9ae2b09d6abb5aa771db4a68",
+                "favicon": "https://go.dev/images/favicon-gopher.png"
+            }
+        }
+    ]
+}

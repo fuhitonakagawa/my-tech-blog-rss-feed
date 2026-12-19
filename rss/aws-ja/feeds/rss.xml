@@ -1,0 +1,1557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>AWS 日本語｜企業テックブログRSS</title>
+        <link>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/aws-ja/</link>
+        <description>初回掲載順の通知用RSS。日次統計以外は元記事の公開日時を本文に記載します。</description>
+        <lastBuildDate>Sat, 19 Dec 2026 04:06:08 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <copyright>fuhitonakagawa/my-tech-blog-rss-feed</copyright>
+        <atom:link href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/aws-ja/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/</link>
+            <guid isPermaLink="false">920ff3bd3d8368306e40d132036a4a4dd64b40f7</guid>
+            <pubDate>Sat, 19 Dec 2026 04:06:08 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 12:57:01（日本時間）
+
+Kiro チームがエージェントの評価に使うベンチマークのタスクに潜む欠陥を、どう見つけて修復しているかを紹介します。ロールアウト前の実行チェックとレッドチーミング、ロールアウト後の診断からなるレフェリーシステムの仕組みと精度、約 20 万件の社内タスクをチェックして得られた知見、Kiro ユーザーにとっての意味を解説します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 12:57:01（日本時間）<br><br>Kiro チームがエージェントの評価に使うベンチマークのタスクに潜む欠陥を、どう見つけて修復しているかを紹介します。ロールアウト前の実行チェックとレッドチーミング、ロールアウト後の診断からなるレフェリーシステムの仕組みと精度、約 20 万件の社内タスクをチェックして得られた知見、Kiro ユーザーにとっての意味を解説します。</p>]]></content:encoded>
+            <author>吉村 弘明</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/19/hidden-defect-benchmarks-ogp.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Approve for me：安全性と自律性のバランスを取る | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/</link>
+            <guid isPermaLink="false">c94be671ce76cae8ddef1a305094d5a4e5094291</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:29:24（日本時間）
+
+承認の確認が何度も続くと、多くのユーザーは習慣で「はい」を押すか、すべてのツールを信頼する設定にして安全策ごと外してしまいます。Kiro の Approve for me は、ルールで決まらない操作を LLM による安全性の分類器に回し、安全だと判断したものは自動で実行し、安全でないと判断したものはブロックし、判断できないものだけをあなたに確認します。この記事では、どの操作が分類器に届くのか、分類]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:29:24（日本時間）<br><br>承認の確認が何度も続くと、多くのユーザーは習慣で「はい」を押すか、すべてのツールを信頼する設定にして安全策ごと外してしまいます。Kiro の Approve for me は、ルールで決まらない操作を LLM による安全性の分類器に回し、安全だと判断したものは自動で実行し、安全でないと判断したものはブロックし、判断できないものだけをあなたに確認します。この記事では、どの操作が分類器に届くのか、分類</p>]]></content:encoded>
+            <author>稲田大陸</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/18/balancing-safety-autonomy.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[信頼できる小型の意思決定モデルをどう学習するか | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/small-decision-models/</link>
+            <guid isPermaLink="false">45394646b575947da7e8c9806afdb174b42ec3c3</guid>
+            <pubDate>Fri, 18 Dec 2026 18:06:34 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:15:28（日本時間）
+
+Kiro がツール承認やモデルカスケード、安全性ガードレールに使う、2B、9B、27B の小型意思決定モデルの学習方法を紹介します。評価データの漏洩防止、合成データによる Decision Index の向上、ベンチマーク内の手がかりに頼らず本物のスキルを確認する方法、QK-norm ヘッドによる学習の安定化を解説します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:15:28（日本時間）<br><br>Kiro がツール承認やモデルカスケード、安全性ガードレールに使う、2B、9B、27B の小型意思決定モデルの学習方法を紹介します。評価データの漏洩防止、合成データによる Decision Index の向上、ベンチマーク内の手がかりに頼らず本物のスキルを確認する方法、QK-norm ヘッドによる学習の安定化を解説します。</p>]]></content:encoded>
+            <author>吉村 弘明</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/small-decision-models-ogp.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[伊藤忠商事と体験したSAP ABAPのAI駆動開発 ― コーディング工数9割減の体感と宿題 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop/</link>
+            <guid isPermaLink="false">0bd9ab1e5b8689272f39ae3a85ad4fe18e4537c8</guid>
+            <pubDate>Fri, 18 Dec 2026 05:06:12 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 13:10:52（日本時間）
+
+こんにちは。AWS ソリューションアーキテクトの崔 祐碩（Woosuk Choi）です。2025年7月31日に AWS のブログで AI-DLC（AI-Driven Development Lifecycle）が紹介されてから、さまざまな実績が報告されてきました。その中で SAP 開発はあまり取り上げられていませんでした。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 13:10:52（日本時間）<br><br>こんにちは。AWS ソリューションアーキテクトの崔 祐碩（Woosuk Choi）です。2025年7月31日に AWS のブログで AI-DLC（AI-Driven Development Lifecycle）が紹介されてから、さまざまな実績が報告されてきました。その中で SAP 開発はあまり取り上げられていませんでした。</p>]]></content:encoded>
+            <author>Woosuk Choi</author>
+            <category>General</category>
+            <category>Generative AI</category>
+            <category>SAP on AWS</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/26/itochu-sap-abap-ai-dlc-workshop_thumbnail_61955892-1260x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[顧客起点のサービスデザインからプロトタイピングまでを、短期間で実践できる形に ― CUUSOO SYSTEMの学生インターン採用でのWorking Backwards × Kiro活用 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/ai-case-study-cuusoo-system/</link>
+            <guid isPermaLink="false">4fe2c3fabafe86886845a61a9bde07aa8a203b70</guid>
+            <pubDate>Fri, 18 Dec 2026 05:06:12 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 13:56:06（日本時間）
+
+本ブログは 株式会社CUUSOO SYSTEM と アマゾン ウェブ サービス ジャパン合同会社が共同で執筆し […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 13:56:06（日本時間）<br><br>本ブログは 株式会社CUUSOO SYSTEM と アマゾン ウェブ サービス ジャパン合同会社が共同で執筆し […]</p>]]></content:encoded>
+            <author>Ayane Otokawa</author>
+            <category>Best Practices</category>
+            <category>Customer Solutions</category>
+            <category>General</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/16/cuusoo-system-kiro-workshop-featured-1260x630.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/</link>
+            <guid isPermaLink="false">62d7e900651c625dfa8088b17cd664c077289435</guid>
+            <pubDate>Fri, 18 Dec 2026 03:06:10 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 11:20:48（日本時間）
+
+auエネルギー＆ライフは、KDDI アジャイル開発センターの支援を受け、AI 駆動開発で auでんきのお客さま向け AI チャットを数人の兼任チームで内製しました。料金はツールで返し、エージェントには読み取り以外の権限を持たせず、サーバーレスとコストブレーカーで運用しています。設計の考え方と公開後の効果を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 11:20:48（日本時間）<br><br>auエネルギー＆ライフは、KDDI アジャイル開発センターの支援を受け、AI 駆動開発で auでんきのお客さま向け AI チャットを数人の兼任チームで内製しました。料金はツールで返し、エージェントには読み取り以外の権限を持たせず、サーバーレスとコストブレーカーで運用しています。設計の考え方と公開後の効果を紹介します。</p>]]></content:encoded>
+            <author>Kenta Goto</author>
+            <category>Amazon Bedrock</category>
+            <category>Case Study</category>
+            <category>Strands Agents</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/18/002.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Claude Fable 5.2 が Kiro で利用可能に | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/fable-5-2/</link>
+            <guid isPermaLink="false">03902b1f8438a61c558c67b6e3cf498709d6b940</guid>
+            <pubDate>Fri, 18 Dec 2026 02:07:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 10:19:50（日本時間）
+
+Anthropic が一般提供している中で、技術的な作業に最も高い能力を持つ Claude Fable 5.2 が Kiro で使えるようになりました。長くあいまいで、多くの手順にわたるエージェントのセッション向けに作られ、途中で自分の作業を確かめながら進むので、Kiro の仕様駆動開発とよく合います。この記事では、Opus 5.5 とのベンチマークの比較、2 つのモデルの使い分け、安全対策とデー]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 10:19:50（日本時間）<br><br>Anthropic が一般提供している中で、技術的な作業に最も高い能力を持つ Claude Fable 5.2 が Kiro で使えるようになりました。長くあいまいで、多くの手順にわたるエージェントのセッション向けに作られ、途中で自分の作業を確かめながら進むので、Kiro の仕様駆動開発とよく合います。この記事では、Opus 5.5 とのベンチマークの比較、2 つのモデルの使い分け、安全対策とデー</p>]]></content:encoded>
+            <author>稲田大陸</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/18/fable-5-2-featured.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Kiro CLI の kmux とテーマのご紹介 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/kmux-and-themes/</link>
+            <guid isPermaLink="false">87348536ed57862d30df9b686bf7a03246e9f3da</guid>
+            <pubDate>Fri, 18 Dec 2026 02:07:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 10:18:14（日本時間）
+
+Kiro CLI のセッションを何本も並行して動かしていると、どれがあなたの承認を待っているのかは、タブをクリックするまで分かりません。Kiro CLI に組み込まれたセッションマルチプレクサの kmux は、プロジェクトのすべてのセッションを 1 つのウィンドウにまとめ、あなたを待っているセッションをリアルタイムで示します。この記事では、kmux の使い方と、Classic の見た目も戻せる新し]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 10:18:14（日本時間）<br><br>Kiro CLI のセッションを何本も並行して動かしていると、どれがあなたの承認を待っているのかは、タブをクリックするまで分かりません。Kiro CLI に組み込まれたセッションマルチプレクサの kmux は、プロジェクトのすべてのセッションを 1 つのウィンドウにまとめ、あなたを待っているセッションをリアルタイムで示します。この記事では、kmux の使い方と、Classic の見た目も戻せる新し</p>]]></content:encoded>
+            <author>稲田大陸</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/18/kmux-and-themes-featured.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Kiro の validation agent のご紹介 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/validation-agent/</link>
+            <guid isPermaLink="false">d443a50f5cf4e8d53900f6e4b24e959f5136dbf2</guid>
+            <pubDate>Fri, 18 Dec 2026 02:07:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 10:20:26（日本時間）
+
+コーディングエージェントは動くコードを書くのは得意ですが、依頼に要件がいくつもあると、どれかを落としたり中途半端に終えたりすることがあります。Kiro に加わった validation agent は、依頼を要件ごとの主張に分け、検索、シェルコマンド、テストという具体的な根拠で 1 つずつ確かめ、不合格のものは結果をお見せする前に 1 回だけ直します。この記事では、そのしくみと、追加の確認を素早く]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 10:20:26（日本時間）<br><br>コーディングエージェントは動くコードを書くのは得意ですが、依頼に要件がいくつもあると、どれかを落としたり中途半端に終えたりすることがあります。Kiro に加わった validation agent は、依頼を要件ごとの主張に分け、検索、シェルコマンド、テストという具体的な根拠で 1 つずつ確かめ、不合格のものは結果をお見せする前に 1 回だけ直します。この記事では、そのしくみと、追加の確認を素早く</p>]]></content:encoded>
+            <author>稲田大陸</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/18/validation-agent-featured.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[不正な戦術の解説: サードパーティーの ID プロバイダーを経由した初期アクセス | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/unauthorized-tactic-spotlight-initial-access-through-a-third-party-identity-provider/</link>
+            <guid isPermaLink="false">4f363511982dd7bbc3b6381f8c09eb3d44b46e6d</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:10:33（日本時間）
+
+本記事では、AWS Customer Incident Response Team (AWS CIRT) が観測した、サードパーティーの ID プロバイダー (IdP) を経由した初期アクセスの手法を解説します。脅威アクターが ID ストアへの書き込み能力を悪用し、IAM Identity Center を通じて組織内の AWS アカウントにアクセスする流れを紹介します。あわせて、AWS Clou]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:10:33（日本時間）<br><br>本記事では、AWS Customer Incident Response Team (AWS CIRT) が観測した、サードパーティーの ID プロバイダー (IdP) を経由した初期アクセスの手法を解説します。脅威アクターが ID ストアへの書き込み能力を悪用し、IAM Identity Center を通じて組織内の AWS アカウントにアクセスする流れを紹介します。あわせて、AWS Clou</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Advanced (300)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Incident response</category>
+            <category>Security</category>
+            <category>Security Blog</category>
+            <category>threat detection</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/tech-city-1258x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Organizations のメンバーアカウントにおけるルートユーザーアクセスの保護 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/secure-root-user-access-for-member-accounts-in-aws-organizations/</link>
+            <guid isPermaLink="false">a1babd7faf4090af2e31a53c4dd380f560bc75af</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:11:06（日本時間）
+
+本記事では、AWS Identity and Access Management (IAM) のルートアクセスの一元管理を使用して、AWS Organizations のメンバーアカウントのルートユーザーアクセスを保護する方法を紹介します。ルート認証情報の管理で長期的なルート認証情報を削除する方法と、実行できるタスクを限定した、有効期間が最大 15 分のルートセッションで S3 バケットポリシーや]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:11:06（日本時間）<br><br>本記事では、AWS Identity and Access Management (IAM) のルートアクセスの一元管理を使用して、AWS Organizations のメンバーアカウントのルートユーザーアクセスを保護する方法を紹介します。ルート認証情報の管理で長期的なルート認証情報を削除する方法と、実行できるタスクを限定した、有効期間が最大 15 分のルートセッションで S3 バケットポリシーや</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>AWS Organizations</category>
+            <category>Best Practices</category>
+            <category>Intermediate (200)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>AWS IAM</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/01/05/awsiam-800x400-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS アカウントでセキュリティイベントが疑われる場合の対応 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/</link>
+            <guid isPermaLink="false">7c4a089fa529bd6848ee08898a054c359ffffc49</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:13:15（日本時間）
+
+本記事では、AWS アカウントでセキュリティイベントが疑われるときの対応を、初動から復旧、事前の備えまで紹介します。まず、状況に応じて AWS Security Incident Response や AWS サポートの窓口でケースを作成し、証拠を保全します。最初の 1 日は、キーの無効化やインスタンスの隔離など、元に戻せる手順で封じ込めます。続いて、侵入経路の特定と再構築による復旧の進め方、AW]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:13:15（日本時間）<br><br>本記事では、AWS アカウントでセキュリティイベントが疑われるときの対応を、初動から復旧、事前の備えまで紹介します。まず、状況に応じて AWS Security Incident Response や AWS サポートの窓口でケースを作成し、証拠を保全します。最初の 1 日は、キーの無効化やインスタンスの隔離など、元に戻せる手順で封じ込めます。続いて、侵入経路の特定と再構築による復旧の進め方、AW</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Best Practices</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/tshirtempire-ai-generated-9619160-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/</link>
+            <guid isPermaLink="false">13579781e5b30f316274736c60ea5a3194418d56</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:09:51（日本時間）
+
+セキュリティインシデント対応を効果的に行うには、適切なログ記録が欠かせません。このブログ記事では、AWS 環境でのセキュリティインシデント対応のためのログ記録戦略を紹介します。AWS アカウント、OS とアプリケーション、データベース、ネットワーク、アクセス、サーバーレスの各レイヤーで取得すべきログを取り上げます。AWS CloudTrail、AWS Config、VPC Flow Logs、Am]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:09:51（日本時間）<br><br>セキュリティインシデント対応を効果的に行うには、適切なログ記録が欠かせません。このブログ記事では、AWS 環境でのセキュリティインシデント対応のためのログ記録戦略を紹介します。AWS アカウント、OS とアプリケーション、データベース、ネットワーク、アクセス、サーバーレスの各レイヤーで取得すべきログを取り上げます。AWS CloudTrail、AWS Config、VPC Flow Logs、Am</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Best Practices</category>
+            <category>Intermediate (200)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>AWS Security</category>
+            <category>Cloud Security</category>
+            <category>Incident response</category>
+            <category>logging</category>
+            <category>Monitoring</category>
+            <category>Security</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/img1_featured.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[データレジデンシー要件に準拠した AI アシスタントを Amazon Bedrock AgentCore で構築 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/</link>
+            <guid isPermaLink="false">0cf6ad53274d29ec9c309b612fc4cbe398908c5e</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:45:16（日本時間）
+
+本記事では、Amazon Bedrock AgentCore を使用して、データベースのデータに基づいて質問に回答する AI アシスタントを構築する方法を紹介します。このアシスタントでは、プロンプト、モデル出力、クエリ結果を処理するサービスを 1 つの AWS リージョンで実行します。インドの補助金プログラムを例に、リージョン内のオンデマンド呼び出しやネットワーク分離など、5 つのコントロールを紹]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:45:16（日本時間）<br><br>本記事では、Amazon Bedrock AgentCore を使用して、データベースのデータに基づいて質問に回答する AI アシスタントを構築する方法を紹介します。このアシスタントでは、プロンプト、モデル出力、クエリ結果を処理するサービスを 1 つの AWS リージョンで実行します。インドの補助金プログラムを例に、リージョン内のオンデマンド呼び出しやネットワーク分離など、5 つのコントロールを紹</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Advanced (300)</category>
+            <category>Amazon Bedrock</category>
+            <category>Artificial Intelligence</category>
+            <category>Generative AI</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/aws-security-blog-hero-1600x800-1-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS IAM Cross Organization Delegation and Access (CODA) による顧客アカウントへの期限付きアクセスの管理 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/</link>
+            <guid isPermaLink="false">84de8341db241937eaf733c239046d1c1722bbdd</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:47:55（日本時間）
+
+本記事では、IAM の新機能である AWS IAM Cross Organization Delegation and Access (CODA) を使用して、マネージドサービスプロバイダー (MSP) などのサービスプロバイダーが、自組織外の顧客アカウントへの期限付きアクセスを管理する方法を紹介します。顧客が 1 つの委任リクエストを承認すると、CODA は IAM ロールをデプロイし、終了日に]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:47:55（日本時間）<br><br>本記事では、IAM の新機能である AWS IAM Cross Organization Delegation and Access (CODA) を使用して、マネージドサービスプロバイダー (MSP) などのサービスプロバイダーが、自組織外の顧客アカウントへの期限付きアクセスを管理する方法を紹介します。顧客が 1 つの委任リクエストを承認すると、CODA は IAM ロールをデプロイし、終了日に</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>AWS IAM</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/lock1-pixabay-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/</link>
+            <guid isPermaLink="false">763c7aa2baab9625274f6bbb8dabd6d40a3cc20a</guid>
+            <pubDate>Fri, 18 Dec 2026 00:07:00 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 8:48:00（日本時間）
+
+本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、AWS は外部からモニタリングと防御を行いました。演習では、接続先のサードパーティのサービスがインター]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 8:48:00（日本時間）<br><br>本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、AWS は外部からモニタリングと防御を行いました。演習では、接続先のサードパーティのサービスがインター</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Artificial Intelligence</category>
+            <category>Generative AI</category>
+            <category>Intermediate (200)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Thought Leadership</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/aws_logo-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Threat Technique Catalog 2026 年 6 月更新: Amazon EKS への攻撃と AWS Organizations の信頼関係の悪用 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/what-the-june-2026-threat-technique-catalog-update-means-for-your-aws-environment/</link>
+            <guid isPermaLink="false">a5f7bc445c5cecdae994c485ae8401bd4bbebc19</guid>
+            <pubDate>Thu, 17 Dec 2026 23:05:52 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 7:52:55（日本時間）
+
+本記事では、AWS CIRT が公開する Threat Technique Catalog for AWS (TTC) の 2026 年 6 月のアップデートを紹介します。今回のアップデートでは 5 つのエントリが新たに追加され、既存の 3 つのエントリが更新されました。新しいエントリには、EKS ワークロードの改変、EKS でのコンピューティングハイジャック、sts:AssumeRoot による]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 7:52:55（日本時間）<br><br>本記事では、AWS CIRT が公開する Threat Technique Catalog for AWS (TTC) の 2026 年 6 月のアップデートを紹介します。今回のアップデートでは 5 つのエントリが新たに追加され、既存の 3 つのエントリが更新されました。新しいエントリには、EKS ワークロードの改変、EKS でのコンピューティングハイジャック、sts:AssumeRoot による</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Best Practices</category>
+            <category>Intermediate (200)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Incident response</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/catalog-image-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Threat Technique Catalog 2026 年 3 月更新: Amazon Cognito のトークンの悪用、AMI の削除、信頼ポリシーの改ざん | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/what-the-march-2026-threat-technique-catalog-update-means-for-your-aws-environment/</link>
+            <guid isPermaLink="false">6edf21704280ae7d973c9dbf4c847e6213eafcf7</guid>
+            <pubDate>Thu, 17 Dec 2026 23:05:52 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 7:51:53（日本時間）
+
+AWS Customer Incident Response Team (AWS CIRT) は、セキュリティインシデント対応で繰り返し観測したパターンを Threat Technique Catalog for AWS (TTC) として公開しています。本記事では、2026 年 3 月の TTC 更新で取り上げた 3 つの手法を紹介します。対象は、Amazon Cognito のリフレッシュトー]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 7:51:53（日本時間）<br><br>AWS Customer Incident Response Team (AWS CIRT) は、セキュリティインシデント対応で繰り返し観測したパターンを Threat Technique Catalog for AWS (TTC) として公開しています。本記事では、2026 年 3 月の TTC 更新で取り上げた 3 つの手法を紹介します。対象は、Amazon Cognito のリフレッシュトー</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Amazon Cognito</category>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>Best Practices</category>
+            <category>Intermediate (200)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/01/02/lock-image-pb-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Kiro メモリの評価フレームワーク: 実環境でのエージェント性能向上とトークン節約 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/memory-evals/</link>
+            <guid isPermaLink="false">637ef236a623373ee9e8034cb59bac84bdb6d991</guid>
+            <pubDate>Thu, 17 Dec 2026 19:06:19 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 3:38:32（日本時間）
+
+Kiro のメモリ機能が実際に役立っているかを測るために構築した、6 つの評価からなるフレームワークを紹介します。オフラインベンチマーク、メモリ監査、メモリチェックリスト、バグバッシュ、ユーザーサーベイ、オンラインメトリクスを、解決タスク数、ユーザー介入の減少、クレジット消費の削減の観点で使い分けます。Svelte の 46 タスクの検証では、メモリありで解決数が 24 から 27 に増え、クレジ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 3:38:32（日本時間）<br><br>Kiro のメモリ機能が実際に役立っているかを測るために構築した、6 つの評価からなるフレームワークを紹介します。オフラインベンチマーク、メモリ監査、メモリチェックリスト、バグバッシュ、ユーザーサーベイ、オンラインメトリクスを、解決タスク数、ユーザー介入の減少、クレジット消費の削減の観点で使い分けます。Svelte の 46 タスクの検証では、メモリありで解決数が 24 から 27 に増え、クレジ</p>]]></content:encoded>
+            <author>吉村 弘明</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/memory-evals-ogp.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Ops Agent for FinOps (プレビュー): AWS Organizations 内の組織全体のコストを分析し、AWS Ops Agent にコストに関する質問をする | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/</link>
+            <guid isPermaLink="false">3ddd49e97fda8d152b01d8cb3a391e5a31f43c61</guid>
+            <pubDate>Thu, 17 Dec 2026 09:06:28 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 17:35:09（日本時間）
+
+2026 年 12 月 14 日、AWS FinOps Agent は、AWS Ops Agent ファミリー […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 17:35:09（日本時間）<br><br>2026 年 12 月 14 日、AWS FinOps Agent は、AWS Ops Agent ファミリー […]</p>]]></content:encoded>
+            <author>Daniel Abib</author>
+            <category>Launch</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/Screenshot-2026-12-07-120507-1024x511-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS はポスト量子暗号 (PQC) への移行を加速させています | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/accelerating-pqc-migration-on-aws/</link>
+            <guid isPermaLink="false">49379cfcab424e13c949ca2d2d630fbd9dbd045c</guid>
+            <pubDate>Thu, 17 Dec 2026 08:06:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 16:11:11（日本時間）
+
+本記事では、AWS がポスト量子暗号 (PQC) への移行を加速するために進めている 4 つのワークストリームの取り組みを紹介します。AWS のサービスの 90% は既にパブリックエンドポイントでポスト量子鍵交換を提供しています。2027 年 3 月までに、各サービスのすべてのパブリック TLS エンドポイントとすべてのプロトコルでポスト量子鍵交換への移行を完了する見込みです。このほか、Cloud]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 16:11:11（日本時間）<br><br>本記事では、AWS がポスト量子暗号 (PQC) への移行を加速するために進めている 4 つのワークストリームの取り組みを紹介します。AWS のサービスの 90% は既にパブリックエンドポイントでポスト量子鍵交換を提供しています。2027 年 3 月までに、各サービスのすべてのパブリック TLS エンドポイントとすべてのプロトコルでポスト量子鍵交換への移行を完了する見込みです。このほか、Cloud</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Foundational (100)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>post-quantum cryptography</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/23/automated-triage-hero-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Splunk SecOps on AWS のご紹介: AWS 向けに構築されたエージェント型セキュリティ運用 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/</link>
+            <guid isPermaLink="false">9ac05c075fbcbdb16842be16151904476188acd7</guid>
+            <pubDate>Thu, 17 Dec 2026 00:06:49 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 9:01:30（日本時間）
+
+本記事では、AWS のセキュリティサービスと Splunk のセキュリティ分析を組み合わせたエージェント型のセキュリティ運用ソリューション「Splunk SecOps on AWS」を紹介します。ガイド付きのオンボーディングで AWS Security Hub、Amazon GuardDuty、Amazon CloudWatch に直接接続し、Amazon Bedrock で動作する AI エージ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 9:01:30（日本時間）<br><br>本記事では、AWS のセキュリティサービスと Splunk のセキュリティ分析を組み合わせたエージェント型のセキュリティ運用ソリューション「Splunk SecOps on AWS」を紹介します。ガイド付きのオンボーディングで AWS Security Hub、Amazon GuardDuty、Amazon CloudWatch に直接接続し、Amazon Bedrock で動作する AI エージ</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>Foundational (100)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/16/SecOps-on-AWS.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS IAM アウトバウンド ID フェデレーションによるクロスパーティションアクセスの簡素化 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/simplify-cross-partition-access-with-aws-iam-outbound-identity-federation/</link>
+            <guid isPermaLink="false">324a47c6965a46864c74bac521480dc7648ee4cb</guid>
+            <pubDate>Thu, 17 Dec 2026 00:06:49 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 9:00:21（日本時間）
+
+AWS IAM アウトバウンド ID フェデレーションを使用して、別の AWS パーティションのロールを引き受けられるようになりました。本記事では、送信元パーティションで sts:GetWebIdentityToken により取得した有効期間の短い JWT を、送信先パーティションで sts:AssumeRoleWithWebIdentity により一時的な認証情報と交換する仕組みと、GovClo]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 9:00:21（日本時間）<br><br>AWS IAM アウトバウンド ID フェデレーションを使用して、別の AWS パーティションのロールを引き受けられるようになりました。本記事では、送信元パーティションで sts:GetWebIdentityToken により取得した有効期間の短い JWT を、送信先パーティションで sts:AssumeRoleWithWebIdentity により一時的な認証情報と交換する仕組みと、GovClo</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Advanced (300)</category>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>AWS IAM</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/16/simplify-cross-partition-hero.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS CloudHSM から AWS KMS への移行で運用負荷を削減 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/</link>
+            <guid isPermaLink="false">d0bdc98d7611bdc56240c7c78a2dbee1cc1f66d5</guid>
+            <pubDate>Thu, 17 Dec 2026 00:06:49 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 9:01:08（日本時間）
+
+AWS CloudHSM から AWS KMS に移行すると、HSM のプロビジョニング、パッチ適用、高可用性の管理が不要になり、運用負荷とコストを削減できます。この記事では、移行が適しているかを判断するポイントを示し、デジタル署名ワークロードと暗号化ワークロードをダウンタイムなしで段階的に移行する方法を説明します。AWS KMS API による直接暗号化と AWS Encryption SDK ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 9:01:08（日本時間）<br><br>AWS CloudHSM から AWS KMS に移行すると、HSM のプロビジョニング、パッチ適用、高可用性の管理が不要になり、運用負荷とコストを削減できます。この記事では、移行が適しているかを判断するポイントを示し、デジタル署名ワークロードと暗号化ワークロードをダウンタイムなしで段階的に移行する方法を説明します。AWS KMS API による直接暗号化と AWS Encryption SDK </p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>AWS CloudHSM</category>
+            <category>AWS Key Management Service</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpeg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/storage.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Quick イベント「AWS Quickで進めるデータ活用の次の一手 〜活用企業・パートナー・AWS社員による事例紹介〜」東京・大阪【開催報告】 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-quick-data-utilization-event-tokyo-osaka-report/</link>
+            <guid isPermaLink="false">4d1485e81d38e46556c6e7c3cbaaaba450f583fe</guid>
+            <pubDate>Wed, 16 Dec 2026 18:07:23 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 2:02:54（日本時間）
+
+アマゾン ウェブ サービス ジャパン合同会社（以下、AWS ジャパン）は、AWS Quick の活用事例を紹介するイベント「AWS Quickで進めるデータ活用の次の一手 〜活用企業・パートナー・AWS社員による事例紹介〜」を、2026 年 11 月 18 日に東京会場とオンラインで、2026 年 11 月 20 日に大阪会場（TKP ガーデンシティ PREMIUM 大阪梅田新道）で開催しました。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 2:02:54（日本時間）<br><br>アマゾン ウェブ サービス ジャパン合同会社（以下、AWS ジャパン）は、AWS Quick の活用事例を紹介するイベント「AWS Quickで進めるデータ活用の次の一手 〜活用企業・パートナー・AWS社員による事例紹介〜」を、2026 年 11 月 18 日に東京会場とオンラインで、2026 年 11 月 20 日に大阪会場（TKP ガーデンシティ PREMIUM 大阪梅田新道）で開催しました。</p>]]></content:encoded>
+            <author>Hiroaki Hattori</author>
+            <category>Analytics</category>
+            <category>Artificial Intelligence</category>
+            <category>AWS Quick</category>
+            <category>AWS Quick Sight</category>
+            <category>General</category>
+            <category>イベント</category>
+            <category>事例</category>
+            <category>開催報告</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Cross-Functional AI BPR: The Day We Stopped Asking “Are You Using AI?” | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/cross-functional-ai-bpr/</link>
+            <guid isPermaLink="false">cd4e3bdaab1788ff9aacd64825ad713c98ea0c17</guid>
+            <pubDate>Wed, 16 Dec 2026 16:08:56 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 0:27:40（日本時間）
+
+Many readers of this post have been asked “Are yo […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 0:27:40（日本時間）<br><br>Many readers of this post have been asked “Are yo […]</p>]]></content:encoded>
+            <author>Takahiro Kubo</author>
+            <category>Amazon Bedrock</category>
+            <category>Announcements</category>
+            <category>Artificial Intelligence</category>
+            <category>Best Practices</category>
+            <category>General</category>
+            <category>Generative AI</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/16/ai-bpr-cf-en-1260x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[部門横断の AI BPR :「AI を使っていますか？」と聞くのをやめた日 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/cross-functional-aibpr-jp/</link>
+            <guid isPermaLink="false">631ae17df93ff003845ba857569527f6e7b4baf7</guid>
+            <pubDate>Wed, 16 Dec 2026 16:08:56 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 0:10:33（日本時間）
+
+この記事を読む多くの方が、「AI を使っていますか？」「何に使っていますか？」と聞かれたことがあるでしょう。A […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 0:10:33（日本時間）<br><br>この記事を読む多くの方が、「AI を使っていますか？」「何に使っていますか？」と聞かれたことがあるでしょう。A […]</p>]]></content:encoded>
+            <author>Takahiro Kubo</author>
+            <category>Amazon Bedrock</category>
+            <category>Announcements</category>
+            <category>Artificial Intelligence</category>
+            <category>Best Practices</category>
+            <category>General</category>
+            <category>Generative AI</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/16/ai-bpr-cf-1260x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI エージェントで Amazon Redshift を診断する「Redshift APEX Skills」を公開しました | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-redshift-apex-skills/</link>
+            <guid isPermaLink="false">b601dd18824a26b960ff49a6f8b321b8d361b255</guid>
+            <pubDate>Wed, 16 Dec 2026 04:06:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 12:04:11（日本時間）
+
+シニア SA が Amazon Redshift を診断するときのチェック項目と判断基準を、AI エージェントが使える形にまとめた「Redshift APEX Skills」を GitHub で公開しました。Kiro や Claude Code に普通の言葉で依頼すると、読み取りだけで環境を調べ、根拠付きのレポートを返します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 12:04:11（日本時間）<br><br>シニア SA が Amazon Redshift を診断するときのチェック項目と判断基準を、AI エージェントが使える形にまとめた「Redshift APEX Skills」を GitHub で公開しました。Kiro や Claude Code に普通の言葉で依頼すると、読み取りだけで環境を調べ、根拠付きのレポートを返します。</p>]]></content:encoded>
+            <author>Tatsuya Komano</author>
+            <category>Amazon Redshift</category>
+            <category>Analytics</category>
+            <category>Best Practices</category>
+            <category>Kiro</category>
+            <category>AI</category>
+            <category>Best practices</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/16/fig1-overview-2-1200x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ライフサイエンス向け AWS Quick: 研究チームに特化した AI | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams/</link>
+            <guid isPermaLink="false">31df10642e55ca8150db24eea16ac9ef2f7c71f0</guid>
+            <pubDate>Wed, 16 Dec 2026 01:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 9:57:38（日本時間）
+
+AWS Quick for life sciences のプレビュー提供を始めました。創薬研究向けの 2 つのユースケース、Research-Ready Data Foundation と Biomarker and Target Discovery を使うと、科学者は社内データ、ライセンス契約済みのデータ、公開データを 1 つのワークスペースで横断して調べ、出典付きの結果をチームと共有できます。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 9:57:38（日本時間）<br><br>AWS Quick for life sciences のプレビュー提供を始めました。創薬研究向けの 2 つのユースケース、Research-Ready Data Foundation と Biomarker and Target Discovery を使うと、科学者は社内データ、ライセンス契約済みのデータ、公開データを 1 つのワークスペースで横断して調べ、出典付きの結果をチームと共有できます。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>Announcements</category>
+            <category>AWS Quick</category>
+            <category>Foundational (100)</category>
+            <category>Healthcare</category>
+            <category>Industries</category>
+            <category>Life Sciences</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/aws-quick-for-life-sciences-specialized-ai-for-research-teams_INDHCLS-54-featured-image-1-1121x630-2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Verus による認可判断の形式的検証 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/formally-verifying-authorization-decisions-with-verus/</link>
+            <guid isPermaLink="false">a551c8eec02357437c7a06e50159e32b6f0130da</guid>
+            <pubDate>Wed, 16 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 8:44:33（日本時間）
+
+本記事では、AWS が Rust 向けの演繹的検証ツール Verus を使用して、IAM の認可スタックに形式的検証を適用している事例を紹介します。IAM ポリシーに基づいて判断を下す認可エンジン、サービスの API の記述からリクエストコンテキストを生成するコンポーネント、部分リクエストを使ってアクセス権限を分析する抽象インタープリターについて、正しさを数学的に証明する仕組みを解説します。あわせ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 8:44:33（日本時間）<br><br>本記事では、AWS が Rust 向けの演繹的検証ツール Verus を使用して、IAM の認可スタックに形式的検証を適用している事例を紹介します。IAM ポリシーに基づいて判断を下す認可エンジン、サービスの API の記述からリクエストコンテキストを生成するコンポーネント、部分リクエストを使ってアクセス権限を分析する抽象インタープリターについて、正しさを数学的に証明する仕組みを解説します。あわせ</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Expert (400)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Thought Leadership</category>
+            <category>automated reasoning</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/eyecatch_Formally-verifying-authorizati.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Amazon が自動推論を支える Lean 言語を開発する Lean Focused Research Organization を支援 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/amazon-is-investing-in-the-lean-focused-research-organization/</link>
+            <guid isPermaLink="false">ef7c0a20f8c3ac06bf5dc44144a3ce51af728b14</guid>
+            <pubDate>Wed, 16 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 8:38:56（日本時間）
+
+本記事では、Amazon による Lean Focused Research Organization (FRO) への多額の長期的な財政支援と、その理由を紹介します。AI エージェントが重大な意思決定を担う場面が増える中、プログラミング言語 Lean を使用すると、AI エージェントが安全に動作することを数学的に証明できます。Policy in Amazon Bedrock AgentCore、]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 8:38:56（日本時間）<br><br>本記事では、Amazon による Lean Focused Research Organization (FRO) への多額の長期的な財政支援と、その理由を紹介します。AI エージェントが重大な意思決定を担う場面が増える中、プログラミング言語 Lean を使用すると、AI エージェントが安全に動作することを数学的に証明できます。Policy in Amazon Bedrock AgentCore、</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>automated reasoning</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/lean-logo-1120x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[BenchProofer: 自動推論による形式的検証済みのコーディングベンチマークをオンデマンドで構築 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/benchproofer-formally-verified-coding-benchmarks-on-demand/</link>
+            <guid isPermaLink="false">2710553f7940513fd53c0a3abab6e680b0ceb34a</guid>
+            <pubDate>Wed, 16 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 8:42:46（日本時間）
+
+本記事では、Amazon がオープンソースとして公開したツール BenchProofer を紹介します。BenchProofer は自動推論を使用して、コーディングベンチマークの各タスクのリファレンスソリューションから形式仕様、リファレンス実装、証明を生成し、テストだけでは見逃してしまうバグのある解答を検出します。SWE-Bench Verified の 500 件すべてのタスクにこれらを追加した]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 8:42:46（日本時間）<br><br>本記事では、Amazon がオープンソースとして公開したツール BenchProofer を紹介します。BenchProofer は自動推論を使用して、コーディングベンチマークの各タスクのリファレンスソリューションから形式仕様、リファレンス実装、証明を生成し、テストだけでは見逃してしまうバグのある解答を検出します。SWE-Bench Verified の 500 件すべてのタスクにこれらを追加した</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Expert (400)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>automated reasoning</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/eyecatch_BenchProofer-Formally-verified.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Amazon Aurora のデータ分散プロトコルの堅牢性を自動推論と Lean 4 で証明 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4/</link>
+            <guid isPermaLink="false">a59ea7791622222a0bc8d5fbb828f4474336d057</guid>
+            <pubDate>Wed, 16 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 8:46:07（日本時間）
+
+本記事では、Amazon Automated Reasoning Group が、Amazon Aurora の分散ストレージシステム Grover の中核となるデータ修復・移行プロトコルの堅牢性を Lean 4 で数学的に証明した取り組みを紹介します。大規模言語モデル (LLM) が形式仕様と証明を記述し、定理証明器 Lean 4 がすべてのステップを検証しました。その過程では、見つかった反例を]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 8:46:07（日本時間）<br><br>本記事では、Amazon Automated Reasoning Group が、Amazon Aurora の分散ストレージシステム Grover の中核となるデータ修復・移行プロトコルの堅牢性を Lean 4 で数学的に証明した取り組みを紹介します。大規模言語モデル (LLM) が形式仕様と証明を記述し、定理証明器 Lean 4 がすべてのステップを検証しました。その過程では、見つかった反例を</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Expert (400)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>automated reasoning</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/eyecatch_Proving-the-robustness-of-AWS.png"/>
+        </item>
+        <item>
+            <title><![CDATA[自動推論でネットワーク設定を数学的に検証 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/using-mathematics-to-validate-network-configurations/</link>
+            <guid isPermaLink="false">9eac2b7ba87a6f01974be89dd31416620dd31c1b</guid>
+            <pubDate>Wed, 16 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 8:41:09（日本時間）
+
+本記事では、Amazon Web Services の自動推論ツール Tiros を使用して、AWS Cloud WAN サービスで構築した大規模な WAN のネットワークセグメンテーションを静的に検証する手法を紹介します。ルートテーブル、アタッチメント、ポリシードキュメントから収集した設定を論理命題に変換し、ポリシーで分離すべきセグメント間にパスが存在しないことを確認します。パケットによるサンプ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 8:41:09（日本時間）<br><br>本記事では、Amazon Web Services の自動推論ツール Tiros を使用して、AWS Cloud WAN サービスで構築した大規模な WAN のネットワークセグメンテーションを静的に検証する手法を紹介します。ルートテーブル、アタッチメント、ポリシードキュメントから収集した設定を論理命題に変換し、ポリシーで分離すべきセグメント間にパスが存在しないことを確認します。パケットによるサンプ</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Expert (400)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>automated reasoning</category>
+            <category>Security</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/eyecatch_Using-mathematics-to-validate.png"/>
+        </item>
+        <item>
+            <title><![CDATA[自動推論を支える Lean 言語がつなぐ数学とコーディング | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/</link>
+            <guid isPermaLink="false">ff1554787505c7bb1abdc62d4b3c1bf13bcec7e2</guid>
+            <pubDate>Wed, 16 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 8:36:31（日本時間）
+
+本記事では、Lean プロジェクトを立ち上げた Leo de Moura が、2024 年 7 月の CAV での基調講演を基に、オープンソースの関数型プログラミング言語であり対話型定理証明器でもある Lean を紹介します。形式数学、ソフトウェアとハードウェアの検証、数学とコード合成のための AI、数学とコンピュータサイエンスの教育という 4 つのユースケースを説明し、簡単なコード例で証明の流れ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 8:36:31（日本時間）<br><br>本記事では、Lean プロジェクトを立ち上げた Leo de Moura が、2024 年 7 月の CAV での基調講演を基に、オープンソースの関数型プログラミング言語であり対話型定理証明器でもある Lean を紹介します。形式数学、ソフトウェアとハードウェアの検証、数学とコード合成のための AI、数学とコンピュータサイエンスの教育という 4 つのユースケースを説明し、簡単なコード例で証明の流れ</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Expert (400)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>automated reasoning</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/eyecatch_How-the-Lean-language-brings-m.png"/>
+        </item>
+        <item>
+            <title><![CDATA[【開催報告】 AWS 公共機関向け AX/DX MeetUp セミナー 2026    〜府省庁の垣根を越えて、AX/DX の実践知をつなぐ〜 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-public-sector-axdx-meetup2026/</link>
+            <guid isPermaLink="false">6fa6abf7ab08ce85557256cf2eb3c62416e89e94</guid>
+            <pubDate>Tue, 15 Dec 2026 07:07:47 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 15:29:02（日本時間）
+
+アマゾン ウェブ サービス ジャパン合同会社（以下、AWS）は、2026 年 11 月 18 日（水）に、府省 […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 15:29:02（日本時間）<br><br>アマゾン ウェブ サービス ジャパン合同会社（以下、AWS）は、2026 年 11 月 18 日（水）に、府省 […]</p>]]></content:encoded>
+            <author>Yusuke Maruyama</author>
+            <category>Public Sector</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/Screenshot-2026-12-15-at-15.23.12.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/</link>
+            <guid isPermaLink="false">d8d2489b0c58c3a702b93f7de38d438de5783b4a</guid>
+            <pubDate>Tue, 15 Dec 2026 06:07:09 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 14:21:56（日本時間）
+
+みなさんこんにちは。ソリューションアーキテクトの加藤です。 AI-Driven Modernizationのこ […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 14:21:56（日本時間）<br><br>みなさんこんにちは。ソリューションアーキテクトの加藤です。 AI-Driven Modernizationのこ […]</p>]]></content:encoded>
+            <author>Ryo Kato</author>
+            <category>Announcements</category>
+            <category>Generative AI</category>
+            <category>Kiro</category>
+            <category>Migration</category>
+            <category>AI</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS でエージェントのデータ活用能力を最大化 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-helps-agents-do-more-with-your-data/</link>
+            <guid isPermaLink="false">d8f43843a3ca8fb0f0a382c3389eedbbea1e1406</guid>
+            <pubDate>Tue, 15 Dec 2026 06:07:09 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 14:55:36（日本時間）
+
+データベース、分析、ビジネスコンテキストにおける新しい AWS イノベーションは、エージェントがアプリケーショ […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 14:55:36（日本時間）<br><br>データベース、分析、ビジネスコンテキストにおける新しい AWS イノベーションは、エージェントがアプリケーショ […]</p>]]></content:encoded>
+            <author>Matt Wood</author>
+            <category>Amazon Athena</category>
+            <category>Amazon Aurora</category>
+            <category>Amazon EMR</category>
+            <category>Amazon Redshift</category>
+            <category>Amazon S3 Tables</category>
+            <category>AWS re:Invent</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/15/Blog-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS CLI、SDK、MCP で AWS のサインインセッションを最大 90 日間に延長 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/</link>
+            <guid isPermaLink="false">a098771b3998abc3ec17334ebb5dae707e98ac2b</guid>
+            <pubDate>Tue, 15 Dec 2026 00:06:52 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 8:45:42（日本時間）
+
+AWS CLI の aws login、その認証情報を使用する AWS SDK、MCP クライアントなどの OAuth 対応アプリケーションで、再認証が必要になるまで最大 90 日間サインインした状態を維持できるようになりました。OAuth アクセストークンや一時的なセキュリティ認証情報は、引き続き短期間だけ有効です。本記事では、IAM ユーザーおよびロールに設定する Sign-In Durati]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 8:45:42（日本時間）<br><br>AWS CLI の aws login、その認証情報を使用する AWS SDK、MCP クライアントなどの OAuth 対応アプリケーションで、再認証が必要になるまで最大 90 日間サインインした状態を維持できるようになりました。OAuth アクセストークンや一時的なセキュリティ認証情報は、引き続き短期間だけ有効です。本記事では、IAM ユーザーおよびロールに設定する Sign-In Durati</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>AWS Command Line Interface</category>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>AWS CLI</category>
+            <category>AWS IAM</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/14/businessman-unlocking-lock-touch-screen-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/</link>
+            <guid isPermaLink="false">a2672623552b760d0251e7532fd4633999d926fd</guid>
+            <pubDate>Tue, 15 Dec 2026 00:06:52 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 8:42:43（日本時間）
+
+本記事では、AI コーディングアシスタントから AWS Security Reference Architecture (AWS SRA) のベストプラクティスを参照し、関連ツールを利用できるようにするオープンソースの MCP サーバー、Security Architect Agent for AWS (SA3) を紹介します。SA3 は AWS Organizations の組織構造や、Amaz]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 8:42:43（日本時間）<br><br>本記事では、AI コーディングアシスタントから AWS Security Reference Architecture (AWS SRA) のベストプラクティスを参照し、関連ツールを利用できるようにするオープンソースの MCP サーバー、Security Architect Agent for AWS (SA3) を紹介します。SA3 は AWS Organizations の組織構造や、Amaz</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Amazon Bedrock</category>
+            <category>Artificial Intelligence</category>
+            <category>Generative AI</category>
+            <category>Intermediate (200)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/Request-flow-draft-social-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Organizations が組織への招待の承諾にワンタイムパスコード (OTP) 検証を追加 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-organizations-adds-one-time-verification-code-to-organization-invitations/</link>
+            <guid isPermaLink="false">97a8920936ffb3507d7d5c1e7fadfdc9a025b80d</guid>
+            <pubDate>Tue, 15 Dec 2026 00:06:52 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 8:41:55（日本時間）
+
+AWS Organizations で組織への招待を承諾する際に、ワンタイムパスコード (OTP) 検証を利用できるようになりました。OTP が必要な招待を承諾するには、招待されたアカウントの IAM アクセス許可だけでなく、そのアカウントのプライマリ E メールアドレスに届く OTP の入力も必要です。この仕組みは、アカウントが組織間で不正に移動されるのを防ぐのに役立ちます。本記事では、招待 E]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 8:41:55（日本時間）<br><br>AWS Organizations で組織への招待を承諾する際に、ワンタイムパスコード (OTP) 検証を利用できるようになりました。OTP が必要な招待を承諾するには、招待されたアカウントの IAM アクセス許可だけでなく、そのアカウントのプライマリ E メールアドレスに届く OTP の入力も必要です。この仕組みは、アカウントが組織間で不正に移動されるのを防ぐのに役立ちます。本記事では、招待 E</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>AWS CLI</category>
+            <category>AWS Organizations</category>
+            <category>Intermediate (200)</category>
+            <category>Launch</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/otp-blog-main-image-1200x600-1-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[第 3 回: 電子カルテのクラウド移行 7 つの選択肢、そしてクラウドネイティブへ | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/emr-cloud-migration-7r-japan/</link>
+            <guid isPermaLink="false">f4cca9554c7aa0b863982efb7686c04c1125d35a</guid>
+            <pubDate>Mon, 14 Dec 2026 16:07:03 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 0:28:38（日本時間）
+
+みなさん、こんにちは。AWS ジャパン パブリックセクター技術統括本部 ヘルスケアソリューションアーキテクトの […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 0:28:38（日本時間）<br><br>みなさん、こんにちは。AWS ジャパン パブリックセクター技術統括本部 ヘルスケアソリューションアーキテクトの […]</p>]]></content:encoded>
+            <author>Yasushi Matsuura</author>
+            <category>General</category>
+            <category>Healthcare</category>
+            <category>Public Sector</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/03-fig2-7r-paths.drawio-1260x579.png"/>
+        </item>
+        <item>
+            <title><![CDATA[週刊AWS – 2026/12/07週 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207/</link>
+            <guid isPermaLink="false">de47bac5bfe246440032b47c6c61eff4bed1a4c7</guid>
+            <pubDate>Mon, 14 Dec 2026 11:06:46 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 19:17:30（日本時間）
+
+Claude Sonnet 5.5 が Amazon Bedrock の日本クロスリージョン推論で利用可能に, Amazon Bedrock の Web Search が bedrock-runtime エンドポイントの OpenAI GPT モデルで利用可能に, Amazon Bedrock が新しいコンソールを発表, AWS Quick が組織全体のオブザーバビリティのための使用状況データセッ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 19:17:30（日本時間）<br><br>Claude Sonnet 5.5 が Amazon Bedrock の日本クロスリージョン推論で利用可能に, Amazon Bedrock の Web Search が bedrock-runtime エンドポイントの OpenAI GPT モデルで利用可能に, Amazon Bedrock が新しいコンソールを発表, AWS Quick が組織全体のオブザーバビリティのための使用状況データセッ</p>]]></content:encoded>
+            <author>Kaede Koya</author>
+            <category>News</category>
+            <category>AWSサービスアップデートまとめ</category>
+            <category>週刊AWS</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/01/31/weeklyaws_20260131_01-950x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[SAP のパブリッククラウド ERP「SAP GROW」が AWS アジアパシフィック（東京）リージョンで利用可能に | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region/</link>
+            <guid isPermaLink="false">1a5833aeb2bf9af14d1475c89cf5305f6aa92047</guid>
+            <pubDate>Mon, 14 Dec 2026 09:06:34 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 17:04:47（日本時間）
+
+SAP のパブリッククラウド ERP である SAP GROW が、AWS アジアパシフィック（東京）リージョンで一般提供されました。日本国内の AWS インフラストラクチャ上で稼働することで、APJ 12 市場のユーザーに低レイテンシーと複数アベイラビリティーゾーンによる高い回復性を提供します。本ブログでは、Amazon SES や AWS IoT SiteWise、AWS for SAP MC]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 17:04:47（日本時間）<br><br>SAP のパブリッククラウド ERP である SAP GROW が、AWS アジアパシフィック（東京）リージョンで一般提供されました。日本国内の AWS インフラストラクチャ上で稼働することで、APJ 12 市場のユーザーに低レイテンシーと複数アベイラビリティーゾーンによる高い回復性を提供します。本ブログでは、Amazon SES や AWS IoT SiteWise、AWS for SAP MC</p>]]></content:encoded>
+            <author>Koshi Matsumoto</author>
+            <category>Announcements</category>
+            <category>Asia Pacific</category>
+            <category>AWS Global Infrastructure</category>
+            <category>Regions</category>
+            <category>SAP on AWS</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/sap-grow-tokyo-two-tier-erp-figure1-797x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[週刊生成AI with AWS – 2026/12/7 週 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/weekly-genai-20261207/</link>
+            <guid isPermaLink="false">679dcd585be8d82fc876ac2d9e3858d867c98566</guid>
+            <pubDate>Mon, 14 Dec 2026 05:07:20 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 13:06:30（日本時間）
+
+みなさん、こんにちは。AWS ソリューションアーキテクトの野間です。今週も生成 AI に関する 1 週間のアッ […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 13:06:30（日本時間）<br><br>みなさん、こんにちは。AWS ソリューションアーキテクトの野間です。今週も生成 AI に関する 1 週間のアッ […]</p>]]></content:encoded>
+            <author>Aiichiro Noma</author>
+            <category>General</category>
+            <category>Generative AI</category>
+            <category>AWSサービスアップデートまとめ</category>
+            <category>週刊AWS</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/07/20/banner_NZ5_0367-1202x630.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[【開催報告】OpenAI on AWS Day Japan ― Amazon Bedrock で広がる OpenAI モデルの企業活用 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91openai-on-aws-day-japan-%E2%80%95-amazon-bedrock-%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B-openai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BC%81/</link>
+            <guid isPermaLink="false">792540061647b8914dfdc08f1f261a3d42762e1b</guid>
+            <pubDate>Mon, 14 Dec 2026 04:08:01 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 13:29:25（日本時間）
+
+はじめに 皆様こんにちは。アマゾン ウェブ サービス ジャパン合同会社 AI/ML パートナースペシャリストの […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 13:29:25（日本時間）<br><br>はじめに 皆様こんにちは。アマゾン ウェブ サービス ジャパン合同会社 AI/ML パートナースペシャリストの […]</p>]]></content:encoded>
+            <author>Yoji Inoue</author>
+            <category>Amazon Bedrock</category>
+            <category>Artificial Intelligence</category>
+            <category>Events</category>
+            <category>Generative AI</category>
+            <category>Partner solutions</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views/</link>
+            <guid isPermaLink="false">841760d64f18d4dcd61e73019bea1c84e94bb992</guid>
+            <pubDate>Mon, 14 Dec 2026 04:08:01 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 13:00:30（日本時間）
+
+本記事は 2026 年 11 月 10 日に公開された「Introducing AWS Billing Con […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 13:00:30（日本時間）<br><br>本記事は 2026 年 11 月 10 日に公開された「Introducing AWS Billing Con […]</p>]]></content:encoded>
+            <author>Shingo Horisawa</author>
+            <category>Announcements</category>
+            <category>AWS Cloud Financial Management</category>
+            <category>Billing &amp; Account Management</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/billing_conductor_transfer-1024x576-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[株式会社マーブル様の新入社員 50 名が Kiro で挑戦したハッカソ ン研修 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/genai-case-study-marble/</link>
+            <guid isPermaLink="false">c0392e0a8fd66d84abeb6ff996795116e6308e26</guid>
+            <pubDate>Mon, 14 Dec 2026 04:08:01 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 12:26:16（日本時間）
+
+本ブログは株式会社マーブル 様と Amazon Web Services Japan 合同会社が共同で執筆いた […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 12:26:16（日本時間）<br><br>本ブログは株式会社マーブル 様と Amazon Web Services Japan 合同会社が共同で執筆いた […]</p>]]></content:encoded>
+            <author>Hikoto Iseda</author>
+            <category>General</category>
+            <category>Kiro</category>
+            <category>AI</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[2026 年の ISO および CSA STAR 認証書を提供開始、AWS DevOps Agent と Kiro の 2 サービスを認証対象に追加 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/</link>
+            <guid isPermaLink="false">4a9bfff290b39607f6dadc9e4acc025f3046b0a0</guid>
+            <pubDate>Mon, 14 Dec 2026 03:06:28 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 11:06:55（日本時間）
+
+本記事では、Amazon Web Services (AWS) が ISO 9001:2015、27001:2022、27017:2015、27018:2019、27701:2019、20000-1:2018、22301:2019、および Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0 のオンボーディング監査を]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 11:06:55（日本時間）<br><br>本記事では、Amazon Web Services (AWS) が ISO 9001:2015、27001:2022、27017:2015、27018:2019、27701:2019、20000-1:2018、22301:2019、および Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0 のオンボーディング監査を</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>Foundational (100)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>ISO</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/aws_logo.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit/</link>
+            <guid isPermaLink="false">6b7424dae3b3ff0e6fc1795451fc897050040434</guid>
+            <pubDate>Mon, 14 Dec 2026 03:06:28 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 11:07:16（日本時間）
+
+2026 年 11 月、AWS は ISO/IEC 42001:2023 に基づく AI マネジメントシステム (AIMS) の 2 回目のサーベイランス審査を指摘事項なしで完了しました。また、AWS DevOps Agent を認証プログラムの対象に新たに追加しました。2024 年 11 月に Amazon Bedrock や Amazon Q Business などを対象とする認証の取得を発表]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 11:07:16（日本時間）<br><br>2026 年 11 月、AWS は ISO/IEC 42001:2023 に基づく AI マネジメントシステム (AIMS) の 2 回目のサーベイランス審査を指摘事項なしで完了しました。また、AWS DevOps Agent を認証プログラムの対象に新たに追加しました。2024 年 11 月に Amazon Bedrock や Amazon Q Business などを対象とする認証の取得を発表</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>Foundational (100)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>ISO</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/aws_logo.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS クラウド財務管理: FinOps の実践を加速させる 2026 年 re:Invent の主要な発表 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-key-2026-reinvent-launches-to-turbocharge-your-finops-practice/</link>
+            <guid isPermaLink="false">6a912c6c3727c4a8ca21779fccb5200878064498</guid>
+            <pubDate>Mon, 14 Dec 2026 01:14:31 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 9:17:15（日本時間）
+
+本記事は 2026 年 12 月 8 日に公開された「AWS Cloud Financial Manageme […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 9:17:15（日本時間）<br><br>本記事は 2026 年 12 月 8 日に公開された「AWS Cloud Financial Manageme […]</p>]]></content:encoded>
+            <author>Shingo Horisawa</author>
+            <category>Amazon Bedrock</category>
+            <category>Announcements</category>
+            <category>AWS Cloud Financial Management</category>
+            <category>AWS Compute Optimizer</category>
+            <category>AWS Cost and Usage Report</category>
+            <category>AWS Cost Explorer</category>
+            <category>AWS re:Invent</category>
+            <category>Billing &amp; Account Management</category>
+            <category>Cloud Cost Optimization</category>
+            <category>Events</category>
+            <category>Launch</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/12/cfm_reinvent_2026-1024x576-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Billing and Cost Management の AI コストガバナンスを発表 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/ai-cost-governance/</link>
+            <guid isPermaLink="false">e49511f2a0aa8135ac92dbcb5630c1521b9635ee</guid>
+            <pubDate>Mon, 14 Dec 2026 00:06:14 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/14 8:43:39（日本時間）
+
+本記事は 2026 年 12 月 8 日に公開された「Announcing AI cost governanc […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/14 8:43:39（日本時間）<br><br>本記事は 2026 年 12 月 8 日に公開された「Announcing AI cost governanc […]</p>]]></content:encoded>
+            <author>Miyuki Nishimura</author>
+            <category>Amazon Bedrock</category>
+            <category>Announcements</category>
+            <category>AWS Cloud Financial Management</category>
+            <category>Cloud Cost Optimization</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/ai_cost_gov-1024x576-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/</link>
+            <guid isPermaLink="false">23426f6c9c10335590cc7350bd5069c31459c892</guid>
+            <pubDate>Sun, 13 Dec 2026 15:06:28 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/13 23:10:01（日本時間）
+
+本記事では、Amazon MWAA Provisioned 環境で DuckDB を Airflow タスク内で実行し、分析パイプラインをオーケストレーションする方法を紹介します。共有推論サービスのショーバックを例に、Amazon S3 の Parquet データを DuckDB で変換し、Amazon S3 Tables の Apache Iceberg テーブルとして発行・検証する手順を説明し]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/13 23:10:01（日本時間）<br><br>本記事では、Amazon MWAA Provisioned 環境で DuckDB を Airflow タスク内で実行し、分析パイプラインをオーケストレーションする方法を紹介します。共有推論サービスのショーバックを例に、Amazon S3 の Parquet データを DuckDB で変換し、Amazon S3 Tables の Apache Iceberg テーブルとして発行・検証する手順を説明し</p>]]></content:encoded>
+            <author>Kazushi Yamamoto</author>
+            <category>Advanced (300)</category>
+            <category>Amazon Managed Workflows for Apache Airflow (Amazon MWAA)</category>
+            <category>Analytics</category>
+            <category>Technical How-to</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/10/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa_BDB-6334-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/</link>
+            <guid isPermaLink="false">b21c58badc0258065de0b47c6c9fc5869055b365</guid>
+            <pubDate>Sun, 13 Dec 2026 14:06:17 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/13 22:04:01（日本時間）
+
+本記事は 2026 年 11 月 20 日に公開された「Ask AWS FinOps Agent resour […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/13 22:04:01（日本時間）<br><br>本記事は 2026 年 11 月 20 日に公開された「Ask AWS FinOps Agent resour […]</p>]]></content:encoded>
+            <author>Ai Ishiou</author>
+            <category>Announcements</category>
+            <category>AWS Cloud Financial Management</category>
+            <category>Billing &amp; Account Management</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/13/aicatch.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Well-Architected Foundations Accelerator と継続的なアセスメント | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/</link>
+            <guid isPermaLink="false">bce17fa5179afbb6bd763d67be5384f988052db5</guid>
+            <pubDate>Fri, 11 Dec 2026 13:06:48 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 21:19:53（日本時間）
+
+クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 21:19:53（日本時間）<br><br>クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。</p>]]></content:encoded>
+            <author>Atsushi Baba</author>
+            <category>AWS Control Tower</category>
+            <category>AWS Organizations</category>
+            <category>AWS Well-Architected</category>
+            <category>AWS Well-Architected Framework</category>
+            <category>Best Practices</category>
+            <category>Enterprise governance and control</category>
+            <category>Intermediate (200)</category>
+            <category>Management &amp; Governance</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/01/well-architected.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/</link>
+            <guid isPermaLink="false">9ef8932501b2b2a9882d1621dd2e9448199d8529</guid>
+            <pubDate>Fri, 11 Dec 2026 04:07:17 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 12:36:43（日本時間）
+
+Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。本記事では、Iceberg タイムトラベルの仕組みと構文を説明し、誤った書き込みからの復旧、変更分の同期、AI エージェントによる変更の監査といった活用例を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 12:36:43（日本時間）<br><br>Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。本記事では、Iceberg タイムトラベルの仕組みと構文を説明し、誤った書き込みからの復旧、変更分の同期、AI エージェントによる変更の監査といった活用例を紹介します。</p>]]></content:encoded>
+            <author>Kenji Hirai</author>
+            <category>Advanced (300)</category>
+            <category>Amazon Redshift</category>
+            <category>Announcements</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/11/time-travel-for-apache-iceberg-tables-in-amazon-redshift_BDB-6279-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Aurora DSQL クラスターをポイントインタイムリカバリで保護する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery/</link>
+            <guid isPermaLink="false">d5a67787e0ae3bcde1a037969a55e0aca9a9527a</guid>
+            <pubDate>Fri, 11 Dec 2026 03:07:11 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 11:32:48（日本時間）
+
+Amazon Aurora DSQL がネイティブのポイントインタイムリカバリ (PITR) に対応しました。1〜35 日の復旧期間内の任意のナノ秒時点に復元でき、1 TB のクラスターでも約 5 分で復元できます。本記事では、PITR の仕組み、有効化と復元の方法、IAM によるアクセス制御、料金を説明します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 11:32:48（日本時間）<br><br>Amazon Aurora DSQL がネイティブのポイントインタイムリカバリ (PITR) に対応しました。1〜35 日の復旧期間内の任意のナノ秒時点に復元でき、1 TB のクラスターでも約 5 分で復元できます。本記事では、PITR の仕組み、有効化と復元の方法、IAM によるアクセス制御、料金を説明します。</p>]]></content:encoded>
+            <author>Koji Shinkubo</author>
+            <category>Announcements</category>
+            <category>DSQL</category>
+            <category>Intermediate (200)</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/11/protect-aurora-dsql-clusters-with-point-in-time-recovery_DBBLOG-6101-featured-image-1121x630-4.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more/</link>
+            <guid isPermaLink="false">0a902863439d6ef20716838fed4611f06ecb27a0</guid>
+            <pubDate>Fri, 11 Dec 2026 03:07:11 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 11:28:44（日本時間）
+
+Karpenter v1.15 では、GPU トポロジーとデバイスを考慮したノードプロビジョニング、PDB 対応のスマートなノード修復、コンソリデーション効率を高める Pod 削除コスト管理など、AI/ML ワークロードを含む本番 Kubernetes 環境向けの主要機能が追加されました。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 11:28:44（日本時間）<br><br>Karpenter v1.15 では、GPU トポロジーとデバイスを考慮したノードプロビジョニング、PDB 対応のスマートなノード修復、コンソリデーション効率を高める Pod 削除コスト管理など、AI/ML ワークロードを含む本番 Kubernetes 環境向けの主要機能が追加されました。</p>]]></content:encoded>
+            <author>Kenta Goto</author>
+            <category>Amazon Elastic Kubernetes Service</category>
+            <category>Announcements</category>
+            <category>Expert (400)</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/01/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more_CONTAINERS-374-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Flutter UKI における Amazon Redshift の 10 年 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/</link>
+            <guid isPermaLink="false">600f34badbec14de1b9f0b80a2e4b7120c896c58</guid>
+            <pubDate>Fri, 11 Dec 2026 03:07:11 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 11:13:04（日本時間）
+
+Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。本記事では、DC1 から RA3、データ共有、Redshift Serverless、そして Graviton ベースの RG インスタンスへと、本番ワークロードのリプレイによる検証を重ねて進めてきたアーキテクチャの進化を紹介します。RG への移行ではプロデ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 11:13:04（日本時間）<br><br>Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。本記事では、DC1 から RA3、データ共有、Redshift Serverless、そして Graviton ベースの RG インスタンスへと、本番ワークロードのリプレイによる検証を重ねて進めてきたアーキテクチャの進化を紹介します。RG への移行ではプロデ</p>]]></content:encoded>
+            <author>Kenji Hirai</author>
+            <category>Advanced (300)</category>
+            <category>Amazon Redshift</category>
+            <category>Customer Solutions</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/10/a-decade-of-amazon-redshift-at-flutter-uki_BDB-6330-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[エージェンティック OS: AWS Quick におけるエージェントの実行と連携の仕組み | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/agentic-os-how-aws-quick-runs-and-coordinates-agents/</link>
+            <guid isPermaLink="false">701d467aebea5932d6844d419abfc2271da32d41</guid>
+            <pubDate>Fri, 11 Dec 2026 02:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 10:34:00（日本時間）
+
+AWS Quick がエージェントを実行し調整する仕組みを、コンピューターのオペレーティングシステムになぞらえて説明します。ワーカーとセッション、1 つのランタイムで複数のサーフェスを動かす構成、ディープリサーチの事例を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 10:34:00（日本時間）<br><br>AWS Quick がエージェントを実行し調整する仕組みを、コンピューターのオペレーティングシステムになぞらえて説明します。ワーカーとセッション、1 つのランタイムで複数のサーフェスを動かす構成、ディープリサーチの事例を紹介します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>AWS Quick</category>
+            <category>Intermediate (200)</category>
+            <category>Thought Leadership</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/agentic-os-how-aws-quick-runs-and-coordinates-agents_ML-22494-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[米国フェニックスの AWS Quick ユーザーグループがエージェンティック AI を実践形式で体験 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/</link>
+            <guid isPermaLink="false">c0282d345c772825af616d89aee531d604a50d85</guid>
+            <pubDate>Fri, 11 Dec 2026 02:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 10:34:37（日本時間）
+
+Phoenix Area AWS Quick User Group が開催した、ライブのハンズオンワークショップの開催報告です。セッションとワークショップ、Quick のアップデート、参加者のフィードバック、ユーザーグループへの参加方法を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 10:34:37（日本時間）<br><br>Phoenix Area AWS Quick User Group が開催した、ライブのハンズオンワークショップの開催報告です。セッションとワークショップ、Quick のアップデート、参加者のフィードバック、ユーザーグループへの参加方法を紹介します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>Announcements</category>
+            <category>AWS Quick</category>
+            <category>Foundational (100)</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai_ML-22417-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Microsoft Copilot のエージェントを AWS Quick に移行する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/migrate-your-microsoft-copilot-agents-to-aws-quick/</link>
+            <guid isPermaLink="false">4f582b48460e7958b007f00f6934c6f6921799b8</guid>
+            <pubDate>Fri, 11 Dec 2026 02:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 10:34:10（日本時間）
+
+Microsoft Copilot のエージェントを、AWS Quick のスキルやエージェントに移行する方法を紹介します。Agent To Quick Skill ワークフローを利用し、移行元の構成の取得、ナレッジソースとツールの対応付け、代表的なプロンプトによる評価までを説明します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 10:34:10（日本時間）<br><br>Microsoft Copilot のエージェントを、AWS Quick のスキルやエージェントに移行する方法を紹介します。Agent To Quick Skill ワークフローを利用し、移行元の構成の取得、ナレッジソースとツールの対応付け、代表的なプロンプトによる評価までを説明します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>AWS Quick</category>
+            <category>Foundational (100)</category>
+            <category>Technical How-to</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/migrate-your-microsoft-copilot-agents-to-aws-quick_ML-21932-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ダッシュボード、データセット、エージェントを AWS Quick の 1 つの会話に統合する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/</link>
+            <guid isPermaLink="false">968e09077edde0126ba5cfeb734547f75d4e285a</guid>
+            <pubDate>Fri, 11 Dec 2026 02:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 10:34:19（日本時間）
+
+ダッシュボード、データセット、エージェントを 1 つの会話に統合する、AWS Quick のアーキテクチャを紹介します。リモートの MCP サーバーへの接続、データアクセスと ID、ガバナンス、成果と得られた教訓を説明します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 10:34:19（日本時間）<br><br>ダッシュボード、データセット、エージェントを 1 つの会話に統合する、AWS Quick のアーキテクチャを紹介します。リモートの MCP サーバーへの接続、データアクセスと ID、ガバナンス、成果と得られた教訓を説明します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>AWS Quick</category>
+            <category>Intermediate (200)</category>
+            <category>Technical How-to</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation_ML-22240-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[組織全体で AWS Quick と Kiro の利用状況と定着状況を監視する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</link>
+            <guid isPermaLink="false">896f581800cb576f689af2fe6bdf30ecde78154c</guid>
+            <pubDate>Fri, 11 Dec 2026 02:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/11 10:34:27（日本時間）
+
+AWS Quick と Kiro の利用状況と導入状況を、利用状況データセットで監視する方法を説明します。ガイド付きのセットアップスクリプトでログを Amazon S3 に配信し、データセットとダッシュボードを作成して、Kiro のデータや組織データで拡張します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/11 10:34:27（日本時間）<br><br>AWS Quick と Kiro の利用状況と導入状況を、利用状況データセットで監視する方法を説明します。ガイド付きのセットアップスクリプトでログを Amazon S3 に配信し、データセットとダッシュボードを作成して、Kiro のデータや組織データで拡張します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>Advanced (300)</category>
+            <category>AWS Quick</category>
+            <category>Kiro</category>
+            <category>Technical How-to</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization_ML-22467-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[How aegise centralizes keys for remote key injection (RKI) and decryption with AWS Payment Cryptography | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aegise_apc_en/</link>
+            <guid isPermaLink="false">4677ea9738b824e0e05de7e06ae5f56645c065af</guid>
+            <pubDate>Thu, 10 Dec 2026 12:08:31 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/10 20:50:35（日本時間）
+
+This post was co-authored by aegise Corporation (former […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/10 20:50:35（日本時間）<br><br>This post was co-authored by aegise Corporation (former […]</p>]]></content:encoded>
+            <author>Tomohiro Nakashima</author>
+            <category>Financial Services</category>
+            <category>General</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91aws-fsi-genai-builders-guild-%EF%BC%8D-%E9%87%91%E8%9E%8D%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E3%80%81%E7%94%9F%E6%88%90ai%E3%81%A7%E5%85%B1/</link>
+            <guid isPermaLink="false">526eb3c5e144f44d863940057c083833080885d4</guid>
+            <pubDate>Thu, 10 Dec 2026 09:06:49 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/10 17:03:56（日本時間）
+
+2026年10月20日（火）、「AWS FSI GenAI Builders Guild」を開催しました。金融 […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/10 17:03:56（日本時間）<br><br>2026年10月20日（火）、「AWS FSI GenAI Builders Guild」を開催しました。金融 […]</p>]]></content:encoded>
+            <author>Yudai Yamamoto</author>
+            <category>General</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/10/image-26-1120x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[【開催報告】あなたの隣で、AI が働く — AI チームメイト体験ワークショップ in 大阪 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-business-innovation-series-west-japan-04-20261028/</link>
+            <guid isPermaLink="false">15817d7847549c69fef293b6be5689519c9f6fd9</guid>
+            <pubDate>Wed, 09 Dec 2026 12:06:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/9 20:43:29（日本時間）
+
+こんにちは。アマゾン ウェブ サービス ジャパン合同会社 ソリューションアーキテクトの辻林です。2026 年 10 月 28 日に、大阪オフィスにて「AWS Business Innovation Series - West Japan」の第 4 回を開催いたしました。本シリーズは、西日本のお客様のデジタル変革を加速することを目的に、生成 AI を活用した実践的なプログラムをお届けしているもので、]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/9 20:43:29（日本時間）<br><br>こんにちは。アマゾン ウェブ サービス ジャパン合同会社 ソリューションアーキテクトの辻林です。2026 年 10 月 28 日に、大阪オフィスにて「AWS Business Innovation Series - West Japan」の第 4 回を開催いたしました。本シリーズは、西日本のお客様のデジタル変革を加速することを目的に、生成 AI を活用した実践的なプログラムをお届けしているもので、</p>]]></content:encoded>
+            <author>Yu Tsujibayashi</author>
+            <category>AWS Quick</category>
+            <category>General</category>
+            <category>開催報告</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/09/kix-20261028-op.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/</link>
+            <guid isPermaLink="false">bdfe6e67c0fdd5acd7d8d83841b1c9302d286121</guid>
+            <pubDate>Wed, 09 Dec 2026 08:07:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/9 16:42:47（日本時間）
+
+本ブログは AXLBIT株式会社 様と Amazon Web Services Japan 合同会社が共同で執 […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/9 16:42:47（日本時間）<br><br>本ブログは AXLBIT株式会社 様と Amazon Web Services Japan 合同会社が共同で執 […]</p>]]></content:encoded>
+            <author>Hikoto Iseda</author>
+            <category>Amazon Bedrock AgentCore</category>
+            <category>Customer Solutions</category>
+            <category>General</category>
+            <category>AI</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ノンパートナーのエンジニアも Japan All AWS Credentials Engineers を目指そう！ | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/</link>
+            <guid isPermaLink="false">3bac0604e5f3e970ad182c8073a181f41af2fcf0</guid>
+            <pubDate>Wed, 09 Dec 2026 07:08:04 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/9 15:10:48（日本時間）
+
+Japan All AWS Certifications Engineers は、ノンパートナーのエンジニアも表彰の対象に含めることにいたしました。 ぜひこの機会に Japan All AWS Credentials Engineers にチャレンジください！]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/9 15:10:48（日本時間）<br><br>Japan All AWS Certifications Engineers は、ノンパートナーのエンジニアも表彰の対象に含めることにいたしました。 ぜひこの機会に Japan All AWS Credentials Engineers にチャレンジください！</p>]]></content:encoded>
+            <author>Takahisa Morozumi</author>
+            <category>AWS Training and Certification</category>
+            <category>AWS Certification</category>
+            <category>AWS 認定</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/AWS%E3%83%96%E3%83%AD%E3%82%B0_%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_ACE-1120x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[NTTドコモ『dメニュー』が実践する Amazon OpenSearch Service による記事レコメンド | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/docomo-dmenu-news-recommendation/</link>
+            <guid isPermaLink="false">7ed1ccf30c05d5b819d43f1569eca2378130e4b1</guid>
+            <pubDate>Wed, 09 Dec 2026 02:08:05 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/9 10:18:39（日本時間）
+
+『dメニュー』は、株式会社NTTドコモ（以下、docomo）が提供するポータルサービスであり、ニュースをはじめとした多様な記事コンテンツをユーザーへ日々届けています。『dメニュー』のなかでも、ユーザーごとに「今このユーザーに合いそうな記事」を選び出して表示する記事レコメンドは、体験を左右する中心的な機能のひとつです。この記事レコメンドは、多数のリクエストを継続的に処理する大規模なオンラインシステム]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/9 10:18:39（日本時間）<br><br>『dメニュー』は、株式会社NTTドコモ（以下、docomo）が提供するポータルサービスであり、ニュースをはじめとした多様な記事コンテンツをユーザーへ日々届けています。『dメニュー』のなかでも、ユーザーごとに「今このユーザーに合いそうな記事」を選び出して表示する記事レコメンドは、体験を左右する中心的な機能のひとつです。この記事レコメンドは、多数のリクエストを継続的に処理する大規模なオンラインシステム</p>]]></content:encoded>
+            <author>Hirakawa Daiki</author>
+            <category>Amazon OpenSearch Service</category>
+            <category>Amazon SageMaker AI</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/09/202612_d%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%95%E3%82%99%E3%83%AD%E3%82%AF%E3%82%99_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81-1120x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Chronos-3 の紹介：自然言語で予測をステアリングする | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-chronos-3/</link>
+            <guid isPermaLink="false">b970fc06f77ba5645aebd4d676ab6ca4b518d7cd</guid>
+            <pubDate>Tue, 08 Dec 2026 08:06:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 17:04:39（日本時間）
+
+本ブログは、Amazon Science Blog “Introducing Chronos-3: Steering forecasts with natural language” を翻訳したものです。Chronos-3 は、祝日や開店、デプロイのメモといったテキストを与えて予測を変えられる時系列基盤モデルです。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 17:04:39（日本時間）<br><br>本ブログは、Amazon Science Blog “Introducing Chronos-3: Steering forecasts with natural language” を翻訳したものです。Chronos-3 は、祝日や開店、デプロイのメモといったテキストを与えて予測を変えられる時系列基盤モデルです。</p>]]></content:encoded>
+            <author>Satoshi Terayama</author>
+            <category>Amazon Machine Learning</category>
+            <category>Artificial Intelligence</category>
+            <category>Foundation models</category>
+            <category>Generative AI</category>
+            <category>Technical How-to</category>
+            <enclosure length="0" type="image/gif" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/introducing-chronos-3-02-text-forecast-easter-monday-1120x630.gif"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Transit Gateway と AWS Cloud WAN の 1:1 NAT のご紹介 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan/</link>
+            <guid isPermaLink="false">8388cc568e3ac5ca258dbb8d1ba64c261f3b369f</guid>
+            <pubDate>Tue, 08 Dec 2026 08:06:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 17:02:41（日本時間）
+
+AWS Transit Gateway と AWS Cloud WAN が Regional Private NAT Gateway と統合し、マネージドな 1:1 NAT を提供するようになりました。重複した VPC CIDR、マルチクラウド接続での重複、複数パートナー VPN からの重複 CIDR 広告といったシナリオで、ネットワークの再番号付けや独自の NAT ソリューション構築なしに、静的]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 17:02:41（日本時間）<br><br>AWS Transit Gateway と AWS Cloud WAN が Regional Private NAT Gateway と統合し、マネージドな 1:1 NAT を提供するようになりました。重複した VPC CIDR、マルチクラウド接続での重複、複数パートナー VPN からの重複 CIDR 広告といったシナリオで、ネットワークの再番号付けや独自の NAT ソリューション構築なしに、静的</p>]]></content:encoded>
+            <author>Mirai Takematsu</author>
+            <category>AWS Cloud WAN</category>
+            <category>AWS Transit Gateway</category>
+            <category>Networking &amp; Content Delivery</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan-ogp.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS 上の Smartsheet MCP で AI エージェントにワークフローのコンテキストを提供する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws/</link>
+            <guid isPermaLink="false">c7911faaa0c9614bd6868b60ce62195038d507cb</guid>
+            <pubDate>Tue, 08 Dec 2026 08:06:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 16:45:47（日本時間）
+
+Smartsheet が MCP Server の一般提供を始めました。本記事では、ビジネスユーザー向けの AWS Quick と開発者向けの Kiro から Smartsheet MCP Server につなぎ、AI エージェントに実際のワークフローのコンテキストを渡す 2 つの方法を、設定手順と使い方の例とともに紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 16:45:47（日本時間）<br><br>Smartsheet が MCP Server の一般提供を始めました。本記事では、ビジネスユーザー向けの AWS Quick と開発者向けの Kiro から Smartsheet MCP Server につなぎ、AI エージェントに実際のワークフローのコンテキストを渡す 2 つの方法を、設定手順と使い方の例とともに紹介します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>Advanced (300)</category>
+            <category>AWS Quick</category>
+            <category>Kiro</category>
+            <category>Technical How-to</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/12/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws_Workflow-context-for-AI-agents-with-Smartsheet-MCP-on-AWS.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/</link>
+            <guid isPermaLink="false">23d6a09598402536e4721ebb67fe3c2a6bf7b611</guid>
+            <pubDate>Tue, 08 Dec 2026 08:06:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 16:45:37（日本時間）
+
+Microsoft SharePoint や Google Drive などのナレッジソースを RAG で使うとき、AI の回答に元の権限を正しく反映させるのは難しい課題です。本記事では、AWS Quick と Amazon Bedrock ナレッジベースが、クエリのたびに元のソースへ直接権限を確認する ACL のリアルタイム適用で、この課題をどう解決しているかを紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 16:45:37（日本時間）<br><br>Microsoft SharePoint や Google Drive などのナレッジソースを RAG で使うとき、AI の回答に元の権限を正しく反映させるのは難しい課題です。本記事では、AWS Quick と Amazon Bedrock ナレッジベースが、クエリのたびに元のソースへ直接権限を確認する ACL のリアルタイム適用で、この課題をどう解決しているかを紹介します。</p>]]></content:encoded>
+            <author>守田 凜々佳</author>
+            <category>Advanced (300)</category>
+            <category>Amazon Bedrock</category>
+            <category>Announcements</category>
+            <category>AWS Quick</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/12/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock_ML-22080-featured-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Security Hub による Azure と AWS をまたぐラテラルムーブメントの検出 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/detecting-cross-cloud-lateral-movement-with-aws-security-hub/</link>
+            <guid isPermaLink="false">c452e6e77dd1caa04992d0950c1ab3624aa3f3cb</guid>
+            <pubDate>Tue, 08 Dec 2026 06:07:18 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 14:28:45（日本時間）
+
+AWS Security Hub の Azure 統合を使用して、Microsoft Azure と AWS をまたぐラテラルムーブメント (横展開) の攻撃経路を 1 つのコンソールで優先順位付けする方法を紹介します。侵害された Microsoft Entra ID のアイデンティティが、フェデレーションによる信頼関係を介して Amazon S3 の機密データに至るシナリオを例に説明します。主な]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 14:28:45（日本時間）<br><br>AWS Security Hub の Azure 統合を使用して、Microsoft Azure と AWS をまたぐラテラルムーブメント (横展開) の攻撃経路を 1 つのコンソールで優先順位付けする方法を紹介します。侵害された Microsoft Entra ID のアイデンティティが、フェデレーションによる信頼関係を介して Amazon S3 の機密データに至るシナリオを例に説明します。主な</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Advanced (300)</category>
+            <category>AWS Security Hub</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/07/cloud-compute.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[月刊 AWS 製造 2026 年 12 月号 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/monthly-manufacturing-202612/</link>
+            <guid isPermaLink="false">9db3777a5c0675bf03998e8a17206ce4ad4c37a3</guid>
+            <pubDate>Tue, 08 Dec 2026 06:07:18 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 14:53:37（日本時間）
+
+みなさん、こんにちは。AWS の製造業の事業開発マネージャーの山本です。2026 年も残りわずかとなりましたが […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 14:53:37（日本時間）<br><br>みなさん、こんにちは。AWS の製造業の事業開発マネージャーの山本です。2026 年も残りわずかとなりましたが […]</p>]]></content:encoded>
+            <author>Tadashi Yamamoto</author>
+            <category>Industries</category>
+            <category>Manufacturing</category>
+            <category>re:invent</category>
+            <category>Thought Leadership</category>
+            <category>AWS Manufacturing Monthly</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/08/Desktop%E6%9C%88%E9%96%93AWS%E8%A3%BD%E9%80%A012%E6%9C%88%E5%8F%B7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[株式会社ワン・オー・ワン様の Amazon Bedrock AgentCore Runtime 活用事例「人事データの権限設計を崩さずにスキルナビを MCP 対応」 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/genai-case-study-101/</link>
+            <guid isPermaLink="false">c89575d40ca9b6e3fe6401d6adc3c4e28ac0ec59</guid>
+            <pubDate>Tue, 08 Dec 2026 04:07:15 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 12:54:57（日本時間）
+
+本ブログは 株式会社ワン・オー・ワン 様と Amazon Web Services Japan 合同会社が共同 […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 12:54:57（日本時間）<br><br>本ブログは 株式会社ワン・オー・ワン 様と Amazon Web Services Japan 合同会社が共同 […]</p>]]></content:encoded>
+            <author>尾形 龍太郎</author>
+            <category>General</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rapidus が AWS 上に構築した、共創を支える半導体設計環境：機密データの利用統制と迅速な環境立ち上げを実現 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/rapidus-eda-design-environment-on-aws/</link>
+            <guid isPermaLink="false">0f152cc0fa0bbbc25420db6dee9018780ffe4a4f</guid>
+            <pubDate>Tue, 08 Dec 2026 04:07:15 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 12:10:41（日本時間）
+
+Rapidus が AWS 上に構築した、国内外のパートナーとの共創を支える半導体の設計環境をご紹介します。Rapidus は設計環境を取り組みごとに分けて用意し、自ら定めたルールに基づいて機密データやツールの利用を統制しています。新しい設計環境は Infrastructure as Code (IaC) によって迅速に立ち上げています。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 12:10:41（日本時間）<br><br>Rapidus が AWS 上に構築した、国内外のパートナーとの共創を支える半導体の設計環境をご紹介します。Rapidus は設計環境を取り組みごとに分けて用意し、自ら定めたルールに基づいて機密データやツールの利用を統制しています。新しい設計環境は Infrastructure as Code (IaC) によって迅速に立ち上げています。</p>]]></content:encoded>
+            <author>Ken Sakai</author>
+            <category>Amazon FSx for NetApp ONTAP</category>
+            <category>AWS ParallelCluster</category>
+            <category>Industries</category>
+            <category>Semiconductor</category>
+            <category>AWS for Industrial</category>
+            <category>AWS Semiconductor</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/04/rapidus-FeatureImage_1600x800-1260x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS KMS の ML-KEM キーによる RSA 暗号の置き換え | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/</link>
+            <guid isPermaLink="false">97868bbbb60c389bf4c2fad40fc0366b5b1036d3</guid>
+            <pubDate>Tue, 08 Dec 2026 01:08:12 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 9:06:07（日本時間）
+
+本記事では、harvest now, decrypt later の脅威に備え、AWS Key Management Service (AWS KMS) の ML-KEM キーで共有シークレットを確立し、耐量子性を持つ PQ-HPKE で RSA 暗号を置き換える方法を紹介します。AWS CLI で新しい Encapsulate API と Decapsulate API を呼び出す例と、Open]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 9:06:07（日本時間）<br><br>本記事では、harvest now, decrypt later の脅威に備え、AWS Key Management Service (AWS KMS) の ML-KEM キーで共有シークレットを確立し、耐量子性を持つ PQ-HPKE で RSA 暗号を置き換える方法を紹介します。AWS CLI で新しい Encapsulate API と Decapsulate API を呼び出す例と、Open</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Advanced (300)</category>
+            <category>AWS Key Management Service</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Technical How-to</category>
+            <category>AWS KMS</category>
+            <category>Encryption</category>
+            <category>post-quantum cryptography</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/07/QuantumComputerShieldAndLatticev2-1260x630-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[週刊AWS – re:Invent 2026 特別号 part 2 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-2/</link>
+            <guid isPermaLink="false">ab7b4b7209ce233231eeaf4b1e002d394041b1e4</guid>
+            <pubDate>Mon, 07 Dec 2026 12:06:28 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/7 20:15:39（日本時間）
+
+みなさん、こんにちは。ソリューションアーキテクトの杉山です。 今週も 週刊AWS をお届けします。 先週は A […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/7 20:15:39（日本時間）<br><br>みなさん、こんにちは。ソリューションアーキテクトの杉山です。 今週も 週刊AWS をお届けします。 先週は A […]</p>]]></content:encoded>
+            <author>Suguru Sugiyama</author>
+            <category>News</category>
+            <category>AWSサービスアップデートまとめ</category>
+            <category>週刊AWS</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/01/31/weeklyaws_20260131_02-904x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[週刊生成AI with AWS – re:Invent 2026 特別号 part 1 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1/</link>
+            <guid isPermaLink="false">a891ac67ae0b67f537c0c220debd6c4080183527</guid>
+            <pubDate>Mon, 07 Dec 2026 06:06:16 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/7 14:56:37（日本時間）
+
+週刊生成AI with AWS, re:Invent 2026 の発表が詰まった 2026 年 11 月 30 日週号 – 三菱電機デジタルイノベーション様、東海旅客鉄道様、KDDI 様の AWS 生成 AI 国内事例を含む 28 件のブログ記事を紹介。サービスアップデートでは、Amazon Ergo の Amazon Bedrock 提供開始、AWS Ops Agent の新機能、AWS Con]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/7 14:56:37（日本時間）<br><br>週刊生成AI with AWS, re:Invent 2026 の発表が詰まった 2026 年 11 月 30 日週号 – 三菱電機デジタルイノベーション様、東海旅客鉄道様、KDDI 様の AWS 生成 AI 国内事例を含む 28 件のブログ記事を紹介。サービスアップデートでは、Amazon Ergo の Amazon Bedrock 提供開始、AWS Ops Agent の新機能、AWS Con</p>]]></content:encoded>
+            <author>Naoto Kimura</author>
+            <category>Generative AI</category>
+            <category>AWSサービスアップデートまとめ</category>
+            <category>週刊AWS</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/08/23/banner_NZ5_0190-1202x630.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[今月の AWS DevOps Agent: 2026 年 11 月 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/this-month-in-aws-devops-agent-november-2026/</link>
+            <guid isPermaLink="false">e6dd1af8a8ee52bcc60cdfd79ab278a678ae4d31</guid>
+            <pubDate>Mon, 07 Dec 2026 03:07:04 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/7 11:13:04（日本時間）
+
+はじめに 11 月は、AWS DevOps Agent が AWS GovCloud (US-West) で利 […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/7 11:13:04（日本時間）<br><br>はじめに 11 月は、AWS DevOps Agent が AWS GovCloud (US-West) で利 […]</p>]]></content:encoded>
+            <author>Tamon Matsuzawa</author>
+            <category>*Post Types</category>
+            <category>Announcements</category>
+            <category>DevOps</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS IAM が AI エージェントとワークロードごとに一意のアイデンティティを付与する機能を提供開始 (プレビュー) | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/</link>
+            <guid isPermaLink="false">2a5b8820d0b99c49e9de59b6fc852bcf3b22249e</guid>
+            <pubDate>Mon, 07 Dec 2026 01:06:47 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/7 9:04:12（日本時間）
+
+AWS IAM の新機能「IAM エージェントおよびワークロードアイデンティティ」(プレビュー) を紹介します。AI エージェントを含む各ワークロードに一意のアイデンティティを付与できます。AWS STS は、Amazon EKS などのサービスから受け取った構成証明情報を検証してから、有効期間の短い認証情報を発行します。これにより、長期間有効なシークレットを置き換えられます。プロバイダー、テンプ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/7 9:04:12（日本時間）<br><br>AWS IAM の新機能「IAM エージェントおよびワークロードアイデンティティ」(プレビュー) を紹介します。AI エージェントを含む各ワークロードに一意のアイデンティティを付与できます。AWS STS は、Amazon EKS などのサービスから受け取った構成証明情報を検証してから、有効期間の短い認証情報を発行します。これにより、長期間有効なシークレットを置き換えられます。プロバイダー、テンプ</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>AWS IAM</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/06/ahmedalmaslamani-ai-generated-8857204_1920-1260x630-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/introducing-aws-credential-daemon/</link>
+            <guid isPermaLink="false">cd1ee73d7cef87be042d879d9cf6bdb9d87d2e37</guid>
+            <pubDate>Mon, 07 Dec 2026 01:06:47 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/7 9:04:28（日本時間）
+
+開発者のワークステーションでは、ディスク上の平文ファイルに保存された認証情報を、ローカルの AI コーディングエージェントがそのまま引き継いでしまうリスクがあります。本記事では、オープンソースの AWS Credential Daemon (credsd) を紹介します。サインイン方法を変えずに認証情報をハードウェアで保護して封印し、短期間有効なセッションを払い出す仕組みを解説します。あわせて、プ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/7 9:04:28（日本時間）<br><br>開発者のワークステーションでは、ディスク上の平文ファイルに保存された認証情報を、ローカルの AI コーディングエージェントがそのまま引き継いでしまうリスクがあります。本記事では、オープンソースの AWS Credential Daemon (credsd) を紹介します。サインイン方法を変えずに認証情報をハードウェアで保護して封印し、短期間有効なセッションを払い出す仕組みを解説します。あわせて、プ</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>Foundational (100)</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpeg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/06/hardware-security-1.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/</link>
+            <guid isPermaLink="false">400930f8d79b58537483323eca5bed1e2345ad0c</guid>
+            <pubDate>Fri, 04 Dec 2026 07:06:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/4 15:24:34（日本時間）
+
+Amazon.com の運営を開始した初期の頃、チームは、インフラストラクチャのプロビジョニングと管理がいかに […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/4 15:24:34（日本時間）<br><br>Amazon.com の運営を開始した初期の頃、チームは、インフラストラクチャのプロビジョニングと管理がいかに […]</p>]]></content:encoded>
+            <author>Eric Johnson</author>
+            <category>Artificial Intelligence</category>
+            <category>AWS Amplify</category>
+            <category>AWS Lambda</category>
+            <category>AWS re:Invent</category>
+            <category>Kiro</category>
+            <category>Strands Agents</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/04/faster-path-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS DevOps Agent から AWS Ops Agent への進化 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/</link>
+            <guid isPermaLink="false">5f392fef9568935cc7038f84f0aa2ae1ff9bc5e3</guid>
+            <pubDate>Fri, 04 Dec 2026 05:06:30 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/4 13:41:31（日本時間）
+
+AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。AWS DevOps Agent は、エージェント主導の運用のコマンドセンターとなる AWS Ops Agent へと進化しました。本ブログでは、ネットワーク・FinOps・AI ワークロード運用の専門機能と Well-Archit]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/4 13:41:31（日本時間）<br><br>AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。AWS DevOps Agent は、エージェント主導の運用のコマンドセンターとなる AWS Ops Agent へと進化しました。本ブログでは、ネットワーク・FinOps・AI ワークロード運用の専門機能と Well-Archit</p>]]></content:encoded>
+            <author>Kyosuke Murata</author>
+            <category>Announcements</category>
+            <category>AWS re:Invent</category>
+            <category>Management Tools</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/04/AWS_Ops_Agent_Simplified_Web-1024x470-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS が新たな調査で明らかにした、脅威アクターの標的として最も急増する AI システム | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/</link>
+            <guid isPermaLink="false">577c0ceb1ced1601d096328ba5912dff57e3d084</guid>
+            <pubDate>Thu, 03 Dec 2026 19:06:55 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/5 3:23:47（日本時間）
+
+本記事では、AWS のバイスプレジデント兼 CISO の Amy Herzog が、AWS のグローバルなハニーポットネットワークである MadPot の調査結果をもとに、AI システムが脅威アクターの標的として最も急速に増加している実態を紹介します。2026 年第 1 四半期から第 3 四半期にかけて、AI システムの既知の脆弱性を悪用する試みは約 800% 増加しました。AI エージェントが ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/5 3:23:47（日本時間）<br><br>本記事では、AWS のバイスプレジデント兼 CISO の Amy Herzog が、AWS のグローバルなハニーポットネットワークである MadPot の調査結果をもとに、AI システムが脅威アクターの標的として最も急速に増加している実態を紹介します。2026 年第 1 四半期から第 3 四半期にかけて、AI システムの既知の脆弱性を悪用する試みは約 800% 増加しました。AI エージェントが </p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Artificial Intelligence</category>
+            <category>aws</category>
+            <category>Innovation</category>
+            <category>re:invent</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/03/madpot-hero-amazon-news-1120x630.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ポスト量子暗号 (PQC) の導入を加速 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/</link>
+            <guid isPermaLink="false">b262d05926eee1576ed23801e7efa96ef3fcdbad</guid>
+            <pubDate>Thu, 03 Dec 2026 11:06:52 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/3 19:18:53（日本時間）
+
+AWS は他の大手テクノロジー企業と共に、企業にポスト量子暗号 (PQC) の導入を促す米国家安全保障局 (NSA) の新しいガイダンスへの支持を表明しました。AWS は 10 年超にわたってポスト量子暗号への移行に備えており、自社の API エンドポイントの大多数は既にポスト量子暗号に対応しています。また、API エンドポイントの移行完了に向けて計画を加速しています。お客様が導入しやすいよう多く]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/3 19:18:53（日本時間）<br><br>AWS は他の大手テクノロジー企業と共に、企業にポスト量子暗号 (PQC) の導入を促す米国家安全保障局 (NSA) の新しいガイダンスへの支持を表明しました。AWS は 10 年超にわたってポスト量子暗号への移行に備えており、自社の API エンドポイントの大多数は既にポスト量子暗号に対応しています。また、API エンドポイントの移行完了に向けて計画を加速しています。お客様が導入しやすいよう多く</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Announcements</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>post-quantum cryptography</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/27/main-2841.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS はより野心的なエージェントの実現に向けて構築 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-builds-for-more-ambitious-agents/</link>
+            <guid isPermaLink="false">0ddf73664097ed79629cd3301aa4a4388bc62dfb</guid>
+            <pubDate>Thu, 03 Dec 2026 08:07:08 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/3 16:10:23（日本時間）
+
+re:Invent で AWS は、Amazon Bedrock で利用可能な新しいフロンティア・オープンウェ […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/3 16:10:23（日本時間）<br><br>re:Invent で AWS は、Amazon Bedrock で利用可能な新しいフロンティア・オープンウェ […]</p>]]></content:encoded>
+            <author>Dr. Matt Wood</author>
+            <category>Amazon Bedrock</category>
+            <category>Amazon Bedrock AgentCore</category>
+            <category>Amazon SageMaker AI</category>
+            <category>Artificial Intelligence</category>
+            <category>AWS IAM Identity Center</category>
+            <category>AWS re:Invent</category>
+            <category>Compute</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/03/ambitious-agents-1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/</link>
+            <guid isPermaLink="false">89b6e95d1395558a76538d03ebf673e51b0de584</guid>
+            <pubDate>Thu, 03 Dec 2026 07:13:47 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/3 15:22:02（日本時間）
+
+本ブログは、KDDI 株式会社 浅原 達矢 氏と、アマゾン ウェブ サービス ジャパン合同会社 ソリューション […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/3 15:22:02（日本時間）<br><br>本ブログは、KDDI 株式会社 浅原 達矢 氏と、アマゾン ウェブ サービス ジャパン合同会社 ソリューション […]</p>]]></content:encoded>
+            <author>Mai Ando</author>
+            <category>Developer Tools</category>
+            <category>General</category>
+            <category>Generative AI</category>
+            <category>AI</category>
+            <category>Development</category>
+            <category>利用事例</category>
+            <category>業界・目的別の生成 AI ユースケース</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/27/Blog-Post_thumbnail.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS はより高い水準のセキュリティを実現可能にします | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-is-making-a-higher-standard-of-security-possible/</link>
+            <guid isPermaLink="false">e57eed4786e10f5932229573fc2d8bd54e1eee31</guid>
+            <pubDate>Thu, 03 Dec 2026 07:13:47 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/3 15:41:25（日本時間）
+
+アプリケーションのペネトレーションテストをどのくらいの頻度で実施すべきか、脅威検知をどのくらいの頻度でレビュー […]]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/3 15:41:25（日本時間）<br><br>アプリケーションのペネトレーションテストをどのくらいの頻度で実施すべきか、脅威検知をどのくらいの頻度でレビュー […]</p>]]></content:encoded>
+            <author>Dr. Matt Wood</author>
+            <category>Announcements</category>
+            <category>Artificial Intelligence</category>
+            <category>AWS Certificate Manager</category>
+            <category>AWS Identity and Access Management (IAM)</category>
+            <category>AWS re:Invent</category>
+            <category>AWS Security Hub</category>
+            <category>AWS WAF</category>
+            <category>Compliance</category>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Thought Leadership</category>
+            <enclosure length="0" type="image/png" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/03/hyperbadge_yokoto.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Amazon Ergo が Kiro で利用可能に | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/ergo/</link>
+            <guid isPermaLink="false">b6fd8e3a007664e0e092d5158fbc08f2c984a8a5</guid>
+            <pubDate>Thu, 03 Dec 2026 05:06:14 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/3 13:31:53（日本時間）
+
+ソフトウェアエンジニアリングとエージェントワークフロー向けのオープンウェイトモデル Amazon Ergo が、Kiro の有料プラン向けに実験的モデルとして提供開始されました。400 トークン/秒超の高速な応答、タスクあたりの低コスト、100 万トークンのコンテキストウィンドウが特長です。得意な用途、提供状況、クレジット乗数 1.2 倍、利用開始の手順を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/3 13:31:53（日本時間）<br><br>ソフトウェアエンジニアリングとエージェントワークフロー向けのオープンウェイトモデル Amazon Ergo が、Kiro の有料プラン向けに実験的モデルとして提供開始されました。400 トークン/秒超の高速な応答、タスクあたりの低コスト、100 万トークンのコンテキストウィンドウが特長です。得意な用途、提供状況、クレジット乗数 1.2 倍、利用開始の手順を紹介します。</p>]]></content:encoded>
+            <author>吉村 弘明</author>
+            <category>Developer Tools</category>
+            <category>Kiro</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/03/ergo-ogp.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/</link>
+            <guid isPermaLink="false">4459d931b0b34c11020f365b2997a529a9ea4946</guid>
+            <pubDate>Wed, 02 Dec 2026 19:06:57 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/3 3:09:14（日本時間）
+
+AWS と Anthropic は、協業の拡大を発表しました。AWS AI Factories により、Amazon Bedrock を通じて Claude モデルをお客様自身のデータセンター内で初めて利用できるようになりました。データ主権や規制要件に対応しながら、オンプレミスで推論を実行できます。また、プレビュー版として提供が始まった Claude Managed Agents for Amaz]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/3 3:09:14（日本時間）<br><br>AWS と Anthropic は、協業の拡大を発表しました。AWS AI Factories により、Amazon Bedrock を通じて Claude モデルをお客様自身のデータセンター内で初めて利用できるようになりました。データ主権や規制要件に対応しながら、オンプレミスで推論を実行できます。また、プレビュー版として提供が始まった Claude Managed Agents for Amaz</p>]]></content:encoded>
+            <author>中島 章博</author>
+            <category>Security, Identity, &amp; Compliance</category>
+            <category>Artificial Intelligence</category>
+            <category>aws</category>
+            <category>Innovation</category>
+            <category>re:invent</category>
+            <category>Security Blog</category>
+            <enclosure length="0" type="image/jpg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/02/aws-anthropic-amazon-news-1120x630.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AWS はエージェント時代の分析に向けて DuckDB を全面採用 | Amazon Web Services ブログ]]></title>
+            <link>https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/</link>
+            <guid isPermaLink="false">c50e8b157e2924e23913253d1ff93fdf0b37f800</guid>
+            <pubDate>Wed, 02 Dec 2026 09:07:55 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/2 17:48:02（日本時間）
+
+AI エージェントがデータを最も多く使う利用者になりつつある中、AWS は分析サービスを DuckDB で作り変えます。DuckDB を搭載した Amazon Athena はクエリを最大 2 倍速く実行し、100 GB 以上のクエリでコストを最大 50% 削減します。DuckDB は今後 Amazon EMR と Amazon Redshift にも導入されます。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/2 17:48:02（日本時間）<br><br>AI エージェントがデータを最も多く使う利用者になりつつある中、AWS は分析サービスを DuckDB で作り変えます。DuckDB を搭載した Amazon Athena はクエリを最大 2 倍速く実行し、100 GB 以上のクエリでコストを最大 50% 削減します。DuckDB は今後 Amazon EMR と Amazon Redshift にも導入されます。</p>]]></content:encoded>
+            <author>Sotaro Hikita</author>
+            <category>Artificial Intelligence</category>
+            <enclosure length="0" type="image/jpeg" url="https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/02/amazon-athena-duckdb-faster-analytics-queries_aws-duckdb-amazon-news-hero-1-1120x630.jpeg"/>
+        </item>
+    </channel>
+</rss>

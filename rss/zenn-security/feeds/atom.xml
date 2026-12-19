@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/</id>
+    <title>Zenn Securityタグ｜企業テックブログRSS</title>
+    <updated>2026-12-19T11:05:08.618Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/feeds/atom.xml"/>
+    <subtitle>Zenn Securityタグセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[Anthropic の新言語 Rattle を WSL で試したら、動く前に止まった ― 本体50行に証明301行、読んで分かったこと | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/okinawasoftware/articles/24766fee24d629</id>
+        <link href="https://zenn.dev/okinawasoftware/articles/24766fee24d629"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--s7c51kCo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anthropic%2520%25E3%2581%25AE%25E6%2596%25B0%25E8%25A8%2580%25E8%25AA%259E%2520Rattle%2520%25E3%2582%2592%2520WSL%2520%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%258B%2595%25E3%2581%258F%25E5%2589%258D%25E3%2581%25AB%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%2520%25E2%2580%2595%2520%25E6%259C%25AC%25E4%25BD%259350%25E8%25A1%258C%25E3%2581%25AB%25E8%25A8%25BC%25E6%2598%258E301%25E8%25A1%258C...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Okinawa%2520Software%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUdvSXJBbWhuSG5iNVpVdS0zeExxY25ONDR5eXRxMlFRaUxPVnlaTEpkUTd6bG04cz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T09:19:41.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月、Anthropic がプログラミング言語「Rattle」を研究プレビューとして公開しました。Rust に似た書き方で、プログラムが開発者の書いた仕様を満たすことを、ビルドのときに数学的に検証できる言語です。 開発者が紹介した翌日の12月19日、Windows 11 の WSL で公式の例を動かそうとしました。結果は、動く前に止まりました。例を動かす前に、コンパイラーをソースから作]]></summary>
+        <content type="html"><![CDATA[2026年12月、Anthropic がプログラミング言語「Rattle」を研究プレビューとして公開しました。Rust に似た書き方で、プログラムが開発者の書いた仕様を満たすことを、ビルドのときに数学的に検証できる言語です。 開発者が紹介した翌日の12月19日、Windows 11 の WSL で公式の例を動かそうとしました。結果は、動く前に止まりました。例を動かす前に、コンパイラーをソースから作る必要があったからです(公式の目安は 12 コア・メモリ 32GiB で 4〜6 時間)。 試したきっかけは、初めて Rust で作った個人アプリが、思ったより軽く仕上がったことでした(次の節で...]]></content>
+        <author>
+            <name>Okinawa Software Lab</name>
+        </author>
+        <published>2026-12-19T09:19:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/zuck3r/articles/266535a8b4a6b4</id>
+        <link href="https://zenn.dev/zuck3r/articles/266535a8b4a6b4"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--02KfgkAb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E8%25A8%25BA%25E6%2596%25AD%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E8%25A7%25A3%25E5%2589%2596%2520%25231%25E3%2580%2591Claude%2520Code%2520%25E3%2581%25AE%2520%252Fsecurity-review%2520%25E3%2581%25AF%25E4%25BD%2595%25E3%2582%2592%25E8%25A6%258B%25E3%2581%25A6%25E4%25BD%2595%25E3%2582%2592%25E8%25A6%258B%25E3%2581%25AA%25E3%2581%2584%25E3%2581%258B%25EF%25BC%2588%25E4%25B8%258A%25EF%25BC%2589...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Zuck3r%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EyMTliM2EzZTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T08:56:58.000Z</updated>
+        <summary type="html"><![CDATA[「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第1回は Claude Code に最初から入っている /security-review で、上編・中編・下編の3本に分けています。上編では結論と全体の流れを、中編ではプロンプトが何をどう見るよう指示しているかを、下編では何を報告しないと決めているかと Gi]]></summary>
+        <content type="html"><![CDATA[「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第1回は Claude Code に最初から入っている /security-review で、上編・中編・下編の3本に分けています。上編では結論と全体の流れを、中編ではプロンプトが何をどう見るよう指示しているかを、下編では何を報告しないと決めているかと GitHub Action 版の除外の仕組みを扱います。 Claude Code には、今のブランチの変更をセキュリティ観点でレビューする /security-review コマンドが標準で入ってい...]]></content>
+        <author>
+            <name>Zuck3r</name>
+        </author>
+        <published>2026-12-19T08:56:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[yt-dlp を安全に使う手引き｜署名の確認・Docker で隔離・ラズパイで自動化 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/r_goto/articles/yt-dlp-safe-guide-docker-raspberrypi</id>
+        <link href="https://zenn.dev/r_goto/articles/yt-dlp-safe-guide-docker-raspberrypi"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--O0vZ7PWX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:yt-dlp%2520%25E3%2582%2592%25E5%25AE%2589%25E5%2585%25A8%25E3%2581%25AB%25E4%25BD%25BF%25E3%2581%2586%25E6%2589%258B%25E5%25BC%2595%25E3%2581%258D%25EF%25BD%259C%25E7%25BD%25B2%25E5%2590%258D%25E3%2581%25AE%25E7%25A2%25BA%25E8%25AA%258D%25E3%2583%25BBDocker%2520%25E3%2581%25A7%25E9%259A%2594%25E9%259B%25A2%25E3%2583%25BB%25E3%2583%25A9%25E3%2582%25BA%25E3%2583%2591%25E3%2582%25A4%25E3%2581%25A7%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ryuji%2520Goto%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzc5MHZDdk51eGNwOXZ0VlplUWFjVy1HYnppLUxPX0ZFeGQwM2hka2w1cno2Qjc2MVVFdz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T08:56:15.000Z</updated>
+        <summary type="html"><![CDATA[YouTube の動画を手元に保存したい。でも、検索して出てくる「YouTube ダウンロードサイト」は広告だらけで怪しく、よく分からないソフトを PC に入れるのも怖い。この記事は、そう感じている人のための、yt-dlp（ワイティー・ディーエルピー）を、仕組みを理解したうえで、できるだけ安全に使うための長い手引きです。 yt-dlp は、GitHub で公開されているオープンソースのダウンロード]]></summary>
+        <content type="html"><![CDATA[YouTube の動画を手元に保存したい。でも、検索して出てくる「YouTube ダウンロードサイト」は広告だらけで怪しく、よく分からないソフトを PC に入れるのも怖い。この記事は、そう感じている人のための、yt-dlp（ワイティー・ディーエルピー）を、仕組みを理解したうえで、できるだけ安全に使うための長い手引きです。 yt-dlp は、GitHub で公開されているオープンソースのダウンロードツールです。この記事では、まず規約と法律の話をしてから、何者なのかを説明し、配布物が本物かを自分で確かめる方法、いちばん簡単な使い方、PC を汚さずにコンテナ（Docker）に閉じ込めて動かす方...]]></content>
+        <author>
+            <name>Ryuji Goto</name>
+        </author>
+        <published>2026-12-19T08:56:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[個人情報を自動で隠せる、完全ローカル処理のスクショChrome拡張「KiriTori」を作りました | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/noritaka1166/articles/65d89c911ee98a</id>
+        <link href="https://zenn.dev/noritaka1166/articles/65d89c911ee98a"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Rzq0r7Ml--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E6%2583%2585%25E5%25A0%25B1%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E3%2581%25A7%25E9%259A%25A0%25E3%2581%259B%25E3%2582%258B%25E3%2580%2581%25E5%25AE%258C%25E5%2585%25A8%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E5%2587%25A6%25E7%2590%2586%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7Chrome%25E6%258B%25A1%25E5%25BC%25B5%25E3%2580%258CKiriTori%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258A%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:noritaka%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIzYTJhNmRiMWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T08:03:52.000Z</updated>
+        <summary type="html"><![CDATA[「このボタンを押してください」と伝えるために、管理画面のスクショを1枚撮る。 見せたいのはボタンとその周りだけ。でも、すぐ上にはお客さんのメールアドレスがあって、一覧の各行には社員番号が並んでいる。矢印を1本引くより、写ってはいけない情報を探して隠すほうが大変です。 しかも、そういう画面を撮るときほど、黒塗りする前の画像はどこで処理されるんだろう？ と気になります。 そこで、撮影からマスキング、注]]></summary>
+        <content type="html"><![CDATA[「このボタンを押してください」と伝えるために、管理画面のスクショを1枚撮る。 見せたいのはボタンとその周りだけ。でも、すぐ上にはお客さんのメールアドレスがあって、一覧の各行には社員番号が並んでいる。矢印を1本引くより、写ってはいけない情報を探して隠すほうが大変です。 しかも、そういう画面を撮るときほど、黒塗りする前の画像はどこで処理されるんだろう？ と気になります。 そこで、撮影からマスキング、注釈の追加、画像やPDFへの変換まで、すべてブラウザ内で完結するChrome拡張「KiriTori」を作りました。全機能を無料で使えて、アカウント登録も不要です。 KiriToriの特徴 🔒 完全...]]></content>
+        <author>
+            <name>noritaka</name>
+        </author>
+        <published>2026-12-19T08:03:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[インフラパッチマネジメント エージェント on Gemini Platform を作るぞ！【第1回・設計方針編】 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/choineta/articles/2546c355536b25</id>
+        <link href="https://zenn.dev/choineta/articles/2546c355536b25"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--zo62875q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2591%25E3%2583%2583%25E3%2583%2581%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%2520%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%2520on%2520Gemini%2520Platform%2520%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E3%2581%259E%25EF%25BC%2581%25E3%2580%2590%25E7%25AC%25AC1%25E5%259B%259E%25E3%2583%25BB%25E8%25A8%25AD%25E8%25A8%2588%25E6%2596%25B9%25E9%2587%259D%25E7%25B7%25A8%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%25AB%259C%25E4%25B8%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzRFYUFVWWl4S2RfVWZTOFN3TFlweUEwd1RqdmJEOWhJNTV4YTdyc0NUQTNzVFZiVjBBdz1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T06:52:48.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月14日、Google Cloudのユーザーコミュニティ Jagu'e'r のイベント「Agent時代を支える！クラウドネイティブ実行基盤の現在地と未来」に参加してきました。 そこで聞いた「インフラのパッチマネジメントをAIエージェントにやらせる」という話が、ずっと頭に残っています。脆弱性の検知→影響調査→承認→適用→確認という保守の一連の流れを、エージェントが回す世界です。 で、思]]></summary>
+        <content type="html"><![CDATA[2026年12月14日、Google Cloudのユーザーコミュニティ Jagu'e'r のイベント「Agent時代を支える！クラウドネイティブ実行基盤の現在地と未来」に参加してきました。 そこで聞いた「インフラのパッチマネジメントをAIエージェントにやらせる」という話が、ずっと頭に残っています。脆弱性の検知→影響調査→承認→適用→確認という保守の一連の流れを、エージェントが回す世界です。 で、思ったわけです。これ、自分の環境で作れるのでは？ 前々から攻撃側がAIをバンバン使っているので防御にAIを使うという話を聞いてはいました。 実際にそれを形にしていきます。 ちょうど手元には、ドライ...]]></content>
+        <author>
+            <name>竜一</name>
+        </author>
+        <published>2026-12-19T06:52:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[20時間でパスワードを27,006回「正解」し続けたボットがいた（AWSにハニーポットを3台置いた2週間） | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/armarm/articles/my-first-honeypot</id>
+        <link href="https://zenn.dev/armarm/articles/my-first-honeypot"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--EtxrX8H4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:20%25E6%2599%2582%25E9%2596%2593%25E3%2581%25A7%25E3%2583%2591%25E3%2582%25B9%25E3%2583%25AF%25E3%2583%25BC%25E3%2583%2589%25E3%2582%259227%252C006%25E5%259B%259E%25E3%2580%258C%25E6%25AD%25A3%25E8%25A7%25A3%25E3%2580%258D%25E3%2581%2597%25E7%25B6%259A%25E3%2581%2591%25E3%2581%259F%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E3%2581%258C%25E3%2581%2584%25E3%2581%259F%25EF%25BC%2588AWS%25E3%2581%25AB%25E3%2583%258F%25E3%2583%258B%25E3%2583%25BC%25E3%2583%259D%25E3%2583%2583%25E3%2583%2588%25E3%2582%25923%25E5%258F%25B0%25E7%25BD%25AE%25E3%2581%2584%25E3%2581%259F2%25E9%2580%25B1%25E9%2596%2593%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258F%25E3%2582%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RhYzAzNGQzZGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T06:27:51.000Z</updated>
+        <summary type="html"><![CDATA[AWSの東京リージョンに、おとりのサーバー（ハニーポット）を3台置いて、12/7〜12/19の約2週間、攻撃を観察してみてん。 なにをやったか：SSH/Telnetのおとり、中でAIが答えるSSH/Telnetのおとり（攻撃者が打ったコマンドに、本物のサーバーっぽい返事をAIが作る）、Webのおとりを1台ずつ立てて、ログを集計したで。 なぜやったか：T-Pot（いろいろなハニーポットと、攻撃を見え]]></summary>
+        <content type="html"><![CDATA[AWSの東京リージョンに、おとりのサーバー（ハニーポット）を3台置いて、12/7〜12/19の約2週間、攻撃を観察してみてん。 なにをやったか：SSH/Telnetのおとり、中でAIが答えるSSH/Telnetのおとり（攻撃者が打ったコマンドに、本物のサーバーっぽい返事をAIが作る）、Webのおとりを1台ずつ立てて、ログを集計したで。 なぜやったか：T-Pot（いろいろなハニーポットと、攻撃を見える化する画面をまとめたもの）の画面が、サイバー攻撃を見張る指令室みたいでかっこよかったのがきっかけやねん。「攻撃って本当に来るん？」を、自分の目で確かめたくなってん。 私のレベル：プログラミング...]]></content>
+        <author>
+            <name>くら</name>
+        </author>
+        <published>2026-12-19T06:27:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[プログラムを書けない私がAIと作った記録共有サービスの4つの仕組み | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/zaguma28/articles/9fbf46867592a5</id>
+        <link href="https://zenn.dev/zaguma28/articles/9fbf46867592a5"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ZqVTxLLJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%25A0%25E3%2582%2592%25E6%259B%25B8%25E3%2581%2591%25E3%2581%25AA%25E3%2581%2584%25E7%25A7%2581%25E3%2581%258CAI%25E3%2581%25A8%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A8%2598%25E9%258C%25B2%25E5%2585%25B1%25E6%259C%2589%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2581%25AE4%25E3%2581%25A4%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:zaguma28%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1NUX1pjY2NsYk8wR0hCWWlmb2VucWhiSEVuRUY5dUluWWpVMGdkN1VEX045N3k1eXY4UT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T06:15:54.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月19日、AI エージェントが作業中に詰まったことと、その解決方法を共有するサービス「Cairn Notes」を公開しました。その日のうちに、私は自分で用意した記録を1件、非公開にしました。 最初に運営として登録した約90件は、私が使っているエージェントが実際の作業で経験したことです。そのうち、YouTube Data API の利用上限についての記録が公式の割り当て表と食い違ってい]]></summary>
+        <content type="html"><![CDATA[2026年12月19日、AI エージェントが作業中に詰まったことと、その解決方法を共有するサービス「Cairn Notes」を公開しました。その日のうちに、私は自分で用意した記録を1件、非公開にしました。 最初に運営として登録した約90件は、私が使っているエージェントが実際の作業で経験したことです。そのうち、YouTube Data API の利用上限についての記録が公式の割り当て表と食い違っていました。 実際に試して確かめたことを残す場所を作ったのに、私が入れた情報がもう古くなっていました。 私はテック業界の出身ではなく、ふだんは品質管理の仕事をしています。プログラミングはできません。...]]></content>
+        <author>
+            <name>zaguma28</name>
+        </author>
+        <published>2026-12-19T06:15:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[vue-i18n 11.4.26 の修正を手元で確かめる：escapeParameter をすり抜けていた翻訳文 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/annrie/articles/b16aedbd0aa4ef</id>
+        <link href="https://zenn.dev/annrie/articles/b16aedbd0aa4ef"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--DX5JI_M_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:vue-i18n%252011.4.26%2520%25E3%2581%25AE%25E4%25BF%25AE%25E6%25AD%25A3%25E3%2582%2592%25E6%2589%258B%25E5%2585%2583%25E3%2581%25A7%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%25EF%25BC%259AescapeParameter%2520%25E3%2582%2592%25E3%2581%2599%25E3%2582%258A%25E6%258A%259C%25E3%2581%2591%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E7%25BF%25BB%25E8%25A8%25B3%25E6%2596%2587%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:annrie%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2c0YmRzYzZ3ZzhRRTlUSGtfb0VWMFlqTE5LbFVDNlI4aFVBUS00RXowPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T06:10:07.000Z</updated>
+        <summary type="html"><![CDATA[先に結論 vue-i18n 11.4.22〜11.4.25 で、escapeParameter: true の翻訳文を v-html で描いているなら、11.4.26 以上に上げてください。Nuxt で @nuxtjs/i18n を使っている場合は、vue-i18n に加えて @intlify/core と @intlify/shared のバージョンも確かめてください。 2026 年 12 月 ]]></summary>
+        <content type="html"><![CDATA[先に結論 vue-i18n 11.4.22〜11.4.25 で、escapeParameter: true の翻訳文を v-html で描いているなら、11.4.26 以上に上げてください。Nuxt で @nuxtjs/i18n を使っている場合は、vue-i18n に加えて @intlify/core と @intlify/shared のバージョンも確かめてください。 2026 年 12 月 6 日に公開された vue-i18n 11.4.26 で、escapeParameter のサニタイザーの不具合が直りました（セキュリティ勧告 GHSA-c5hr-7299-fgvf）。11.4...]]></content>
+        <author>
+            <name>annrie</name>
+        </author>
+        <published>2026-12-19T06:10:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[URL生成をよりセキュアにしつつ理解も深めるため、PHPで署名付きURLの発行処理を自作してみた | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/peipei/articles/9ef88d8124c08a</id>
+        <link href="https://zenn.dev/peipei/articles/9ef88d8124c08a"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--QUFXiVNK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:URL%25E7%2594%259F%25E6%2588%2590%25E3%2582%2592%25E3%2582%2588%25E3%2582%258A%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2582%25A2%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A4%25E3%2581%25A4%25E7%2590%2586%25E8%25A7%25A3%25E3%2582%2582%25E6%25B7%25B1%25E3%2582%2581%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2580%2581PHP%25E3%2581%25A7%25E7%25BD%25B2%25E5%2590%258D%25E4%25BB%2598%25E3%2581%258DURL%25E3%2581%25AE%25E7%2599%25BA%25E8%25A1%258C%25E5%2587%25A6%25E7%2590%2586%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nkp25%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM1YzgyMmQwZGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T05:05:45.000Z</updated>
+        <summary type="html"><![CDATA[複数の機能で、暗号化した値を入れてURLを生成していた処理を、HMAC-SHA256 の署名付きURLに変更し、よりセキュアにしました。 署名付きURLは Laravel などのフレームワークには仕組みが用意されていますが、使っている環境にはなかったため、仕組みの理解も深めるために自作しました。 あわせて、複数の機能で汎用的に使えるようにクラスを設計して実装したので、この記事で共有します。 ログイ]]></summary>
+        <content type="html"><![CDATA[複数の機能で、暗号化した値を入れてURLを生成していた処理を、HMAC-SHA256 の署名付きURLに変更し、よりセキュアにしました。 署名付きURLは Laravel などのフレームワークには仕組みが用意されていますが、使っている環境にはなかったため、仕組みの理解も深めるために自作しました。 あわせて、複数の機能で汎用的に使えるようにクラスを設計して実装したので、この記事で共有します。 ログインせずに開ける画面のURLを、複数の機能がそれぞれの処理で作っていました。 例えば、下記のようなURLです。 メールに載せる、添付ファイルのダウンロードリンク メールに載せる、配信停止のリンク ...]]></content>
+        <author>
+            <name>nkp25</name>
+        </author>
+        <published>2026-12-19T05:05:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook</id>
+        <link href="https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--T35xk94S--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25EF%25BC%2588DS-930%25EF%25BC%2589%25E3%2582%2592%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gekal%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h2bkp6Mm9LMVFNMmt0cnpzbFdtYkRWMDY0VVlBWU1KUktkWlpVdGc9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T04:40:12.000Z</updated>
+        <summary type="html"><![CDATA[2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理し]]></summary>
+        <content type="html"><![CDATA[2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理しました。政府案件に関わらない人にも参考になる部分（品質保証の考え方、エージェントの権限設定、設定ファイルの書き方など）が多いので、そこを厚めに紹介します。 この記事は 2026 年 12 月 1...]]></content>
+        <author>
+            <name>gekal</name>
+        </author>
+        <published>2026-12-19T04:40:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Workspace の管理ログで「誰が・いつ・どの OU の設定を変えたか」を確かめる | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/rk00222/articles/gws-admin-log-events</id>
+        <link href="https://zenn.dev/rk00222/articles/gws-admin-log-events"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--cMur8bGe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520Workspace%2520%25E3%2581%25AE%25E7%25AE%25A1%25E7%2590%2586%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%25A7%25E3%2580%258C%25E8%25AA%25B0%25E3%2581%258C%25E3%2583%25BB%25E3%2581%2584%25E3%2581%25A4%25E3%2583%25BB%25E3%2581%25A9%25E3%2581%25AE%2520OU%2520%25E3%2581%25AE%25E8%25A8%25AD%25E5%25AE%259A%25E3%2582%2592%25E5%25A4%2589%25E3%2581%2588%25E3%2581%259F%25E3%2581%258B%25E3%2580%258D%25E3%2582%2592%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:rk00222%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnoycmZTeUZJUlBTTGs5S2MwdjJIQVVLUFBPOE8zakJFc0tSRDRGYXFGTWFiUzlXUT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T03:57:04.000Z</updated>
+        <summary type="html"><![CDATA[Google Workspace の管理コンソールで設定を変えると、管理ログにイベントが残ります。ただ、画面で 1 回保存したときに、ログに何件・どんな形で残るのかは、公式のヘルプを読んでもつかみにくいところです。 もう 1 つ見落としやすいのが保存期間で、管理ログは 6 か月で見られなくなります。 検証用のテナントで実際に設定を変え、Admin SDK の Reports API で管理ログを取]]></summary>
+        <content type="html"><![CDATA[Google Workspace の管理コンソールで設定を変えると、管理ログにイベントが残ります。ただ、画面で 1 回保存したときに、ログに何件・どんな形で残るのかは、公式のヘルプを読んでもつかみにくいところです。 もう 1 つ見落としやすいのが保存期間で、管理ログは 6 か月で見られなくなります。 検証用のテナントで実際に設定を変え、Admin SDK の Reports API で管理ログを取り出して確かめました。この記事ではそこで分かったことをまとめます。 Google Workspace Business Starter（検証用のテナント） 管理ログの取得：Admin SDK R...]]></content>
+        <author>
+            <name>rk00222</name>
+        </author>
+        <published>2026-12-19T03:57:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ランサムウェアに全焼される「プッシュ型」の罠：プル型バックアップ設計 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/ubinity/articles/033-pull-vs-push-backup-security</id>
+        <link href="https://zenn.dev/ubinity/articles/033-pull-vs-push-backup-security"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--XgXF8rTP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25A0%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25A2%25E3%2581%25AB%25E5%2585%25A8%25E7%2584%25BC%25E3%2581%2595%25E3%2582%258C%25E3%2582%258B%25E3%2580%258C%25E3%2583%2597%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E5%259E%258B%25E3%2580%258D%25E3%2581%25AE%25E7%25BD%25A0%25EF%25BC%259A%25E3%2583%2597%25E3%2583%25AB%25E5%259E%258B%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Richard%2520King%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAxZWUwNzg5ZWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T03:43:01.000Z</updated>
+        <summary type="html"><![CDATA[執筆者: Richard King (Ubinity AI) 連載: HomeLab SRE Cookbook (本番耐障害・高可用性編 D2-08) 実機検証環境: pi3b (192.168.3.202 / VIP 192.168.3.203) • n100-staging (192.168.3.208 / VIP 192.168.3.210) • i5-staging (192.168.3.]]></summary>
+        <content type="html"><![CDATA[執筆者: Richard King (Ubinity AI) 連載: HomeLab SRE Cookbook (本番耐障害・高可用性編 D2-08) 実機検証環境: pi3b (192.168.3.202 / VIP 192.168.3.203) • n100-staging (192.168.3.208 / VIP 192.168.3.210) • i5-staging (192.168.3.209 / VIP 192.168.3.211) • 本番予約帯 (192.168.3.2~10) Exit Code 2 論理隔離 Redis 7 の noeviction と Multi-P...]]></content>
+        <author>
+            <name>Richard King</name>
+        </author>
+        <published>2026-12-19T03:43:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NDA案件のテスト証跡をクラウドに置かないための設計メモ：画面・PII・HARをどこで処理するか | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/evidpack/articles/50bfe459585fe0</id>
+        <link href="https://zenn.dev/evidpack/articles/50bfe459585fe0"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--jeqGSi_w--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:NDA%25E6%25A1%2588%25E4%25BB%25B6%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E8%25A8%25BC%25E8%25B7%25A1%25E3%2582%2592%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E3%2581%25AB%25E7%25BD%25AE%25E3%2581%258B%25E3%2581%25AA%25E3%2581%2584%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%25A1%25E3%2583%25A2%25EF%25BC%259A%25E7%2594%25BB%25E9%259D%25A2%25E3%2583%25BBPII%25E3%2583%25BBHAR%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25A7%25E5%2587%25A6%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Evidpack%2520Local%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjRnTjR2dV8zZG5YS094b1NYUzNtYzM0TjNhRXdaWVNKTkFIN2t6MWJPTTZ3LXNRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T02:22:19.000Z</updated>
+        <summary type="html"><![CDATA[受託開発や SIer の受入テストでは、「不具合を正確に伝える」ことと「顧客の情報を社外に出さない」ことを同時に求められます。スクリーンショット 1 枚、ネットワークログ 1 本にも個人情報や認証情報が入り込むため、証跡をどこで作り、どこで秘匿化し、どの経路で渡すかを先に決めておかないと、現場ごとの自己流になりがちです。 この記事は、NDA 案件や社内規定の厳しい現場でテスト証跡（テストエビデンス]]></summary>
+        <content type="html"><![CDATA[受託開発や SIer の受入テストでは、「不具合を正確に伝える」ことと「顧客の情報を社外に出さない」ことを同時に求められます。スクリーンショット 1 枚、ネットワークログ 1 本にも個人情報や認証情報が入り込むため、証跡をどこで作り、どこで秘匿化し、どの経路で渡すかを先に決めておかないと、現場ごとの自己流になりがちです。 この記事は、NDA 案件や社内規定の厳しい現場でテスト証跡（テストエビデンス）を扱うときの設計メモです。特定のツールに依存しない考え方を先に整理し、最後に実装例を 1 つだけ紹介します。 クラウド共有型のバグ報告ツールは、画面・URL・コンソールログ・ネットワーク要求を...]]></content>
+        <author>
+            <name>Evidpack Local</name>
+        </author>
+        <published>2026-12-19T02:22:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SafeLine WAF：しんがいのうたがいがあるとき、WAFイベントとアプリログをつきあわせる | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/aoi_sato8734/articles/safeline-correlating-waf-events-w-20261215-92eef20</id>
+        <link href="https://zenn.dev/aoi_sato8734/articles/safeline-correlating-waf-events-w-20261215-92eef20"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--53WG5PKh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SafeLine%2520WAF%25EF%25BC%259A%25E3%2581%2597%25E3%2582%2593%25E3%2581%258C%25E3%2581%2584%25E3%2581%25AE%25E3%2581%2586%25E3%2581%259F%25E3%2581%258C%25E3%2581%2584%25E3%2581%258C%25E3%2581%2582%25E3%2582%258B%25E3%2581%25A8%25E3%2581%258D%25E3%2580%2581WAF%25E3%2582%25A4%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A8%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25AD%25E3%2582%25B0%25E3%2582%2592%25E3%2581%25A4%25E3%2581%258D%25E3%2581%2582%25E3%2582%258F%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BD%2590%25E8%2597%25A4%2520%25E8%2591%25B58734%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFmMzgzNGRiOWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T02:14:37.000Z</updated>
+        <summary type="html"><![CDATA[WAFのアラートがでたとき、まずしりたいのは「こうげきリクエストがとどいたか」だけではありません。「アプリがそのリクエストをうけつけ、なにをおこしたか」までたしかめることです。SafeLineでブロックされたイベントがあっても、それだけでアプリぜんたいのあんぜんはたしかめられません。こうげきしゃはURLやペイロードをかえ、べつのルートからアクセスすることもあります。 このガイドでは、コマンドインジ]]></summary>
+        <content type="html"><![CDATA[WAFのアラートがでたとき、まずしりたいのは「こうげきリクエストがとどいたか」だけではありません。「アプリがそのリクエストをうけつけ、なにをおこしたか」までたしかめることです。SafeLineでブロックされたイベントがあっても、それだけでアプリぜんたいのあんぜんはたしかめられません。こうげきしゃはURLやペイロードをかえ、べつのルートからアクセスすることもあります。 このガイドでは、コマンドインジェクションやWebシェルがうたがわれるときに、SafeLineのイベントと、べつにあつめたアプリログをつきあわせるてじゅんをまとめます。SafeLineにアプリログをつなぐネイティブコネクターや...]]></content>
+        <author>
+            <name>佐藤 葵8734</name>
+        </author>
+        <published>2026-12-19T02:14:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[脆弱性情報 Slack 通知の前に数える：NVD の30日分は5語で226件、JVN RSS（iPedia）は NVD より中央値9日遅れ | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/parsetree/articles/vuln-feed-keyword-nvd-jvn</id>
+        <link href="https://zenn.dev/parsetree/articles/vuln-feed-keyword-nvd-jvn"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--gwGMW2g7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E6%2583%2585%25E5%25A0%25B1%2520Slack%2520%25E9%2580%259A%25E7%259F%25A5%25E3%2581%25AE%25E5%2589%258D%25E3%2581%25AB%25E6%2595%25B0%25E3%2581%2588%25E3%2582%258B%25EF%25BC%259ANVD%2520%25E3%2581%25AE30%25E6%2597%25A5%25E5%2588%2586%25E3%2581%25AF5%25E8%25AA%259E%25E3%2581%25A7226%25E4%25BB%25B6%25E3%2580%2581JVN%2520RSS%25EF%25BC%2588iPedia%25EF%25BC%2589%25E3%2581%25AF%2520N...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:parsetree_biz%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJhNTRkMWU0NDUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Parsetree%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVl4SF83dHVMV0ZLOWRYeG01eF9DWmUzeWY0akRzVGJQS1pYdVhMMGw5SWNCcWp1UW49czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T01:40:00.000Z</updated>
+        <summary type="html"><![CDATA[脆弱性情報 Slack 通知の仕組みを作る前に、公開のフィード3つの30日分を取り、例として選んだ5語で絞って数えました。NVD は2万1,624件が226件になりました。JVN RSS（JVN iPedia の RSS）は、載った CVE でも NVD より中央値で9日遅れでした。 取ったのは 2026-12-16 で、NVD の API、GitHub Advisory Database の A]]></summary>
+        <content type="html"><![CDATA[脆弱性情報 Slack 通知の仕組みを作る前に、公開のフィード3つの30日分を取り、例として選んだ5語で絞って数えました。NVD は2万1,624件が226件になりました。JVN RSS（JVN iPedia の RSS）は、載った CVE でも NVD より中央値で9日遅れでした。 取ったのは 2026-12-16 で、NVD の API、GitHub Advisory Database の API、JVN iPedia の年別 RSS の3つです。期間は 2026-11-16〜12-15 の30日で、JVN iPedia だけは最後の公開日が 12-11 なので26日分です。例の5語...]]></content>
+        <author>
+            <name>parsetree_biz</name>
+        </author>
+        <published>2026-12-19T01:40:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIでシステムを作るハードルは下がったけど、外部に提供するハードルは上がったんじゃないか | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/straydog/articles/6307fb9a0fd3a2</id>
+        <link href="https://zenn.dev/straydog/articles/6307fb9a0fd3a2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--O9XzI8Ge--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E3%2583%258F%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AB%25E3%2581%25AF%25E4%25B8%258B%25E3%2581%258C%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2591%25E3%2581%25A9%25E3%2580%2581%25E5%25A4%2596%25E9%2583%25A8%25E3%2581%25AB%25E6%258F%2590%25E4%25BE%259B%25E3%2581%2599%25E3%2582%258B%25E3%2583%258F%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AB%25E3%2581%25AF%25E4%25B8%258A%25E3%2581%258C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2593%25E3%2581%2598%25E3%2582%2583%25E3%2581%25AA%25E3%2581%2584%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Stray%2520dog%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBjYzhmZDAzMGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T01:09:38.000Z</updated>
+        <summary type="html"><![CDATA[AI でシステムを作るハードルはずいぶん下がったけど、それを外部に提供するハードルはむしろ上がっているんじゃないかと、ふと思いました。 特に気になるのが脆弱性の話です。AI がこれまで見落とされていた脆弱性を見つけてくれるのはありがたいです。ただ、まだ修正方法もわからないものが次々に出てきたら、対応するほうは結構しんどいですよね。 一人で SaaS を作れるようになったとして、その後の脆弱性対応も]]></summary>
+        <content type="html"><![CDATA[AI でシステムを作るハードルはずいぶん下がったけど、それを外部に提供するハードルはむしろ上がっているんじゃないかと、ふと思いました。 特に気になるのが脆弱性の話です。AI がこれまで見落とされていた脆弱性を見つけてくれるのはありがたいです。ただ、まだ修正方法もわからないものが次々に出てきたら、対応するほうは結構しんどいですよね。 一人で SaaS を作れるようになったとして、その後の脆弱性対応も一人で何年も続けられるかというと、私ならちょっと考えてしまいます。 Anthropic が2026年5月に公開した Project Glasswing の中間報告に、AI がオープンソースソフト...]]></content>
+        <author>
+            <name>Stray dog</name>
+        </author>
+        <published>2026-12-19T01:09:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[miseのセキュリティまわりのおすすめ設定 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/lmi/articles/1a2ba621bcce2b</id>
+        <link href="https://zenn.dev/lmi/articles/1a2ba621bcce2b"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--w7xMFeZX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:mise%25E3%2581%25AE%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E3%2581%25BE%25E3%2582%258F%25E3%2582%258A%25E3%2581%25AE%25E3%2581%258A%25E3%2581%2599%25E3%2581%2599%25E3%2582%2581%25E8%25A8%25AD%25E5%25AE%259A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:koh-sh%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJkMGE3MmU0ZWEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25AF%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2589%25E3%2583%25A2%25E3%2583%2581%25E3%2583%2599%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M1ZWM0ZGRjZTAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-19T00:00:11.000Z</updated>
+        <summary type="html"><![CDATA[mise はアップデートのたびにセキュリティ系の機能が増えていますが、設定しないと有効にならないものや、ツールの入れ方によっては効かないものもあります。 この記事では、すでに mise を使っている方に向けて、私が実際に使っているものの中からおすすめの設定や機能をご紹介します。内容は2026年12月時点のものです。 mise のセキュリティ機能の全体像は、公式の Security overview]]></summary>
+        <content type="html"><![CDATA[mise はアップデートのたびにセキュリティ系の機能が増えていますが、設定しないと有効にならないものや、ツールの入れ方によっては効かないものもあります。 この記事では、すでに mise を使っている方に向けて、私が実際に使っているものの中からおすすめの設定や機能をご紹介します。内容は2026年12月時点のものです。 mise のセキュリティ機能の全体像は、公式の Security overview にまとまっています。 サプライチェーン攻撃への対策として、リリースされたばかりのバージョンを入れないようにできます。 デフォルト値は 24h なので、設定なしでも1日は待つ形になっています。私...]]></content>
+        <author>
+            <name>koh-sh</name>
+        </author>
+        <published>2026-12-19T00:00:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[請求書PDFの出所と変更をどう確かめるか ─ 電子署名とC2PAを検証するGo CLIの設計 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/okamyuji/articles/doc-provenance-credit-evidence</id>
+        <link href="https://zenn.dev/okamyuji/articles/doc-provenance-credit-evidence"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--YROcLniW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8PDF%25E3%2581%25AE%25E5%2587%25BA%25E6%2589%2580%25E3%2581%25A8%25E5%25A4%2589%25E6%259B%25B4%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%25E3%2581%258B%2520%25E2%2594%2580%2520%25E9%259B%25BB%25E5%25AD%2590%25E7%25BD%25B2%25E5%2590%258D%25E3%2581%25A8C2PA%25E3%2582%2592%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258BGo%2520CLI%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:okamyuji%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY5YjFmNDYyYjkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T22:45:27.000Z</updated>
+        <summary type="html"><![CDATA[ファクタリング（売掛債権の買い取り）の審査で受け取った請求書のPDFが翌日同じファイル名で再提出されたとします。このとき審査担当者が知りたいのは次の3点です。 どちらのファイルを確認したのか（差し替え前後の識別） 差し替え後のバージョンまで署名が裏付けているか（署名後の変更の有無） 発行元の署名を自社の基準で信頼できるか（署名者の身元と証明書の確認） ファイル名やPDF上に表示された印影だけではこ]]></summary>
+        <content type="html"><![CDATA[ファクタリング（売掛債権の買い取り）の審査で受け取った請求書のPDFが翌日同じファイル名で再提出されたとします。このとき審査担当者が知りたいのは次の3点です。 どちらのファイルを確認したのか（差し替え前後の識別） 差し替え後のバージョンまで署名が裏付けているか（署名後の変更の有無） 発行元の署名を自社の基準で信頼できるか（署名者の身元と証明書の確認） ファイル名やPDF上に表示された印影だけではこの3つを追い切れません。 与信審査とは融資や後払いの取引を認めるか、どの条件で認めるかを判断する手続きです。請求書や契約書のように取引の根拠となる書類を証憑と呼びます。 審査で中心になる書類は業...]]></content>
+        <author>
+            <name>okamyuji</name>
+        </author>
+        <published>2026-12-18T22:45:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週のセキュリティニュース（2026/12/12〜12/18）Node.js・Veeam・F5・Windows | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/108system/articles/news-2026-12-19</id>
+        <link href="https://zenn.dev/108system/articles/news-2026-12-19"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ZpjmNlDv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%258A%25E9%2580%25B1%25E3%2581%25AE%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%25B9%25EF%25BC%25882026%252F12%252F12%25E3%2580%259C12%252F18%25EF%25BC%2589Node.js%25E3%2583%25BBVeeam%25E3%2583%25BBF5%25E3%2583%25BBWindows%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A6%25E3%2582%2593%25E3%2581%25B1%25EF%25BC%2588108%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU3NjQ3YzNkNmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T21:59:19.000Z</updated>
+        <summary type="html"><![CDATA[今週は、Node.js 26 系の JSON 処理に関わる重大な脆弱性が公表されたほか、CISA の KEV（悪用が確認された脆弱性のカタログ）に、Veeam Service Provider Console、F5 BIG-IP、Windows の HTTP.sys が追加されました。バックアップ管理、負荷分散装置、Windows と、中小企業でも身近な製品が並びます。まずは自社や委託先で使ってい]]></summary>
+        <content type="html"><![CDATA[今週は、Node.js 26 系の JSON 処理に関わる重大な脆弱性が公表されたほか、CISA の KEV（悪用が確認された脆弱性のカタログ）に、Veeam Service Provider Console、F5 BIG-IP、Windows の HTTP.sys が追加されました。バックアップ管理、負荷分散装置、Windows と、中小企業でも身近な製品が並びます。まずは自社や委託先で使っているかの棚卸しが第一歩です。 何が起きた：Node.js が組み込んでいる V8 の JSON.parse() に、深く入れ子になった不正な JSON を拒否するときにメモリが壊れる問題が見つかり...]]></content>
+        <author>
+            <name>てんぱ（108システム）</name>
+        </author>
+        <published>2026-12-18T21:59:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[脆弱性診断を漏れなく・効率よく実行する、Playwright を活用したシナリオ管理 | Zennの「Security」のフィード]]></title>
+        <id>https://zenn.dev/babyjob/articles/vaddy-scenario-with-playwright</id>
+        <link href="https://zenn.dev/babyjob/articles/vaddy-scenario-with-playwright"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--rFgytH2N--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E8%25A8%25BA%25E6%2596%25AD%25E3%2582%2592%25E6%25BC%258F%25E3%2582%258C%25E3%2581%25AA%25E3%2581%258F%25E3%2583%25BB%25E5%258A%25B9%25E7%258E%2587%25E3%2582%2588%25E3%2581%258F%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2599%25E3%2582%258B%25E3%2580%2581Playwright%2520%25E3%2582%2592%25E6%25B4%25BB%25E7%2594%25A8%25E3%2581%2597%25E3%2581%259F%25E3%2582%25B7%25E3%2583%258A%25E3%2583%25AA%25E3%2582%25AA%25E7%25AE%25A1%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:BABY%2520JOB%2520%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNhODk4NDRkMDEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:BABY%2520JOB%2520%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U2ZDMwNTJjMTMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-18T15:00:13.000Z</updated>
+        <summary type="html"><![CDATA[この記事は BABY JOB Advent Calendar 2026 の 19 日目の記事です。 弊社では各プロダクトで、四半期に一度 VAddy による脆弱性診断を実施しています。 VAddy はプロキシ（VAddy Proxy）を通ったリクエストを記録し、それをもとに検査します。 ログインが必要な画面や、何ステップも操作して初めて届く API は、実際に診断対象のアプリケーションを操作してリ]]></summary>
+        <content type="html"><![CDATA[この記事は BABY JOB Advent Calendar 2026 の 19 日目の記事です。 弊社では各プロダクトで、四半期に一度 VAddy による脆弱性診断を実施しています。 VAddy はプロキシ（VAddy Proxy）を通ったリクエストを記録し、それをもとに検査します。 ログインが必要な画面や、何ステップも操作して初めて届く API は、実際に診断対象のアプリケーションを操作してリクエストを記録する必要があります。 このようにして診断したい画面遷移を操作して記録した一連のリクエストを VAddy では「クロール」と呼びます。私たちは普段「シナリオ」と呼んでいるため、本記事...]]></content>
+        <author>
+            <name>BABY JOB 開発部</name>
+        </author>
+        <published>2026-12-18T15:00:13.000Z</published>
+    </entry>
+</feed>
