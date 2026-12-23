@@ -138,3 +138,5 @@ jobs:
       - run: npm run site-build
         timeout-minutes: 35
       - uses: ./.github/actions/save-feed-cache
+      - name: Prune unreferenced public thumbnails
+        run: node .github/scripts/prune-public-thumbnails.cjs
