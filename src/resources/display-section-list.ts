@@ -60,6 +60,7 @@ const SECTION_DISPLAY_ORDER = [
   'developersio',
   'gihyo',
   'codezine',
+  'markezine',
   'it-media-dedup',
   'it-media',
   'technoedge',

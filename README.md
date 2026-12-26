@@ -55,6 +55,8 @@
 
 CodeZineカテゴリ（`/rss/codezine/`）では、DeveloperZine・CodeZine・ProductZineの3つの公式RSSを集約します。購読先は`/rss/codezine/feeds/rss.xml`です。
 
+MarkeZineカテゴリ（`/rss/markezine/`）では、MarkeZine・EnterpriseZine・Biz/Zine・HRzineの4つの公式RSSを集約します。購読先は`/rss/markezine/feeds/rss.xml`です。
+
 ### 1.2. 集約対象の期間
 
 全体・セクションの新着集約は、公開日時が実行時点から過去8日間の範囲にある記事を対象とします。記事ごとの公開日時がないもの、期間外のもの、未来の日時を持つものは対象外です。画面上の「直近1週間」は、この集約結果から過去7日間の記事を表示します。
