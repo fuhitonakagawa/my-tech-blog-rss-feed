@@ -1,0 +1,905 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>GitHub Security Advisory - Translated Japanese｜企業テックブログRSS</title>
+        <link>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/</link>
+        <description>初回掲載順の通知用RSS。日次統計以外は元記事の公開日時を本文に記載します。</description>
+        <lastBuildDate>Thu, 24 Dec 2026 01:06:46 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <copyright>fuhitonakagawa/my-tech-blog-rss-feed</copyright>
+        <atom:link href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[wsgidav] WsgiDAV: 中間のsymlinkのエスケープはFilesystemProviderの原子格納容器を渡します | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-wm65-64rq-rh8r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wm65-64rq-rh8r</guid>
+            <pubDate>Thu, 24 Dec 2026 01:06:46 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 7:00:01（日本時間）
+
+WsgiDAV は、WSGI に基づく汎用かつ拡張可能な WebDAV サーバーです。 以前は、wsgidav/fs_dav_provider.py の FilesystemProvider は os.path.abspath で lexical root-containment check を実行し、follow_symlinks が false の場合、リーフパスコンポーネントがシンボリックリ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 7:00:01（日本時間）<br><br>WsgiDAV は、WSGI に基づく汎用かつ拡張可能な WebDAV サーバーです。 以前は、wsgidav/fs_dav_provider.py の FilesystemProvider は os.path.abspath で lexical root-containment check を実行し、follow_symlinks が false の場合、リーフパスコンポーネントがシンボリックリ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@novu/application-generic] は、 Novu:環境スコープ API キーは sibling-environment のワークフローを読むことができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f37j-mqhm-fvh9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f37j-mqhm-fvh9</guid>
+            <pubDate>Wed, 23 Dec 2026 21:06:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 4:16:05（日本時間）
+
+インフォメーション 環境スコープ化された API キーは、クエリパラメータで環境の ID を渡すことで、同じ組織の異なる環境に属するワークフローを読むことができます。 ワークフローは、環境が呼び出し主の組織に属しているだけを読み取り、統合がエンドポイントを強制する環境スコープガードを適用しません。 そのため、開発キーは、プロダクションワークフローのフル構成を読み込みます。 3.17.0 強化は、統]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 4:16:05（日本時間）<br><br>インフォメーション 環境スコープ化された API キーは、クエリパラメータで環境の ID を渡すことで、同じ組織の異なる環境に属するワークフローを読むことができます。 ワークフローは、環境が呼び出し主の組織に属しているだけを読み取り、統合がエンドポイントを強制する環境スコープガードを適用しません。 そのため、開発キーは、プロダクションワークフローのフル構成を読み込みます。 3.17.0 強化は、統</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@line/liff] 行/liff: DOM ベースのクロスサイトのスクリプト | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wppr-qmp4-w627</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wppr-qmp4-w627</guid>
+            <pubDate>Wed, 23 Dec 2026 21:06:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 1:07:59（日本時間）
+
+サマリーLIFF SDK バージョン 2.20.0 から 2.31.0 には、DOM ベースのクロスサイトスクリプティング (XSS) 脆弱性が含まれています。 ユーザーが外部ブラウザで特別に作成されたURLを開くと、影響を受けるLIFFアプリケーションのエンドポイントの起源で任意のJavaScriptを実行できます。 アプリケーションの状態と実装に依存する ImpactDepending は、攻]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 1:07:59（日本時間）<br><br>サマリーLIFF SDK バージョン 2.20.0 から 2.31.0 には、DOM ベースのクロスサイトスクリプティング (XSS) 脆弱性が含まれています。 ユーザーが外部ブラウザで特別に作成されたURLを開くと、影響を受けるLIFFアプリケーションのエンドポイントの起源で任意のJavaScriptを実行できます。 アプリケーションの状態と実装に依存する ImpactDepending は、攻</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] アクセス Claw: Trusted-host DNSチェックは、未指定のアドレスを認める可能性があります | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-72p2-79fg-pvph</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-72p2-79fg-pvph</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:44:16（日本時間）
+
+サマリーTrusted-host DNSチェックは、未指定のアドレスを認める可能性があります。 影響を受けたバージョンでは、OpenClaw の SSRF の宛先チェックにもかかわらず、0.0 または :: に解決された信頼できるホスト名がループバックサービスに接続できます。 このアドバイザリーは、信頼できるホストDNS再チェックを使用するフェッチを対象としています。 OpenClaw の信頼でき]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:44:16（日本時間）<br><br>サマリーTrusted-host DNSチェックは、未指定のアドレスを認める可能性があります。 影響を受けたバージョンでは、OpenClaw の SSRF の宛先チェックにもかかわらず、0.0 または :: に解決された信頼できるホスト名がループバックサービスに接続できます。 このアドバイザリーは、信頼できるホストDNS再チェックを使用するフェッチを対象としています。 OpenClaw の信頼でき</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] OpenClaw : Cron ツールは混合ケースコマンドペイロードを受け入れることができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:45:16（日本時間）
+
+サマリーCronツールは、混合ケースのコマンドペイロードを受け入れることができます。 影響を受けるバージョンでは、混合ケースのペイロードの種類は、エージェント・フェース・シェル・実行ガードを通過し、コマンド・ジョブに正規化することができます。 このアドバイザリーは、モデル・フェース・クロン・ツールによって作成または編集されたcronジョブにスコープ付けられます。 直接CLIおよび公認のゲートウェイ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:45:16（日本時間）<br><br>サマリーCronツールは、混合ケースのコマンドペイロードを受け入れることができます。 影響を受けるバージョンでは、混合ケースのペイロードの種類は、エージェント・フェース・シェル・実行ガードを通過し、コマンド・ジョブに正規化することができます。 このアドバイザリーは、モデル・フェース・クロン・ツールによって作成または編集されたcronジョブにスコープ付けられます。 直接CLIおよび公認のゲートウェイ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@enclave-vm/core] @enclave-vm/core: Sidecar ポリシー allowComposites: false はバイパスできます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5hp9-7522-fv96</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5hp9-7522-fv96</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:45（日本時間）
+
+リファレンスサイドカーが有効で、allowComposites: false (STICT および SECURE のデフォルト) で、 スクリプトは、 ホストが保存された参照のコンポジットを解決できます。 この方針は、コンポジットが解決する場所ではなく、+演算子によって構築される場所に適用されます。 詳細すべての参照はv2.18.0、libs/core/src/sidecar/reference-]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:45（日本時間）<br><br>リファレンスサイドカーが有効で、allowComposites: false (STICT および SECURE のデフォルト) で、 スクリプトは、 ホストが保存された参照のコンポジットを解決できます。 この方針は、コンポジットが解決する場所ではなく、+演算子によって構築される場所に適用されます。 詳細すべての参照はv2.18.0、libs/core/src/sidecar/reference-</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] アクセス 爪: グループ活性化の変更は、所有者の承認を省略することができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:45:48（日本時間）
+
+概要グループ活性化の変更は、所有者の承認を省略できます。 影響を受けるバージョンでは、認定の非所有者チャンネル送信者は、グループが言及ベースの活性化を必要とするかどうかを変更できます。 本アドバイザリーは、永続的/活動方針変更の範囲です。 セッションの存在や会話の所有権をセキュリティ境界にしません。失敗した制御は、チャネルトリガーポリシーを変更するための文書化された所有者の要件です。 Impact]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:45:48（日本時間）<br><br>概要グループ活性化の変更は、所有者の承認を省略できます。 影響を受けるバージョンでは、認定の非所有者チャンネル送信者は、グループが言及ベースの活性化を必要とするかどうかを変更できます。 本アドバイザリーは、永続的/活動方針変更の範囲です。 セッションの存在や会話の所有権をセキュリティ境界にしません。失敗した制御は、チャネルトリガーポリシーを変更するための文書化された所有者の要件です。 Impact</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] ドムチル: ネストされたフィード項目は、getFeed() のメディアオブジェクトをマルチプライします。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-67qx-9g9r-35qr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-67qx-9g9r-35qr</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:52（日本時間）
+
+htmlparser2 の parseFeed() を通じて、domutils の getFeed() で信頼できない入力から RSS や Atom フィードを読み込み、影響を受ける。 getFeed() は、任意の深さで項目とエントリ要素を収集し、各々の深さでメディア要素を収集しました。 別の項目にネストされた項目は、それぞれ独自の項目となり、その周りのすべての項目のために再びメディアが収集され]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:52（日本時間）<br><br>htmlparser2 の parseFeed() を通じて、domutils の getFeed() で信頼できない入力から RSS や Atom フィードを読み込み、影響を受ける。 getFeed() は、任意の深さで項目とエントリ要素を収集し、各々の深さでメディア要素を収集しました。 別の項目にネストされた項目は、それぞれ独自の項目となり、その周りのすべての項目のために再びメディアが収集され</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] OpenClaw : オープン シェルのファイルシステムミューテーションはパス検証を競うことができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-crg9-c62w-j2p5</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-crg9-c62w-j2p5</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:46:23（日本時間）
+
+概要オープン シェルファイルシステム変異は、パス検証を競うことができます。 影響を受けるバージョンでは、OpenClawがサンドボックスのパスセーフティチェックを完了した後、別のファイルシステムターゲットでmkdir、または名前を削除したり、名前を変更したりすることができます。 このアドバイザリーは、同時パス変更時にOpenShellのローカルミラーのミューテーションを対象としています。 ホストフ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:46:23（日本時間）<br><br>概要オープン シェルファイルシステム変異は、パス検証を競うことができます。 影響を受けるバージョンでは、OpenClawがサンドボックスのパスセーフティチェックを完了した後、別のファイルシステムターゲットでmkdir、または名前を削除したり、名前を変更したりすることができます。 このアドバイザリーは、同時パス変更時にOpenShellのローカルミラーのミューテーションを対象としています。 ホストフ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] アクセス Claw: ワークスペースクラウドSDKの引数は、Gmailのセットアップ中にコードを実行できます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5mrc-77hj-xjxv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5mrc-77hj-xjxv</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:43:47（日本時間）
+
+業務内容 クラウド SDK の引数は、Gmail の設定中にコードを実行できます。 影響を受けるバージョンでは、信頼できないワークスペース .env は CLOUDSDK_ を設定できます。 PYTHON_ARGS(ピソン) Gmail のセットアップは、その値を gcloud を起動するときに継承しました。そのランチャーは Python に引数として渡しました。 このアドバイザリーは、攻撃者制御]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:43:47（日本時間）<br><br>業務内容 クラウド SDK の引数は、Gmail の設定中にコードを実行できます。 影響を受けるバージョンでは、信頼できないワークスペース .env は CLOUDSDK_ を設定できます。 PYTHON_ARGS(ピソン) Gmail のセットアップは、その値を gcloud を起動するときに継承しました。そのランチャーは Python に引数として渡しました。 このアドバイザリーは、攻撃者制御</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] OpenClaw : ワークスペース dotenv ファイルは、プロバイダの認証情報を上書きできます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4pqj-3c56-5fqq</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4pqj-3c56-5fqq</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:46:54（日本時間）
+
+概要ワークスペース dotenv ファイルは、プロバイダの資格情報を上書きできます。 影響を受けるバージョンでは、低信託の発信者または構成された入力パスは、信頼できる境界内で残っているデータや資格情報を公開することができます。 このアドバイザリーは、名前付き機能と構成の範囲です。 OpenClaw の信頼できる演算子モデルを変更しません。認証されたゲートウェイ演算子、インストールされたプラグイン、]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:46:54（日本時間）<br><br>概要ワークスペース dotenv ファイルは、プロバイダの資格情報を上書きできます。 影響を受けるバージョンでは、低信託の発信者または構成された入力パスは、信頼できる境界内で残っているデータや資格情報を公開することができます。 このアドバイザリーは、名前付き機能と構成の範囲です。 OpenClaw の信頼できる演算子モデルを変更しません。認証されたゲートウェイ演算子、インストールされたプラグイン、</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sanitize-html] sanitize-html: SMIL属性名 エクストラコロンバイパス (例: &quot;xlink:href:x&quot;) javascript: URI 注射 (XSS); GHSA-374f-7chj-9948 の不完全な修正 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8g6g-w2rq-xcmc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8g6g-w2rq-xcmc</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:47:59（日本時間）
+
+サマリーサニタイズ-html 2.18.0 と 2.18.1 (latest) は、リンクの xlink:href を javascript に animate する SMIL &lt;animate&gt; または &lt;set&gt; 要素を 許可します。 属性名に 余分なコロン がある場合 URL は、例えば attributeName=&quot;xlink:href:x&quot; です。 2.18.0 修正 (GHSA-374]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:47:59（日本時間）<br><br>サマリーサニタイズ-html 2.18.0 と 2.18.1 (latest) は、リンクの xlink:href を javascript に animate する SMIL &lt;animate&gt; または &lt;set&gt; 要素を 許可します。 属性名に 余分なコロン がある場合 URL は、例えば attributeName=&quot;xlink:href:x&quot; です。 2.18.0 修正 (GHSA-374</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-Connector-python - [snowflake-Connector-python] - [snowflake-connector-python - [snowflake-connector-python] - [snowflake-python - [snowflake-Connector-python] - [snowflake-Connector-python - [s-python - [snowflake-python - [snowflake-Connector-python-python - [snowflake-python] - [s - [snow-python] - [snowflake-Connector-python-python - [snowflake-python-python - [snowflake-Connector-python - [snow- スノーフレークの運転者: ログインホストの検証前に生成されるワークロード・アイデンティティの証明 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-q57w-g8rw-8595</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q57w-g8rw-8595</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:45:53（日本時間）
+
+影響を受けた Snowflake ドライバーでは、WORKLOAD_IDENTITY 認証では、クラウドのワークロード・アイデンティティ・トークンをリクエストし、設定されたホストが Snowflake エンドポイントであることを検証せずにログインリクエストに添付します。 接続設定を変更できる攻撃者は、ドライバーが新しい認証をミントにし、制御するホストに送ることができます。 キャプチャされたトークン]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:45:53（日本時間）<br><br>影響を受けた Snowflake ドライバーでは、WORKLOAD_IDENTITY 認証では、クラウドのワークロード・アイデンティティ・トークンをリクエストし、設定されたホストが Snowflake エンドポイントであることを検証せずにログインリクエストに添付します。 接続設定を変更できる攻撃者は、ドライバーが新しい認証をミントにし、制御するホストに送ることができます。 キャプチャされたトークン</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[zeep] zeep: WS-Security のシグネチャー・ラッピング | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-26xg-pprf-xrpv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-26xg-pprf-xrpv</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:55（日本時間）
+
+サマリーゼップのWS-Securityシグネチャ認証(zeep.wsse.signature.Signature,MemorySignature, BinarySignature and validate_envelope())は、脆弱なtoXMLシグネチャーラッピング(XSW)です。 署名は、参照された要素に対して、暗号化的に有効であることを確認しましたが、それらの要素はアプリケーションプロセス]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:55（日本時間）<br><br>サマリーゼップのWS-Securityシグネチャ認証(zeep.wsse.signature.Signature,MemorySignature, BinarySignature and validate_envelope())は、脆弱なtoXMLシグネチャーラッピング(XSW)です。 署名は、参照された要素に対して、暗号化的に有効であることを確認しましたが、それらの要素はアプリケーションプロセス</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[オープンクロー] OpenClaw : message.action は、スプーフィングされた要求の実績を信頼できます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4wvr-f35r-f8w4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4wvr-f35r-f8w4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:44:44（日本時間）
+
+概要message.action は、スプーフィングされた要求者の実証を信頼できます。 影響を受けるバージョンでは、ID-Bearing Gateway デプロイメントの write-scoped 呼び出し子が、別の送信者の識別子をチャネル認証チェックに供給できます。 このアドバイザリーは、発信者本人とより狭いオペレータスコープを称えるゲートウェイ認証モードにスコープ付けられます。 Shared-]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:44:44（日本時間）<br><br>概要message.action は、スプーフィングされた要求者の実証を信頼できます。 影響を受けるバージョンでは、ID-Bearing Gateway デプロイメントの write-scoped 呼び出し子が、別の送信者の識別子をチャネル認証チェックに供給できます。 このアドバイザリーは、発信者本人とより狭いオペレータスコープを称えるゲートウェイ認証モードにスコープ付けられます。 Shared-</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[抽象統合モジュール] アブストラクト統合 モジュール:P2P層の特定の端の場合の保証脆弱性で許可されるIP | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-38q3-4r84-crr8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-38q3-4r84-crr8</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:43:09（日本時間）
+
+脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性は次のとおりです。 脆弱性 — allow_ips の空 = 全てを許可します (ライン 5714)CONFIRMED. ロジック:self.allowed_ips と ip が self.allowed_ips:return でない場合 ファルス allow_ips が空のセット(]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:43:09（日本時間）<br><br>脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性は次のとおりです。 脆弱性 — allow_ips の空 = 全てを許可します (ライン 5714)CONFIRMED. ロジック:self.allowed_ips と ip が self.allowed_ips:return でない場合 ファルス allow_ips が空のセット(</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] ドムチル: getElementById() と getElementById() でコールスタックをオーバーフローする、深くネストされたドキュメント | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5pwf-qwq7-cwxj</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5pwf-qwq7-cwxj</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:48:50（日本時間）
+
+domutilsのfindOne()、addOne()、またはgetElementById()で不信なHTMLまたはXML文書を検索するインパクトアプリケーションが影響されます。 これらの関数は、ドキュメントのレベルごとに再帰されるため、JavaScript 呼び出しスタックを深くネストしたドキュメントが強制され、それらは RangeError をスローします。 Node.js では、デフォルトの]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:48:50（日本時間）<br><br>domutilsのfindOne()、addOne()、またはgetElementById()で不信なHTMLまたはXML文書を検索するインパクトアプリケーションが影響されます。 これらの関数は、ドキュメントのレベルごとに再帰されるため、JavaScript 呼び出しスタックを深くネストしたドキュメントが強制され、それらは RangeError をスローします。 Node.js では、デフォルトの</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[抽象統合モジュール] アブストラクト統合 モジュール: ピクルスルはP2Pの層の保証脆弱性を荷を積みます | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cj6c-8r52-wgg4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cj6c-8r52-wgg4</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:44:18（日本時間）
+
+脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性には:Vulnerability — pickle.loads() が署名検証の前に含まれます(line 6797)CONFIRMED. 正確なシーケンスは:message = pickle.loads(data) # line 6797 — 最初の例は self._verify_s]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:44:18（日本時間）<br><br>脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性には:Vulnerability — pickle.loads() が署名検証の前に含まれます(line 6797)CONFIRMED. 正確なシーケンスは:message = pickle.loads(data) # line 6797 — 最初の例は self._verify_s</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@hono/aws-lambda](@hono/aws-lambda) は、 Hono: AWS Lambda アダプターは、チェックなしで `Host` ヘッダーをリクエスト URL に置き、Application Load Balancer の背後にあるパスの混乱につながる | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fchq-xxfc-3c5m</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fchq-xxfc-3c5m</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:47:27（日本時間）
+
+AWSの概要 Lambda アダプターは、リクエスト URL をビルドするテキストとして Host ヘッダーと path を結合し、 Host 値をチェックしなかった。 x/admin# などの値が、Hono のルートのパスを変更しました。 リクエストContext がない場合 domainName は、アダプターはホストヘッダーからホストを取ります。 アプリケーションロードバランサーからのイベン]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:47:27（日本時間）<br><br>AWSの概要 Lambda アダプターは、リクエスト URL をビルドするテキストとして Host ヘッダーと path を結合し、 Host 値をチェックしなかった。 x/admin# などの値が、Hono のルートのパスを変更しました。 リクエストContext がない場合 domainName は、アダプターはホストヘッダーからホストを取ります。 アプリケーションロードバランサーからのイベン</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[svglib] svglib: 比類のない再帰的断片拡張と内部による指数関数的なDoS &lt;image href=&quot;#...&quot;&gt; SvgRenderer.renderNode() のベクトル参照 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cmj4-5g24-pp37</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cmj4-5g24-pp37</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:37:47（日本時間）
+
+svglib &lt;= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) は、&lt;image xlink:href=&quot;#...&quot;&gt; / &lt;image href=&quot;#...&quot;&gt; 要素を解決し、再帰的に内部文書の断片をレンダリング (self.renderNode(target))) ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:37:47（日本時間）<br><br>svglib &lt;= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) は、&lt;image xlink:href=&quot;#...&quot;&gt; / &lt;image href=&quot;#...&quot;&gt; 要素を解決し、再帰的に内部文書の断片をレンダリング (self.renderNode(target))) </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] ドムチル: 深くネストされた文書や広い文書から多くのノードが、removeSubsets() で CPU の使用を過剰に引き起こす | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-42h4-gpjh-8xhf</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-42h4-gpjh-8xhf</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:50:56（日本時間）
+
+信頼できない HTML や XML ドキュメントの多くのノードを domutils&#39; removeSubsets() に渡す ImpactApplication が影響されます。 csss-select は、クエリが selectAll(query、nodes) や cheerio の .find() などのルートの配列を与えられたとき、コンテキストノードで呼び出します。 各ノードでは、remov]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:50:56（日本時間）<br><br>信頼できない HTML や XML ドキュメントの多くのノードを domutils&#39; removeSubsets() に渡す ImpactApplication が影響されます。 csss-select は、クエリが selectAll(query、nodes) や cheerio の .find() などのルートの配列を与えられたとき、コンテキストノードで呼び出します。 各ノードでは、remov</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[es-toolkit] es-toolkit `compat`````template` は、攻撃者制御のオプションを実行可能なソース(3つの注射部位)にコンパイルします。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-mc5p-3gj7-h877</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-mc5p-3gj7-h877</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:43:31（日本時間）
+
+es-toolkit/compat のサマリーテンプレートは JavaScript 関数の本体を文字列として組み立て、新しい関数でコンパイルします。 発信者のオプションオブジェクトから取得した3つの別々の値は、バリデーション:options なしでそのソースにスプライスされます。 変数 — 生成された関数のパラメータリストにオプションのキーをスプライスします。 import — パラメータ名opt]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:43:31（日本時間）<br><br>es-toolkit/compat のサマリーテンプレートは JavaScript 関数の本体を文字列として組み立て、新しい関数でコンパイルします。 発信者のオプションオブジェクトから取得した3つの別々の値は、バリデーション:options なしでそのソースにスプライスされます。 変数 — 生成された関数のパラメータリストにオプションのキーをスプライスします。 import — パラメータ名opt</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] ドムチル: 深くネストされた文書はテキスト抽出中にコールスタックをオーバーフローします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f3vc-4w2g-4762</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f3vc-4w2g-4762</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:49:00（日本時間）
+
+domutils&#39; getText(), textContent() または内部Text() で不信な HTML または XML 文書からテキストを抽出する ImpactApplication が影響されます。 これらの関数は、文書のレベルごとに一度呼び出されるので、深くネストされたドキュメントは JavaScript 呼び出しスタックを排気し、 RangeError をスローします。 Node.]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:49:00（日本時間）<br><br>domutils&#39; getText(), textContent() または内部Text() で不信な HTML または XML 文書からテキストを抽出する ImpactApplication が影響されます。 これらの関数は、文書のレベルごとに一度呼び出されるので、深くネストされたドキュメントは JavaScript 呼び出しスタックを排気し、 RangeError をスローします。 Node.</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[抽象統合モジュール] アブストラクト統合 モジュール:P2P層の制限されていない結合の保証脆弱性 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-qmjv-pqjf-57mh</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qmjv-pqjf-57mh</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:41:39（日本時間）
+
+脆弱性と影響 アブストラクト統合 モジュールはソケットによって基づくcommsを使用してP2P層の脆弱性が、脆弱性には次のものを含んでいます: 脆弱性 — 0.0.0.0 にバインド (ライン 6010)CONFIRMED. ベータ版のバインドレベルのIP制限はありません。 PatchesThe 問題は、他の関連脆弱性とともにパッチを当てています。このパッチは、0.8.2 で修正されます。→ PR]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:41:39（日本時間）<br><br>脆弱性と影響 アブストラクト統合 モジュールはソケットによって基づくcommsを使用してP2P層の脆弱性が、脆弱性には次のものを含んでいます: 脆弱性 — 0.0.0.0 にバインド (ライン 6010)CONFIRMED. ベータ版のバインドレベルのIP制限はありません。 PatchesThe 問題は、他の関連脆弱性とともにパッチを当てています。このパッチは、0.8.2 で修正されます。→ PR</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] ドムチル: 深くネストされた文書はfind() と findAll() は定形時間を取ります | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-qx47-vpjg-465w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qx47-vpjg-465w</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:49:10（日本時間）
+
+domutils の find() または findAll() で不信な HTML や XML のドキュメントを検索したり、find() (filter()、getElements()、getElementsByTagName()、getElementsByClassName() および getElementsByTagType() 上に構築されたヘルパーと一緒に、影響を受ける。 これらの関数は、]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:49:10（日本時間）<br><br>domutils の find() または findAll() で不信な HTML や XML のドキュメントを検索したり、find() (filter()、getElements()、getElementsByTagName()、getElementsByClassName() および getElementsByTagType() 上に構築されたヘルパーと一緒に、影響を受ける。 これらの関数は、</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[suricata-update] suricata-update: ルール アーカイブ パス traversal を使用すると、任意のファイル書き込みが可能 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:37:16（日本時間）
+
+Impactsuricata-update は、ダウンロードした規則のアーカイブの埋め込みファイル処理が、lua、filemd5、fileha1、fileha256などの規則キーワードで参照されたファイルの宛先パスを混在させなかった。 悪意のある tar または zip ルール アーカイブ は、 ../ を含むメンバーを参照できるため、 suricata-update は、設定されたルールディレク]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:37:16（日本時間）<br><br>Impactsuricata-update は、ダウンロードした規則のアーカイブの埋め込みファイル処理が、lua、filemd5、fileha1、fileha256などの規則キーワードで参照されたファイルの宛先パスを混在させなかった。 悪意のある tar または zip ルール アーカイブ は、 ../ を含むメンバーを参照できるため、 suricata-update は、設定されたルールディレク</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sqlparse] sqlparse: 生成された PHP のスニペットは、 unescaped`$` の補間を通してコードの注入を可能にします | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-xmww-55xg-h3vc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xmww-55xg-h3vc</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:37:19（日本時間）
+
+インフォメーション GHSA-3496-9g83-7v6xの修正は、両方の出力フィルタで引用する前にバックスラッシュをエスケープし、それが正しく反対に書かれていたバックスラッシュニュートラル化のプリミティブを閉じます。 ただし、2つの出力言語は対称ではありません。 ツイート Python の単一引用された文字列は、&#39; または未加工 newline 経由でのみエスケープできます。 PHP のダブルク]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:37:19（日本時間）<br><br>インフォメーション GHSA-3496-9g83-7v6xの修正は、両方の出力フィルタで引用する前にバックスラッシュをエスケープし、それが正しく反対に書かれていたバックスラッシュニュートラル化のプリミティブを閉じます。 ただし、2つの出力言語は対称ではありません。 ツイート Python の単一引用された文字列は、&#39; または未加工 newline 経由でのみエスケープできます。 PHP のダブルク</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[wcmatch] ワイルドカードマッチ: 複数の `**` でパターンに対する信頼できないパスを一致させると、ポリノミアルタイムのReDoS | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-5fhc-4v76-7q52</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5fhc-4v76-7q52</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:42:19（日本時間）
+
+インフォメーション GLOBSTAR フラグが有効になっている場合、**/src/**/test/**/*/*.py などの他のテキストで区切られた 3 つ以上のパターンに対して長いパスをマッチングすると、パスの長さの高出力として成長する時間がかかります。 数キロバイトのパスは、1つのCPUコアを数秒から数分間有効に保つことができます。 そのようなパターンに対する信頼できないパスにマッチするアプリ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:42:19（日本時間）<br><br>インフォメーション GLOBSTAR フラグが有効になっている場合、**/src/**/test/**/*/*.py などの他のテキストで区切られた 3 つ以上のパターンに対して長いパスをマッチングすると、パスの長さの高出力として成長する時間がかかります。 数キロバイトのパスは、1つのCPUコアを数秒から数分間有効に保つことができます。 そのようなパターンに対する信頼できないパスにマッチするアプリ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[postcss-selector-parser] ポストcss-selector-parser: セレクター解析におけるクアドラティックな複雑性によりCPUの排気が可能 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-67xj-gfww-g738</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-67xj-gfww-g738</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:42:51（日本時間）
+
+SummaryFour のコードパスは、セレクターの解析を行なっているので、10 バイトのクラフトセレクターは CPU コアを秒間占有できます(48 KB セレクターは 21 秒かかります)。 非信頼できるセレクターを同期的に解釈するサービスのみが公開されます。 信頼できるCSSでビルドタイムの使用は影響を受けません。 詳細これらのパスのそれぞれは、セレクターのすべての要素に対して、状態を蓄積する]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:42:51（日本時間）<br><br>SummaryFour のコードパスは、セレクターの解析を行なっているので、10 バイトのクラフトセレクターは CPU コアを秒間占有できます(48 KB セレクターは 21 秒かかります)。 非信頼できるセレクターを同期的に解釈するサービスのみが公開されます。 信頼できるCSSでビルドタイムの使用は影響を受けません。 詳細これらのパスのそれぞれは、セレクターのすべての要素に対して、状態を蓄積する</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[【本郷】 重複アドバイザリー: AWS Lambda アダプターは、チェックなしで `Host` ヘッダーをリクエスト URL に置き、アプリケーション負荷バランサーの背後にあるパス混乱につながる | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wh4w-qw73-cw25</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wh4w-qw73-cw25</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 9:34:49（日本時間）
+
+重複アドバイザリー GHSA-fchq-xxfc-3c5m の重複であるため、このアドバイザリーは撤退しました。 このリンクは、外部参照を保持するために維持されます。 元の記述 4.13.26 以前、および @hono/aws-lambda と @hono/lambda-edge が 1.0.3 以前は、リモート unauthenticated 攻撃者がホストヘッダに文字を注入することによってリク]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 9:34:49（日本時間）<br><br>重複アドバイザリー GHSA-fchq-xxfc-3c5m の重複であるため、このアドバイザリーは撤退しました。 このリンクは、外部参照を保持するために維持されます。 元の記述 4.13.26 以前、および @hono/aws-lambda と @hono/lambda-edge が 1.0.3 以前は、リモート unauthenticated 攻撃者がホストヘッダに文字を注入することによってリク</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] ドムチル: 深くネストされたノードの位置を比較すると、定形時間がかかります | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-pvqx-4ghw-x6gp</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-pvqx-4ghw-x6gp</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:48:30（日本時間）
+
+domutils の比較ドキュメントPosition() または uniqueSort() を不信な HTML または XML 文書のノード上で呼び出す ImpactApplication が影響されます。ComparDocumentPosition() は、各ノードの ancestors のチェーンを unshift() でビルドし、チェーン内のすべてのエントリを既に動かすので、2 つのノードを]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:48:30（日本時間）<br><br>domutils の比較ドキュメントPosition() または uniqueSort() を不信な HTML または XML 文書のノード上で呼び出す ImpactApplication が影響されます。ComparDocumentPosition() は、各ノードの ancestors のチェーンを unshift() でビルドし、チェーン内のすべてのエントリを既に動かすので、2 つのノードを</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pypdf] pypdf は、CMap エントリを作ったことで、メモリ使用量が制限されます。 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-vxwm-8m4v-3m2w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-vxwm-8m4v-3m2w</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:45:44（日本時間）
+
+Impactこの脆弱性を使用する攻撃者は、大きなメモリ使用率につながるPDFを作成することができます。 これは、入力を既に分割した後に、あまりにも大きなエントリが拒否されたファイルのcmapsをロードする必要があります。 パッチ これはpypdf==7.2.0で固定されています。 ワークアラウンド まだアップグレードできない場合は、PR #4531 から変更を適用することを検討してください。 参考]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:45:44（日本時間）<br><br>Impactこの脆弱性を使用する攻撃者は、大きなメモリ使用率につながるPDFを作成することができます。 これは、入力を既に分割した後に、あまりにも大きなエントリが拒否されたファイルのcmapsをロードする必要があります。 パッチ これはpypdf==7.2.0で固定されています。 ワークアラウンド まだアップグレードできない場合は、PR #4531 から変更を適用することを検討してください。 参考</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pnpm] pnpm v12 のグローバル仮想ストアのエスケープ: 依存性マニフェストバージョンパストラバースは、ストアの外にファイルを書き込みます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-jg5c-8mvg-5wph</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jg5c-8mvg-5wph</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:44:10（日本時間）
+
+インフォメーション Rust pnpm v12 では、依存パッケージをインストールします。 json 版の文字列は、グローバルな仮想ストアのスロットディレクトリに動詞をコピーし、パストラバーサルでチェックしません。 プロジェクトが enable-global-virtual-store=true で実行されると、新規またはresolving install (pnpm install with n]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:44:10（日本時間）<br><br>インフォメーション Rust pnpm v12 では、依存パッケージをインストールします。 json 版の文字列は、グローバルな仮想ストアのスロットディレクトリに動詞をコピーし、パストラバーサルでチェックしません。 プロジェクトが enable-global-virtual-store=true で実行されると、新規またはresolving install (pnpm install with n</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[mcp-shell-server] mcp-shell-server: 許可された `git` は、フィルタされていない `git -c` 設定キー (core.fsmonitor, diff.external) による任意のコマンド実行を許可します。 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-56qh-7rgp-wfgr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-56qh-7rgp-wfgr</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:41:25（日本時間）
+
+概要mcp-shell-server は、MCP クライアントのシェルコマンドを実行し、コマンド allowlist とコマンド引数の 1 つごとに安全を維持するために固執します。 このプロジェクトは、git が allowlist にある場合でも、任意のコマンドを実行するために使用することはできません。 その SECURITY.md は、デフォルト引数の硬化が拒否する「git -c alias.]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:41:25（日本時間）<br><br>概要mcp-shell-server は、MCP クライアントのシェルコマンドを実行し、コマンド allowlist とコマンド引数の 1 つごとに安全を維持するために固執します。 このプロジェクトは、git が allowlist にある場合でも、任意のコマンドを実行するために使用することはできません。 その SECURITY.md は、デフォルト引数の硬化が拒否する「git -c alias.</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[キーガードエクスプレス] KeyGuard Express は、org-scoped 管理者トークンのクロステナント認可バイパスを持っています。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f3h5-h6ch-chp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f3h5-h6ch-chp2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:37:00（日本時間）
+
+keyguard-express は 2 つの管理者トークンの役割をサポートしています: 所有者 (フルアクセス) と org_admin (単一の組織にスコープ付けされる). ミドルウェアは必要です OrgAccessは、呼び出しトークンがそれに割り当てられた組織を持っていたことを検証しました。組織が特定のリソースが動作していると一致することを検証していません。 その結果、次のエンドポイントは、]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:37:00（日本時間）<br><br>keyguard-express は 2 つの管理者トークンの役割をサポートしています: 所有者 (フルアクセス) と org_admin (単一の組織にスコープ付けされる). ミドルウェアは必要です OrgAccessは、呼び出しトークンがそれに割り当てられた組織を持っていたことを検証しました。組織が特定のリソースが動作していると一致することを検証していません。 その結果、次のエンドポイントは、</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/charts] の一覧 Vaadin Charts と同梱されている Highcharts ライブラリには複数の脆弱性があります。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-cfx6-c7xx-c77g</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cfx6-c7xx-c77g</guid>
+            <pubDate>Tue, 22 Dec 2026 05:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 9:15:23（日本時間）
+
+Vaadin Charts は Highcharts を厳密にバージョンに固定するので、Highcharts を独自にアップグレードすることで、これらの脆弱性を削除することはできません。 2026年9月29日に開示された6つの脆弱性Highsoftの5つは、バンドルされたバージョンのaccossに達します:オブジェクトに書きます。 ドットシリーズによる試作 キーパス、およびクロスサイトスクリプティ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 9:15:23（日本時間）<br><br>Vaadin Charts は Highcharts を厳密にバージョンに固定するので、Highcharts を独自にアップグレードすることで、これらの脆弱性を削除することはできません。 2026年9月29日に開示された6つの脆弱性Highsoftの5つは、バンドルされたバージョンのaccossに達します:オブジェクトに書きます。 ドットシリーズによる試作 キーパス、およびクロスサイトスクリプティ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ピロー] ピロー:イメージ 数学整数部とモデュロは、ハードウェア例外をトリガーできます | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-rr9w-vmjp-9cg9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rr9w-vmjp-9cg9</guid>
+            <pubDate>Tue, 22 Dec 2026 05:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 9:26:04（日本時間）
+
+概要ImageMath の整数とモデュロ演算子はゼロディバイザーに対してガードしますが、-1 に分けられた INT32_MIN に対しては、オーバーフローとハードウェア分割例外を増加させます。 INT32_MIN を運ぶモデ-I イメージは、加工した TIFF から入手できます。そのため、ImageMath の分岐または 1 オペランドに対する modulo を実行するアプリケーションはクラッシュ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 9:26:04（日本時間）<br><br>概要ImageMath の整数とモデュロ演算子はゼロディバイザーに対してガードしますが、-1 に分けられた INT32_MIN に対しては、オーバーフローとハードウェア分割例外を増加させます。 INT32_MIN を運ぶモデ-I イメージは、加工した TIFF から入手できます。そのため、ImageMath の分岐または 1 オペランドに対する modulo を実行するアプリケーションはクラッシュ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[cron-parser] cron-parser: CronExpressionParser.parse() では、CronExpressionParser.parse() ツイート | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-r9w7-75q6-r884</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r9w7-75q6-r884</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:41:27（日本時間）
+
+インフォメーション 単一のフィールドがワイルドカードリストトークン(*、*、*、...)を繰り返すクラフトされたcron式は、CronExpressionParser.parse()がフィールドをパース時に拡張し、入力バイト(8バイト/エレメントで240×メモリ)あたりの30要素の配列に、長さのorelementキャップはありません。 A 〜1.6 MB 式は、1synchronous 呼び出しで]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:41:27（日本時間）<br><br>インフォメーション 単一のフィールドがワイルドカードリストトークン(*、*、*、...)を繰り返すクラフトされたcron式は、CronExpressionParser.parse()がフィールドをパース時に拡張し、入力バイト(8バイト/エレメントで240×メモリ)あたりの30要素の配列に、長さのorelementキャップはありません。 A 〜1.6 MB 式は、1synchronous 呼び出しで</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[プローブサイズ] プローブ画像サイズ WebP ストリームパーサーは、攻撃者決定 EXIF チャンクを制限せずにバッファします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5v8x-rm7w-m4c7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5v8x-rm7w-m4c7</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:55:17（日本時間）
+
+AploSec で発見し、実行で確認します。 ストリームと URL パスでは、長さ 0xFFFFFFFFF0 の EXIF チャンクを宣言する WebP ファイルが、そのチャンクを待ちながら、パーサのバッファを受け取り、プローブが解決しません。 テストでは、住民メモリの1,564MBの1,564MBを伝送しました。 感染したバージョンのprobe-image-size 7.4.0(npm最新、20]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:55:17（日本時間）<br><br>AploSec で発見し、実行で確認します。 ストリームと URL パスでは、長さ 0xFFFFFFFFF0 の EXIF チャンクを宣言する WebP ファイルが、そのチャンクを待ちながら、パーサのバッファを受け取り、プローブが解決しません。 テストでは、住民メモリの1,564MBの1,564MBを伝送しました。 感染したバージョンのprobe-image-size 7.4.0(npm最新、20</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] プローブ画像サイズの AVIF ストリームパーサは、攻撃者決定型 ftyp ボックスを制限せずにバッファします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-7pqp-3q23-mwr8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-7pqp-3q23-mwr8</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:55:04（日本時間）
+
+インフォメーション ストリームと URL パスでは、最初の ftyp ボックスが 0xFFFFFFF0 のサイズを宣言する AVIF ファイルでは、そのボックスを待ちながら、パーサバッファが受け取れ、プローブは解決しません。 試験では、800 MB が、住民メモリの 860 MB を付与しました。 感染したバージョンのprobe-image-size 7.4.0(npm最新、2026-08-15)]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:55:04（日本時間）<br><br>インフォメーション ストリームと URL パスでは、最初の ftyp ボックスが 0xFFFFFFF0 のサイズを宣言する AVIF ファイルでは、そのボックスを待ちながら、パーサバッファが受け取れ、プローブは解決しません。 試験では、800 MB が、住民メモリの 860 MB を付与しました。 感染したバージョンのprobe-image-size 7.4.0(npm最新、2026-08-15)</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[mysql2] mysql2: サーバーの NO_BACKSLASH_ESCAPES SQL モードの下の SQL 注射 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f763-mv98-7rv9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f763-mv98-7rv9</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 4:32:13（日本時間）
+
+MySQLサーバがNO_で動作する場合 バックラッシュ_エスケープ SQL モード、mysql2&#39;sclient-side escaping は安全で、接続に渡される値です。 query() は SQL インジェクションに拡張可能で、標準のパラメーター付きconnection.query(&#39;... WHERE x = ?&#39;, [値]) は、安全として信頼されるパターンです。 ルート原因: mysq]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 4:32:13（日本時間）<br><br>MySQLサーバがNO_で動作する場合 バックラッシュ_エスケープ SQL モード、mysql2&#39;sclient-side escaping は安全で、接続に渡される値です。 query() は SQL インジェクションに拡張可能で、標準のパラメーター付きconnection.query(&#39;... WHERE x = ?&#39;, [値]) は、安全として信頼されるパターンです。 ルート原因: mysq</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[数字] numcodecs: Pickleのコーデックでデータをデコードするときの任意のコード実行 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-jqc8-qjfv-5m6r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jqc8-qjfv-5m6r</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:57:01（日本時間）
+
+インフォメーション numcodecs.pickles は、 ピックルのコーデックは、ピクルスを呼び出してデータをデコードします。 入力バッファをロードします。 信頼できないピクルスデータをデシリアライズすることで、任意のコードデコードを実行できます。 Pickleのコーデックはデフォルトで登録され、配列のメタデータに保存されたコーデックのidから選択されるため、悪意のある craftedarra]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:57:01（日本時間）<br><br>インフォメーション numcodecs.pickles は、 ピックルのコーデックは、ピクルスを呼び出してデータをデコードします。 入力バッファをロードします。 信頼できないピクルスデータをデシリアライズすることで、任意のコードデコードを実行できます。 Pickleのコーデックはデフォルトで登録され、配列のメタデータに保存されたコーデックのidから選択されるため、悪意のある craftedarra</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] プローブ画像サイズのEXIFサブIFDファンアウトブロック(9.6 KB JPEG、23秒) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gvwc-5hr5-44p8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gvwc-5hr5-44p8</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:54:31（日本時間）
+
+AploSec で発見し、実行で確認します。 EXIFD が複数のサブ IFD タグでそれ自身を指す 9.6 KB JPEG がプローブを生成します。 約23秒間イベントループを同期します。 エントリー数が2倍になるごとに約15倍の費用が増加します。 同じコードは、プローブ(ストリーム)とプローブ(url)で動作します。 感染したバージョンのprobe-image-size 7.4.0(npm最新]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:54:31（日本時間）<br><br>AploSec で発見し、実行で確認します。 EXIFD が複数のサブ IFD タグでそれ自身を指す 9.6 KB JPEG がプローブを生成します。 約23秒間イベントループを同期します。 エントリー数が2倍になるごとに約15倍の費用が増加します。 同じコードは、プローブ(ストリーム)とプローブ(url)で動作します。 感染したバージョンのprobe-image-size 7.4.0(npm最新</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ujson] ujson は、再帰的 `default` で返されたオブジェクトを漏洩させます。 ハンドラ | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-8g3h-c45c-7pg3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8g3h-c45c-7pg3</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:56:07（日本時間）
+
+概要ultrajson は、失敗した ujson.dumps()/ujson.dump()/ujson.encode() は、デフォルト=ハンドラを使用し、ハンドラが再帰的に Ultrajson の再帰制限がキックされるまで、非シリアライズ可能なオブジェクトを返します。 Detailsultrajson のシリアライゼーション関数はオプションの default() 関数をとり、非シリアライズ可能な]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:56:07（日本時間）<br><br>概要ultrajson は、失敗した ujson.dumps()/ujson.dump()/ujson.encode() は、デフォルト=ハンドラを使用し、ハンドラが再帰的に Ultrajson の再帰制限がキックされるまで、非シリアライズ可能なオブジェクトを返します。 Detailsultrajson のシリアライゼーション関数はオプションの default() 関数をとり、非シリアライズ可能な</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/リッチテキストエディタ] Vaadinリッチテキストエディタビデオ埋め込みにより、保存されたクロスサイトスクリプトを有効にします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-25pm-c39m-65gr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-25pm-c39m-65gr</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:19:33（日本時間）
+
+インフォメーション ヴァアドイン リッチテキストエディタは、その値をエスケープせずに埋め込まれたビデオをエクスポートし、その結果のHTMLをライブDOMに解析します。そのため、コンテンツを開く人のブラウザで制作された埋め込みスクリプトが実行されます。 DetailsThe エディタは Quill 2.0.3 をバンドルし、ビデオの blot は、その値をエスケープせずにリンクに書き込みます。 hr]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:19:33（日本時間）<br><br>インフォメーション ヴァアドイン リッチテキストエディタは、その値をエスケープせずに埋め込まれたビデオをエクスポートし、その結果のHTMLをライブDOMに解析します。そのため、コンテンツを開く人のブラウザで制作された埋め込みスクリプトが実行されます。 DetailsThe エディタは Quill 2.0.3 をバンドルし、ビデオの blot は、その値をエスケープせずにリンクに書き込みます。 hr</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server] - [terriajs-server - [terriajs-server] - [terriajs-server] - [/ [terriajs-server] - [/ [terriajs-server] - [terriajs-server] - [/ [/ [/[/[/ja] テルリアJS Server は、サーバー側のリクエストを不完全な予約済み IP フィルタリングで強制的に許可します。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-r86g-382c-jjp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r86g-382c-jjp2</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:13:21（日本時間）
+
+blacklistedAddresses 配列は、すべての予約済みおよび特別目的 IPv4 および IPv6 範囲は含まれていません。 これにより、直接IP SSRFを特定の非グローバルアドレス空間にすることができます。 DetailsThe 現在のブラックリストには、一般的なプライベートレンジが含まれていますが、いくつかの重要なブロックを省略します。 IPv4 範囲を欠く 0.0.0.0/810]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:13:21（日本時間）<br><br>blacklistedAddresses 配列は、すべての予約済みおよび特別目的 IPv4 および IPv6 範囲は含まれていません。 これにより、直接IP SSRFを特定の非グローバルアドレス空間にすることができます。 DetailsThe 現在のブラックリストには、一般的なプライベートレンジが含まれていますが、いくつかの重要なブロックを省略します。 IPv4 範囲を欠く 0.0.0.0/810</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/icon] - プロフィール srcプロパティを介してロードされたSVGを介してVaadin Iconのクロスサイトスクリプト | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4j9p-q6f9-vmwg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4j9p-q6f9-vmwg</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:21:04（日本時間）
+
+Vaadin Iconのクロスサイトスクリプト。 SVG をフェッチし、Sanitization なしで Lit unsafeSVG でマークアップをレンダリングするので、SVG イベントハンドラ 属性は、アプリケーションが src を攻撃インフルエンサーされたデータにバインドしたときにアプリケーション起源のスクリプトを実行します。 Flow SvgIcon(srcコンストラクタ、setSrc)は]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:21:04（日本時間）<br><br>Vaadin Iconのクロスサイトスクリプト。 SVG をフェッチし、Sanitization なしで Lit unsafeSVG でマークアップをレンダリングするので、SVG イベントハンドラ 属性は、アプリケーションが src を攻撃インフルエンサーされたデータにバインドしたときにアプリケーション起源のスクリプトを実行します。 Flow SvgIcon(srcコンストラクタ、setSrc)は</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/component-base] バアドインチャートおよびコンポーネントベースディープマージヘルパーにおけるプロトタイプ汚染 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gwfx-7pfc-xg68</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gwfx-7pfc-xg68</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 6:45:35（日本時間）
+
+ヴァアドインチャートとバディンコンポーネントベースの深いマージヘルパーには、プロトタイプ汚染脆弱性が存在します。 オブジェクトをマージすると、アプリケーションはチャートの設定やコンポーネントの i18n プロパティに Object に制御しません。 プロトタイプは、実行中のアプリケーション内のすべてのオブジェクトに表示されたインジェクトされたプロパティを作る。 参照 https://vaadin.]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 6:45:35（日本時間）<br><br>ヴァアドインチャートとバディンコンポーネントベースの深いマージヘルパーには、プロトタイプ汚染脆弱性が存在します。 オブジェクトをマージすると、アプリケーションはチャートの設定やコンポーネントの i18n プロパティに Object に制御しません。 プロトタイプは、実行中のアプリケーション内のすべてのオブジェクトに表示されたインジェクトされたプロパティを作る。 参照 https://vaadin.</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ノード] Node.js: V8 の JSON パーサには、使用後フリー | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x786-6gw9-p85p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x786-6gw9-p85p</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 6:34:47（日本時間）
+
+V8 の JSON パーサでは、Node.js と同梱されている JavaScript エンジンは、malformed の入力破損プロセスメモリを有効化します。 JSON.parse() は、JsonParser::ParseJsonValue() 内の特定の深くネストされた、malformed 文書、反復的なパーサをヘッダせずに、いくつかの構文エラーパスから初期に返します。そのため、per-le]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 6:34:47（日本時間）<br><br>V8 の JSON パーサでは、Node.js と同梱されている JavaScript エンジンは、malformed の入力破損プロセスメモリを有効化します。 JSON.parse() は、JsonParser::ParseJsonValue() 内の特定の深くネストされた、malformed 文書、反復的なパーサをヘッダせずに、いくつかの構文エラーパスから初期に返します。そのため、per-le</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[getplumber/plumber] 配管工: 信頼できないリポジトリからリモートコード実行と任意のファイル読み込み | Security Advisory for Github Actions]]></title>
+            <link>https://github.com/advisories/GHSA-w2xj-4v44-6rqr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w2xj-4v44-6rqr</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:58:43（日本時間）
+
+プロフィール Plumberは、解析するリポジトリから設定とCIファイルを読み込みます。 配管工が信頼できないブランチに対して実行する場合、例えばフォークプルリクエストやマージリクエストパイプラインなど、それらのファイルは攻撃者によって制御されます。 2つの別々の欠陥は、プラムバー分析を実行するマシンでクラフト化されたリポジトリが機能することを可能にします。 CIで一番重要なことは 露出した回数は]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:58:43（日本時間）<br><br>プロフィール Plumberは、解析するリポジトリから設定とCIファイルを読み込みます。 配管工が信頼できないブランチに対して実行する場合、例えばフォークプルリクエストやマージリクエストパイプラインなど、それらのファイルは攻撃者によって制御されます。 2つの別々の欠陥は、プラムバー分析を実行するマシンでクラフト化されたリポジトリが機能することを可能にします。 CIで一番重要なことは 露出した回数は</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pretalx] pretalx: 組織のバックエンドに格納されたクロスサイトスクリプト | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-5948-5q78-cvg6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5948-5q78-cvg6</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:39:45（日本時間）
+
+概要 複数の保存されたクロスサイトスクリプティング(XSS)の問題により、オーガナイザーバックエンドを表示する別のユーザーのブラウザーで JavaScript を実行できます。 彼らは攻撃できる2つのクラスに分類されます。 クラスA:オーガナイザーへの提出者 提案書提出者(非特権者、自己登録者)は、後でその提案を閲覧したオーガナイザーまたは査読者のブラウザでJavaScriptを実行する提案でHT]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:39:45（日本時間）<br><br>概要 複数の保存されたクロスサイトスクリプティング(XSS)の問題により、オーガナイザーバックエンドを表示する別のユーザーのブラウザーで JavaScript を実行できます。 彼らは攻撃できる2つのクラスに分類されます。 クラスA:オーガナイザーへの提出者 提案書提出者(非特権者、自己登録者)は、後でその提案を閲覧したオーガナイザーまたは査読者のブラウザでJavaScriptを実行する提案でHT</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[モンゴル語] モニラベル: データストアのアップロードエンドポイントのパス横断では、任意のファイル書き込みが可能 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-qc22-rmgc-vg94</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qc22-rmgc-vg94</guid>
+            <pubDate>Thu, 17 Dec 2026 01:40:04 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 6:47:55（日本時間）
+
+もともと、https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622Solved ここで(https://github.com/Project-MONAI/MONAILabel/pull/1915)で@aws-sec-vdpによって報告され、正しいリポジトリでCVEを生成するために再報告しました。 ソ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 6:47:55（日本時間）<br><br>もともと、https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622Solved ここで(https://github.com/Project-MONAI/MONAILabel/pull/1915)で@aws-sec-vdpによって報告され、正しいリポジトリでCVEを生成するために再報告しました。 ソ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vite] Vite: リモート・コードの実行を許可するネットワークによって構成される開発サーバー | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-p4f5-76q4-ffq7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-p4f5-76q4-ffq7</guid>
+            <pubDate>Wed, 16 Dec 2026 20:06:24 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 2:26:37（日本時間）
+
+dev サーバーに HTTP リクエストを送信することで、任意のコードの実行が可能になりました。 次の条件にマッチする ImpactOnly アプリケーションは、Vite の dev サーバーをネットワークに明示的に explicitly に expuse します (-host または server.host config オプションを使用して)DetailsVite の 解決プラグインには __]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 2:26:37（日本時間）<br><br>dev サーバーに HTTP リクエストを送信することで、任意のコードの実行が可能になりました。 次の条件にマッチする ImpactOnly アプリケーションは、Vite の dev サーバーをネットワークに明示的に explicitly に expuse します (-host または server.host config オプションを使用して)DetailsVite の 解決プラグインには __</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vllm] vllm: 特大画像はサーバーのメモリを排出し、サービスを破壊できます | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-v267-gpq6-pvhv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-v267-gpq6-pvhv</guid>
+            <pubDate>Wed, 16 Dec 2026 20:06:24 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 3:30:48（日本時間）
+
+インフォメーション vLLMマルチモーダルイメージローダーは、過度な寸法でイメージをデコードするときにサーバーメモリを排気することができます。 ユーザが指定した画像を受け入れる展開が影響されます。 DetailsThe loader は、ピローで画像を開き、vLLM ピクセルの制限を強制することなく正規化とピクセルのデコードに進みます。 解読は、エンコードされたファイル占有よりも大幅にメモリを割り]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 3:30:48（日本時間）<br><br>インフォメーション vLLMマルチモーダルイメージローダーは、過度な寸法でイメージをデコードするときにサーバーメモリを排気することができます。 ユーザが指定した画像を受け入れる展開が影響されます。 DetailsThe loader は、ピローで画像を開き、vLLM ピクセルの制限を強制することなく正規化とピクセルのデコードに進みます。 解読は、エンコードされたファイル占有よりも大幅にメモリを割り</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vllm] vllm explicit truncation-side の処理は、過剰なトークナイザーリソース消費を引き起こす可能性があります | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-984c-w4rc-mv87</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-984c-w4rc-mv87</guid>
+            <pubDate>Wed, 16 Dec 2026 20:06:24 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 3:29:17（日本時間）
+
+インフォメーション 明示的なプロンプトのトランチ側は、vLLMのフロントエンドが、設定されたコンテキストよりもより多くのテキストをトークン化するために引き起こすことができます。 詳細リクエストが明示的に選択されたとき、トークン化後のフロントエンドがトランジションを実行しました。 そのパスは、以前のテキストの長さチェックをスキップし、フルプロンプトテキストに依存するトークナイザーの作業量を残します。]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 3:29:17（日本時間）<br><br>インフォメーション 明示的なプロンプトのトランチ側は、vLLMのフロントエンドが、設定されたコンテキストよりもより多くのテキストをトークン化するために引き起こすことができます。 詳細リクエストが明示的に選択されたとき、トークン化後のフロントエンドがトランジションを実行しました。 そのパスは、以前のテキストの長さチェックをスキップし、フルプロンプトテキストに依存するトークナイザーの作業量を残します。</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[semver] node-semver は、範囲の解析における正規表現拒否 (ReDoS) を持っています | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-rfgr-cjwv-66j6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rfgr-cjwv-66j6</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 6:16:58（日本時間）
+
+サマリーvまたは=文字の長いシーケンスを含むクラフト版の範囲をパースすると、semverで過剰なCPU使用を引き起こす可能性があります。 処理時間は入力長さで量的に成長します:入力長さを倍増させると、処理までの約4回かかります。 ImpactThe インパクトはサービスのみの拒否です。 Range parsing は同期なので、遅いパースは Node.js イベント ループをブロックし、他の作業を]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 6:16:58（日本時間）<br><br>サマリーvまたは=文字の長いシーケンスを含むクラフト版の範囲をパースすると、semverで過剰なCPU使用を引き起こす可能性があります。 処理時間は入力長さで量的に成長します:入力長さを倍増させると、処理までの約4回かかります。 ImpactThe インパクトはサービスのみの拒否です。 Range parsing は同期なので、遅いパースは Node.js イベント ループをブロックし、他の作業を</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[coder.coder-remote] コーダVS コードの拡張子は、コマンド実行をトリガーするワークスペースの設定を許可しました | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9q2g-22gh-hmgg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9q2g-22gh-hmgg</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 6:12:36（日本時間）
+
+ImpactThe Coder は、VS Code の拡張機能で、ワークスペースとフォルダの設定で、セキュリティに敏感なコーダ設定をオーバーライドできます。 悪意のあるリポジトリには、.vscode/settings を含めることができます。 coderなどの設定を変更したjsonファイル。 ヘッダー コマンドまたはコーダ.tls CertRefreshCommand は、後でシェルコマンドとして]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 6:12:36（日本時間）<br><br>ImpactThe Coder は、VS Code の拡張機能で、ワークスペースとフォルダの設定で、セキュリティに敏感なコーダ設定をオーバーライドできます。 悪意のあるリポジトリには、.vscode/settings を含めることができます。 coderなどの設定を変更したjsonファイル。 ヘッダー コマンドまたはコーダ.tls CertRefreshCommand は、後でシェルコマンドとして</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[network-ai] ネットワーク AI: 承認Inbox の読み込みエンドポイントは、設定された認証にもかかわらず、キュード アクションの詳細を公開します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-m4jg-6w3q-gm86</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-m4jg-6w3q-gm86</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 1:28:57（日本時間）
+
+インフォメーション v5.12.2 の新しい秘密/checkAuth() は音ですが、2 つの POST の変異経路(/approve, /deny) にのみ配線されます。 アドバイザリーの推奨修正#1(「リスト/ステータス/SSEのルートでそれを検証する」)と#2(ハードコードされたAccess-Control-Allow-Originを削除:*)が実装されていないため、新規のガイダンスをフォロ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 1:28:57（日本時間）<br><br>インフォメーション v5.12.2 の新しい秘密/checkAuth() は音ですが、2 つの POST の変異経路(/approve, /deny) にのみ配線されます。 アドバイザリーの推奨修正#1(「リスト/ステータス/SSEのルートでそれを検証する」)と#2(ハードコードされたAccess-Control-Allow-Originを削除:*)が実装されていないため、新規のガイダンスをフォロ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[network-ai] ネットワーク-ai: APSAdapter のフェイルオープン署名検証により、特権エスカレーションが可能 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-3jf7-33vc-hgf4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-3jf7-33vc-hgf4</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 1:30:33（日本時間）
+
+デフォルトでは、&#39;local&#39; の &#39; の &#39; の &#39; の &#39; の &#39; の 検証モード で初期化したネットワーク-ai のサマリーAPSAdapter です。 カスタムの checkSignature コールバックが提供されていない場合、アダプター/aps-adapter.ts:267–269 のビルトインフォールバックのバリファイアーは、有効な暗号署名として任意の非空文字列を扱います。 未認証の]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 1:30:33（日本時間）<br><br>デフォルトでは、&#39;local&#39; の &#39; の &#39; の &#39; の &#39; の &#39; の 検証モード で初期化したネットワーク-ai のサマリーAPSAdapter です。 カスタムの checkSignature コールバックが提供されていない場合、アダプター/aps-adapter.ts:267–269 のビルトインフォールバックのバリファイアーは、有効な暗号署名として任意の非空文字列を扱います。 未認証の</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[コンベックス] Convex CLI はローカル展開の秘密をハードコードし、悪意のあるウェブサイトを介してコードの実行を可能にします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x7w9-v9f4-288p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x7w9-v9f4-288p</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:17:11（日本時間）
+
+概要修正: ローカル展開を使用する各プロジェクトで、convex@1.41.0 以降に更新し、ローカル展開を再度使用する前に npx convex dev を実行します。 Convex@1.41.0 以前は、Convex CLI は、同じハードコードされたインスタンスシークレットですべてのローカル展開を開始しました。 誰でも有効な管理者キーを作成するためにそれを使用できる。 ローカルのバックエンド]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:17:11（日本時間）<br><br>概要修正: ローカル展開を使用する各プロジェクトで、convex@1.41.0 以降に更新し、ローカル展開を再度使用する前に npx convex dev を実行します。 Convex@1.41.0 以前は、Convex CLI は、同じハードコードされたインスタンスシークレットですべてのローカル展開を開始しました。 誰でも有効な管理者キーを作成するためにそれを使用できる。 ローカルのバックエンド</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] は、 コンベックス Auth v1: サインイン率の限界を渡るパスワード brute 力 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8294-qrgq-r2pw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8294-qrgq-r2pw</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:20:54（日本時間）
+
+サマリーコンベ強くお勧めします Convex Auth v1 のユーザーは、@convex-dev/auth@0.0.99 以降に更新します。0.0.98 までのconvex-dev/auth は、パスワードをチェックするすべてのパスに対して、失敗したサインイン率制限を適用しません。 アカウントのメールを知っている未認証の攻撃者は、アカウントがサインイン後にロックされた場合でも、制限なくパスワード]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:20:54（日本時間）<br><br>サマリーコンベ強くお勧めします Convex Auth v1 のユーザーは、@convex-dev/auth@0.0.99 以降に更新します。0.0.98 までのconvex-dev/auth は、パスワードをチェックするすべてのパスに対して、失敗したサインイン率制限を適用しません。 アカウントのメールを知っている未認証の攻撃者は、アカウントがサインイン後にロックされた場合でも、制限なくパスワード</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[おしらせ] 重複諮問: 退屈な: ENVCHANGE PACKET_SIZE による OutgoingMessageStream の無限ループ | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-667v-p4hv-c6vx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-667v-p4hv-c6vx</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 6:32:53（日本時間）
+
+重複アドバイザリー GHSA-2mw9-3rwf-qwcg の重複であるため、このアドバイザリーは撤退しました。 このリンクは、外部参照を保持するために維持されます。 20.4.1以前の0.0.5から元の説明は、悪意のあるサーバーが無効なENVCHANGE PACKET_SIZEトークンを送信することにより、クライアントをハングすることを可能にする無限ループ脆弱性が含まれています。 SQL Ser]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 6:32:53（日本時間）<br><br>重複アドバイザリー GHSA-2mw9-3rwf-qwcg の重複であるため、このアドバイザリーは撤退しました。 このリンクは、外部参照を保持するために維持されます。 20.4.1以前の0.0.5から元の説明は、悪意のあるサーバーが無効なENVCHANGE PACKET_SIZEトークンを送信することにより、クライアントをハングすることを可能にする無限ループ脆弱性が含まれています。 SQL Ser</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[parse-nested-form-data] は、 重複アドバイザリー: フィールド名にアンバウンド配列インデックスがイベントループDoSを引き起こします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-rxmq-gmrf-5fpx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rxmq-gmrf-5fpx</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 6:32:55（日本時間）
+
+重複アドバイザリー GHSA-27g4-8gfp-mm2jの複製であるため、このアドバイザリーは撤退しました。 このリンクは、外部参照を保持するために維持されます。 1.0.0 から 1.1.0 までの元の記述parse-nested-form-data は解析の非有効なアルゴリズムの複雑性脆弱性を含んでいます 不正なリモート攻撃者がNode.jsイベントループをブロックすることを可能にするFor]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 6:32:55（日本時間）<br><br>重複アドバイザリー GHSA-27g4-8gfp-mm2jの複製であるため、このアドバイザリーは撤退しました。 このリンクは、外部参照を保持するために維持されます。 1.0.0 から 1.1.0 までの元の記述parse-nested-form-data は解析の非有効なアルゴリズムの複雑性脆弱性を含んでいます 不正なリモート攻撃者がNode.jsイベントループをブロックすることを可能にするFor</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] convex-dev/auth: 発信者管理IDによる不正なクロステーブル文書修正 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-579h-4cfp-fh53</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-579h-4cfp-fh53</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:11:20（日本時間）
+
+ImpactAn 未認証の発信者は、ID によって任意のテーブルに文書を削除または変更できます。 Convex ID は推測できませんが、クエリデータのあるアプリ内で利用することが多いです。 PatchesUpgrading to v0.0.96 は、攻撃ベクトルを閉じ、さらなる変更は必要ありません。 ワークアラウンド アップグレードできない場合は、ストアのエクスポートをconvex/auth.t]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:11:20（日本時間）<br><br>ImpactAn 未認証の発信者は、ID によって任意のテーブルに文書を削除または変更できます。 Convex ID は推測できませんが、クエリデータのあるアプリ内で利用することが多いです。 PatchesUpgrading to v0.0.96 は、攻撃ベクトルを閉じ、さらなる変更は必要ありません。 ワークアラウンド アップグレードできない場合は、ストアのエクスポートをconvex/auth.t</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[コンベックス] コンベックス CLI はローカル展開バックエンドバージョンを適切に検証します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9mw5-7p28-rvv4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9mw5-7p28-rvv4</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:13:57（日本時間）
+
+概要修正: convex@1.48.0 以降にアップグレードします。 Convex 1.32.0 から 1.47.x では、Convex CLI は、ローカル展開の config.json の backendVersion フィールドを有効化せずに使用しました。 1.32.0 以降は、そのファイルがプロジェクト内にある .convex/local/default/config.json です。 作]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:13:57（日本時間）<br><br>概要修正: convex@1.48.0 以降にアップグレードします。 Convex 1.32.0 から 1.47.x では、Convex CLI は、ローカル展開の config.json の backendVersion フィールドを有効化せずに使用しました。 1.32.0 以降は、そのファイルがプロジェクト内にある .convex/local/default/config.json です。 作</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[parse-nested-form-data] 大規模な配列インデックスを介してサービスの拒否に脆弱な解析 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-27g4-8gfp-mm2j</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-27g4-8gfp-mm2j</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 3:05:20（日本時間）
+
+ソリューション a[100000000] のような名前の大きな配列のインデックスを持つ単一のフォームフィールドで、parseFormData が実行している間に JavaScript イベント ループをブロックします。 インデックスで成長する時間:約1.4 sの[10000000]、約14 sの[100000000]、および分[4294967294]。 フィールド名は15バイト程度で、そのフィール]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 3:05:20（日本時間）<br><br>ソリューション a[100000000] のような名前の大きな配列のインデックスを持つ単一のフォームフィールドで、parseFormData が実行している間に JavaScript イベント ループをブロックします。 インデックスで成長する時間:約1.4 sの[10000000]、約14 sの[100000000]、および分[4294967294]。 フィールド名は15バイト程度で、そのフィール</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] は、 Convex Auth v1: 電話署名付きアカウントの買収 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-v5f6-vr9p-5pr6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-v5f6-vr9p-5pr6</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:22:22（日本時間）
+
+サマリーイン @convex-dev/auth 0.0.99 以前、未認証の攻撃者は、電話 (SMS) のサインインプロバイダを使用するアプリで既存のユーザーアカウントを引き継ぐことができます。 Convex は、実行時に修正を適用するすべての Convex クラウドのデプロイメントに一時的なサーバー側固定をロールアウトしました。 セルフホストやローカル展開は受けません。 Convex は、Con]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:22:22（日本時間）<br><br>サマリーイン @convex-dev/auth 0.0.99 以前、未認証の攻撃者は、電話 (SMS) のサインインプロバイダを使用するアプリで既存のユーザーアカウントを引き継ぐことができます。 Convex は、実行時に修正を適用するすべての Convex クラウドのデプロイメントに一時的なサーバー側固定をロールアウトしました。 セルフホストやローカル展開は受けません。 Convex は、Con</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[退屈な] 退屈な: ENVCHANGE PACKET_SIZE による OutgoingMessageStream の無限ループ | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-2mw9-3rwf-qwcg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-2mw9-3rwf-qwcg</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 7:07:23（日本時間）
+
+インフォメーション クライアントは、それを検証することなく、サーバーに送信されるENVCHANGE PACKET_SIZE値を受け入れます。 OutgoingMessageStream._write() は、ペイロードの長さをパケットサイズとして計算します。8 のパケットサイズは 0 なので、slice(0, 0) と消費(0) はバッファを縮小し、 while ループが終了しません。 同期的に実]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 7:07:23（日本時間）<br><br>インフォメーション クライアントは、それを検証することなく、サーバーに送信されるENVCHANGE PACKET_SIZE値を受け入れます。 OutgoingMessageStream._write() は、ペイロードの長さをパケットサイズとして計算します。8 のパケットサイズは 0 なので、slice(0, 0) と消費(0) はバッファを縮小し、 while ループが終了しません。 同期的に実</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex] コンベックス: 匿名展開キーのクロスオリジン露出により、ローカルコードの実行が可能 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-p8mc-r577-q897</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-p8mc-r577-q897</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:38:49（日本時間）
+
+概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.22.0 から 1.40.0 まで、npx の convex dev は匿名モード (エージェントモードを含む) で、すべての匿名展開の URL と admin キーを返すローカル HTTP サーバを、Access-Control-Allow-Origin で起動しました。 実行]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:38:49（日本時間）<br><br>概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.22.0 から 1.40.0 まで、npx の convex dev は匿名モード (エージェントモードを含む) で、すべての匿名展開の URL と admin キーを返すローカル HTTP サーバを、Access-Control-Allow-Origin で起動しました。 実行</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] は、 Convex-dev/auth: 認証コードブルトフォースによるアカウントの買収 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-hmvv-g278-4x95</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-hmvv-g278-4x95</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:16:36（日本時間）
+
+概要私たちは、@convex-dev/auth@0.0.98 以降に更新することを強くお勧めします。 0.0.25 から 0.0.96 までのconvex-dev/auth には、電子メールと電話認証コードの認証の弱点が含まれています。 影響を受けた構成では、未認証の攻撃者は、バイトフォース攻撃を実行することで、アプリケーションの別のユーザーとしてサインインできます。 電子メールまたは電話認証コー]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:16:36（日本時間）<br><br>概要私たちは、@convex-dev/auth@0.0.98 以降に更新することを強くお勧めします。 0.0.25 から 0.0.96 までのconvex-dev/auth には、電子メールと電話認証コードの認証の弱点が含まれています。 影響を受けた構成では、未認証の攻撃者は、バイトフォース攻撃を実行することで、アプリケーションの別のユーザーとしてサインインできます。 電子メールまたは電話認証コー</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/directus9] d9: 公開登録は、一致するアカウントの代わりに、提出されたアドレスに検証メールを送信します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8882-8vh7-g5jc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8882-8vh7-g5jc</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:00:24（日本時間）
+
+上流GHSA-8xp8-xrh2-88vrの港。 同じ脆弱性は d9 の公開登録 (#375) に影響します。 @wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #533 による d9 で修正しました。SummaryPublic の登録は、既存のアカウントをケース正規のメール比較で解決しますが、メール検証トークンを構築し、リクエストに送]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:00:24（日本時間）<br><br>上流GHSA-8xp8-xrh2-88vrの港。 同じ脆弱性は d9 の公開登録 (#375) に影響します。 @wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #533 による d9 で修正しました。SummaryPublic の登録は、既存のアカウントをケース正規のメール比較で解決しますが、メール検証トークンを構築し、リクエストに送</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: 更新/削除-by-query は、読み取り権限のないフィルタを評価します(hidden-field/row oracle) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-j4r8-p2w5-vqg7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-j4r8-p2w5-vqg7</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:57:45（日本時間）
+
+@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #534 で d9 で固定。 概要 任意のコレクションに更新(または削除)権限を持つ認証されたユーザーは、読み取り権限のないフィールドと行に「クエリ」をフィルタリングできます。 キーレゾリューション読み取りは、呼び出し主の説明責任なしで実行されます。そのため、応答は、どの項目が一致するか]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:57:45（日本時間）<br><br>@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #534 で d9 で固定。 概要 任意のコレクションに更新(または削除)権限を持つ認証されたユーザーは、読み取り権限のないフィールドと行に「クエリ」をフィルタリングできます。 キーレゾリューション読み取りは、呼び出し主の説明責任なしで実行されます。そのため、応答は、どの項目が一致するか</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: メールサービステンプレート名は、テンプレートディレクトリ(パストラバール/アウトオブルートテンプレートレンダー)に定義されていない | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-mf59-3w52-vvfv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-mf59-3w52-vvfv</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:00:13（日本時間）
+
+@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #540 で d9 で固定。 概要 Mail Service の renderTemplate は、user-influenced テンプレート名を path.resolve/path.join で解決し、結果がテンプレートディレクトリ内のままになっていることを確認しないため、 ../ ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:00:13（日本時間）<br><br>@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #540 で d9 で固定。 概要 Mail Service の renderTemplate は、user-influenced テンプレート名を path.resolve/path.join で解決し、結果がテンプレートディレクトリ内のままになっていることを確認しないため、 ../ </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: バッチのQuadraticのパーミッションルールの成長は、データベース接続プール(サービスの拒否)を排出します | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8fq9-3c25-x53p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8fq9-3c25-x53p</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:00:55（日本時間）
+
+@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #539 によって d9 で固定されます。SummaryAuthorizationService.validatePayload は、リクエストの責任のパーミッションオブジェクトに戻すバリデーションルールを書きます。 バッチの全ての項目は、そのオブジェクトを再利用するので、項目の k は]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:00:55（日本時間）<br><br>@wbce-d9/api 12.9.2、@wbce-d9/directus9 12.0.30 でリリースされた #539 によって d9 で固定されます。SummaryAuthorizationService.validatePayload は、リクエストの責任のパーミッションオブジェクトに戻すバリデーションルールを書きます。 バッチの全ての項目は、そのオブジェクトを再利用するので、項目の k は</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex] convex: DNS のリバインドは、開発者のコンピューターに匿名モードでコードを実行できます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-qw8j-4xj7-6f28</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qw8j-4xj7-6f28</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:40:34（日本時間）
+
+概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.41.0 から 1.47.0 では、npx の convex dev が匿名モードで機能するローカルダッシュボード(エージェントモードを含む)が DNS のリバインドに脆弱でした。 悪意のあるウェブサイトは、デプロイメントの管理者キーをダッシュボードサーバーから読み、コードをロー]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:40:34（日本時間）<br><br>概要修正: convex@1.48.0 以降に更新し、npx convex dev を再起動します。 convex 1.41.0 から 1.47.0 では、npx の convex dev が匿名モードで機能するローカルダッシュボード(エージェントモードを含む)が DNS のリバインドに脆弱でした。 悪意のあるウェブサイトは、デプロイメントの管理者キーをダッシュボードサーバーから読み、コードをロー</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: 無効なターゲット次元を受け入れるイメージトランスフォームのエンドポイントによるサービスの拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x6rf-prwv-q8pp</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x6rf-prwv-q8pp</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:34:40（日本時間）
+
+上流GHSA-7vcx-mhxq-9j96の港。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #530 で d9 で固定します。Directus で GET /assets/&lt;id&gt; でサービスの概要。 AssetsService の変換資格チェック。 お問い合わせ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:34:40（日本時間）<br><br>上流GHSA-7vcx-mhxq-9j96の港。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #530 で d9 で固定します。Directus で GET /assets/&lt;id&gt; でサービスの概要。 AssetsService の変換資格チェック。 お問い合わせ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex-helpers] convex-helpers: デフォルト拒否 RLS は ID のみのデータベース呼び出しを介してバイパスします | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wpxp-gqx6-4p5w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wpxp-gqx6-4p5w</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:21:24（日本時間）
+
+インフォメーション convex-helpers/server/rowLevelSecurity から行レベルのセキュリティ (RLS) が { defaultPolicy: &quot;deny&quot; } で設定されたとき、デフォルトで拒否されたポリシーは db.get(id) に適用されなかったため、ドキュメントが規則オブジェクトにエントリのないテーブルに所属するテーブル名を省略した。 ラップされたリーダー]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:21:24（日本時間）<br><br>インフォメーション convex-helpers/server/rowLevelSecurity から行レベルのセキュリティ (RLS) が { defaultPolicy: &quot;deny&quot; } で設定されたとき、デフォルトで拒否されたポリシーは db.get(id) に適用されなかったため、ドキュメントが規則オブジェクトにエントリのないテーブルに所属するテーブル名を省略した。 ラップされたリーダー</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] - 公式ウェブサイト d9: Directus は、unauthenticated Argon2 hash ユーティリティエンドポイントによるサービスの拒否に脆弱です。 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-vj8w-6ggc-jp53</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-vj8w-6ggc-jp53</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:35:14（日本時間）
+
+上流の港 GHSA-xw72-c69j-h2rj. d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #529 によって d9 で固定されます。SummaryDirectus は、ユーティリティエンドポイント POST /utils/hash/generate および P]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:35:14（日本時間）<br><br>上流の港 GHSA-xw72-c69j-h2rj. d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #529 によって d9 で固定されます。SummaryDirectus は、ユーティリティエンドポイント POST /utils/hash/generate および P</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/directus9] d9: `deep` クエリパラメータにおけるプロトタイプ汚染による不正なサービス拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-3422-566c-6jgv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-3422-566c-6jgv</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:39:20（日本時間）
+
+上流GHSA-gwv-rr68-cmv6のポート。 d9はDirectus 9.から脆弱なコードを継承します。 @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29 でリリースされた #527 で固定 Directus アイテム API への単一の unauthenticated GET リクエストは、Node.js プロセスをクラッシュし、ダウンし続ける]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:39:20（日本時間）<br><br>上流GHSA-gwv-rr68-cmv6のポート。 d9はDirectus 9.から脆弱なコードを継承します。 @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29 でリリースされた #527 で固定 Directus アイテム API への単一の unauthenticated GET リクエストは、Node.js プロセスをクラッシュし、ダウンし続ける</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: 直接グラフQLフィールド重複サービス拒否 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-xgcf-vwwf-555c</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xgcf-vwwf-555c</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:55:22（日本時間）
+
+上流の港 GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895)。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #528 で固定。 概要 グラフQLのフィールド重複によるサービス(DoS)攻撃の拒否は、攻撃者が1つのクエリで同じフィールドを複数回要]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:55:22（日本時間）<br><br>上流の港 GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895)。 d9 は、Directus 9. から脆弱なコードを継承します。 @wbce-d9/api 12.9.1、@wbce-d9/directus9 12.0.29 でリリースされた #528 で固定。 概要 グラフQLのフィールド重複によるサービス(DoS)攻撃の拒否は、攻撃者が1つのクエリで同じフィールドを複数回要</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[unzipper] unzipper: zip スリップ 任意のファイル 書き込み 経由 兄弟プレフィックス パス検証 バイパス | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-2756-j7rr-9464</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-2756-j7rr-9464</guid>
+            <pubDate>Tue, 08 Dec 2026 01:08:12 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 7:12:24（日本時間）
+
+ZIP アーカイブエントリが意図した抽出ディレクトリの外側に書き込むことを可能にする、unzipperにパストラバースの脆弱性が存在します。 CVE-2018-1002203は定番ですが .././ traversal 攻撃は、現在の保護は、ディレクトリ境界を強制しない文字列プレフィックスチェックに依存します。 攻撃者は、抽出ディレクトリのプレフィックスを共有する兄弟のディレクトリにエスケープする]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 7:12:24（日本時間）<br><br>ZIP アーカイブエントリが意図した抽出ディレクトリの外側に書き込むことを可能にする、unzipperにパストラバースの脆弱性が存在します。 CVE-2018-1002203は定番ですが .././ traversal 攻撃は、現在の保護は、ディレクトリ境界を強制しない文字列プレフィックスチェックに依存します。 攻撃者は、抽出ディレクトリのプレフィックスを共有する兄弟のディレクトリにエスケープする</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+    </channel>
+</rss>

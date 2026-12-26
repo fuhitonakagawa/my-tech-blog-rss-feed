@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/</id>
+    <title>GitHub Security Advisory - Translated Japanese｜企業テックブログRSS</title>
+    <updated>2026-12-26T14:04:22.958Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/feeds/atom.xml"/>
+    <subtitle>GitHub Security Advisory - Translated Japanese：enの記事を日本語に翻訳してまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[[wsgidav] WsgiDAV: 中間のsymlinkのエスケープはFilesystemProviderの原子格納容器を渡します | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-wm65-64rq-rh8r</id>
+        <link href="https://github.com/advisories/GHSA-wm65-64rq-rh8r"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-23T22:00:01.000Z</updated>
+        <summary type="html"><![CDATA[WsgiDAV は、WSGI に基づく汎用かつ拡張可能な WebDAV サーバーです。 以前は、wsgidav/fs_dav_provider.py の FilesystemProvider は os.path.abspath で lexical root-containment check を実行し、follow_symlinks が false の場合、リーフパスコンポーネントがシンボリックリ]]></summary>
+        <content type="html"><![CDATA[WsgiDAV は、WSGI に基づく汎用かつ拡張可能な WebDAV サーバーです。 以前は、wsgidav/fs_dav_provider.py の FilesystemProvider は os.path.abspath で lexical root-containment check を実行し、follow_symlinks が false の場合、リーフパスコンポーネントがシンボリックリンクであるかどうかをチェックします。 共有ツリーには、設定されたルートの外側にある中間ディレクトリのシンリンクがすでに含まれている場合、WebDAV クライアントは非リンクの子孫を要求することができます。そのため、リーフのみのガードと lexical の格納要素の両方のパスをチェックアウトし、クライアントが WebDAV 権限に従って共有の外にあるファイルを読み書き、削除することができます。 バージョン4.3.5で修正しました。 参考:https://github.com/mar10/wsgidav/security/advisories/GHSA-wm65-64rq-rh8rhttps://]]></content>
+        <published>2026-12-23T22:00:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@novu/application-generic] は、 Novu:環境スコープ API キーは sibling-environment のワークフローを読むことができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-f37j-mqhm-fvh9</id>
+        <link href="https://github.com/advisories/GHSA-f37j-mqhm-fvh9"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-23T19:16:05.000Z</updated>
+        <summary type="html"><![CDATA[インフォメーション 環境スコープ化された API キーは、クエリパラメータで環境の ID を渡すことで、同じ組織の異なる環境に属するワークフローを読むことができます。 ワークフローは、環境が呼び出し主の組織に属しているだけを読み取り、統合がエンドポイントを強制する環境スコープガードを適用しません。 そのため、開発キーは、プロダクションワークフローのフル構成を読み込みます。 3.17.0 強化は、統]]></summary>
+        <content type="html"><![CDATA[インフォメーション 環境スコープ化された API キーは、クエリパラメータで環境の ID を渡すことで、同じ組織の異なる環境に属するワークフローを読むことができます。 ワークフローは、環境が呼び出し主の組織に属しているだけを読み取り、統合がエンドポイントを強制する環境スコープガードを適用しません。 そのため、開発キーは、プロダクションワークフローのフル構成を読み込みます。 3.17.0 強化は、統合、環境変数、および環境を監視する機能を追加しましたが、ワークフローの読み込みと環境の差分が見逃されました。 3.17.0 のランタイムで確認。 Detailsnovu は API キーを 1 つの環境にスコープ付けします。 意図した制御は、apps/api/src/app/shared/utils/auth.utils.ts:10-25 で assertEnvironmentScopedAccess です。 API-key 呼び出し元が異なる _environment をターゲットにしたときに禁止 Id は「API キー認証は単一の環境にスコープ付けされ、異なる _environmentId]]></content>
+        <published>2026-12-23T19:16:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@line/liff] 行/liff: DOM ベースのクロスサイトのスクリプト | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-wppr-qmp4-w627</id>
+        <link href="https://github.com/advisories/GHSA-wppr-qmp4-w627"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-23T16:07:59.000Z</updated>
+        <summary type="html"><![CDATA[サマリーLIFF SDK バージョン 2.20.0 から 2.31.0 には、DOM ベースのクロスサイトスクリプティング (XSS) 脆弱性が含まれています。 ユーザーが外部ブラウザで特別に作成されたURLを開くと、影響を受けるLIFFアプリケーションのエンドポイントの起源で任意のJavaScriptを実行できます。 アプリケーションの状態と実装に依存する ImpactDepending は、攻]]></summary>
+        <content type="html"><![CDATA[サマリーLIFF SDK バージョン 2.20.0 から 2.31.0 には、DOM ベースのクロスサイトスクリプティング (XSS) 脆弱性が含まれています。 ユーザーが外部ブラウザで特別に作成されたURLを開くと、影響を受けるLIFFアプリケーションのエンドポイントの起源で任意のJavaScriptを実行できます。 アプリケーションの状態と実装に依存する ImpactDepending は、攻撃者は、アプリケーションの起源の JavaScript へのアクセス可能な認証トークンやその他の機密データを読み込みます。 ローカルを読む ストレージデータやクッキーは、JavaScript からアクセス可能です。 HttpOnly は JavaScript から直接読み込むことはできません。 ユーザーのセッションを使用して、アプリケーションの承認制御の対象となる不正な操作を実行します。 表示されるコンテンツを変更したり、ユーザをフィッシングページにリダイレクトしたりします。 トークン開示は、トークンが提示され、注入されたスクリプトにアクセスできるかどうかによって異なります。 パッチLIFF ]]></content>
+        <published>2026-12-23T16:07:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[オープンクロー] OpenClaw : ワークスペース dotenv ファイルは、プロバイダの認証情報を上書きできます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-4pqj-3c56-5fqq</id>
+        <link href="https://github.com/advisories/GHSA-4pqj-3c56-5fqq"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:46:54.000Z</updated>
+        <summary type="html"><![CDATA[概要ワークスペース dotenv ファイルは、プロバイダの資格情報を上書きできます。 影響を受けるバージョンでは、低信託の発信者または構成された入力パスは、信頼できる境界内で残っているデータや資格情報を公開することができます。 このアドバイザリーは、名前付き機能と構成の範囲です。 OpenClaw の信頼できる演算子モデルを変更しません。認証されたゲートウェイ演算子、インストールされたプラグイン、]]></summary>
+        <content type="html"><![CDATA[概要ワークスペース dotenv ファイルは、プロバイダの資格情報を上書きできます。 影響を受けるバージョンでは、低信託の発信者または構成された入力パスは、信頼できる境界内で残っているデータや資格情報を公開することができます。 このアドバイザリーは、名前付き機能と構成の範囲です。 OpenClaw の信頼できる演算子モデルを変更しません。認証されたゲートウェイ演算子、インストールされたプラグイン、意図的なローカル実行面は、個別のポリシー、承認、許可リスト、サンドボックス、またはauth 境界が交差している場合を除き、信頼されるままです。 影響を受けた機能が有効かつ到達可能な場合、信頼できる境界内で残っているデータや資格情報を公開することができます。 実用的なインパクトは、オペレータの構成に依存し、低トラストの入力がそのパスに到達できるかどうかによって異なります。 パッチ付きバージョン 最初の安定したパッチ版は2026.5.28.Mitigationsです OpenClaw 2026.5.28以降へのアップグレード アップグレードする前に、影響を受ける機能を信頼できる演算子に制限したり、]]></content>
+        <published>2026-12-22T22:46:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[オープンクロー] OpenClaw : オープン シェルのファイルシステムミューテーションはパス検証を競うことができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-crg9-c62w-j2p5</id>
+        <link href="https://github.com/advisories/GHSA-crg9-c62w-j2p5"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:46:23.000Z</updated>
+        <summary type="html"><![CDATA[概要オープン シェルファイルシステム変異は、パス検証を競うことができます。 影響を受けるバージョンでは、OpenClawがサンドボックスのパスセーフティチェックを完了した後、別のファイルシステムターゲットでmkdir、または名前を削除したり、名前を変更したりすることができます。 このアドバイザリーは、同時パス変更時にOpenShellのローカルミラーのミューテーションを対象としています。 ホストフ]]></summary>
+        <content type="html"><![CDATA[概要オープン シェルファイルシステム変異は、パス検証を競うことができます。 影響を受けるバージョンでは、OpenClawがサンドボックスのパスセーフティチェックを完了した後、別のファイルシステムターゲットでmkdir、または名前を削除したり、名前を変更したりすることができます。 このアドバイザリーは、同時パス変更時にOpenShellのローカルミラーのミューテーションを対象としています。 ホストファイルシステムへのアクセスを意図的にサンドボックス外に付与する演算子に依存しません。 Impactファイルシステムレースに勝つことができる攻撃者は、意図したミラールートの外側のホストパスをミュートするためにサンドボックス操作を引き起こす可能性があります。 実用的なインパクトは、権限のない削除、ディレクトリ作成、またはOpenClawプロセスのユーザー権限で操作の名前を変更することができます。 パッチ付きバージョン 最初の安定したパッチバージョンは2026.7.1.Mitigationsupgrade to openclaw@2026.7.1以降です。 アップグレードする前に、OpenShell]]></content>
+        <published>2026-12-22T22:46:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[オープンクロー] アクセス 爪: グループ活性化の変更は、所有者の承認を省略することができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</id>
+        <link href="https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:45:48.000Z</updated>
+        <summary type="html"><![CDATA[概要グループ活性化の変更は、所有者の承認を省略できます。 影響を受けるバージョンでは、認定の非所有者チャンネル送信者は、グループが言及ベースの活性化を必要とするかどうかを変更できます。 本アドバイザリーは、永続的/活動方針変更の範囲です。 セッションの存在や会話の所有権をセキュリティ境界にしません。失敗した制御は、チャネルトリガーポリシーを変更するための文書化された所有者の要件です。 Impact]]></summary>
+        <content type="html"><![CDATA[概要グループ活性化の変更は、所有者の承認を省略できます。 影響を受けるバージョンでは、認定の非所有者チャンネル送信者は、グループが言及ベースの活性化を必要とするかどうかを変更できます。 本アドバイザリーは、永続的/活動方針変更の範囲です。 セッションの存在や会話の所有権をセキュリティ境界にしません。失敗した制御は、チャネルトリガーポリシーを変更するための文書化された所有者の要件です。 ImpactA非所有者の送信機は、エージェントがグループ内でより広く反応したり、予想される活性化動作を抑制したりすることができます。 これは、追加のグループトラフィックに対する応答を露出したり、所有者が意図した設定を復元するまでの可用性を減らすことができます。 パッチ付きバージョン 最初の安定したパッチバージョンは2026.7.1.Mitigationsupgrade to openclaw@2026.7.1以降です。 アップグレードする前に、共有チャネルでアクティベーション設定コマンドを無効にし、信頼できないコマンドアクティビティの後にグループアクティベーション設定を検証します。 参考:https://]]></content>
+        <published>2026-12-22T22:45:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[オープンクロー] OpenClaw : Cron ツールは混合ケースコマンドペイロードを受け入れることができます | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</id>
+        <link href="https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:45:16.000Z</updated>
+        <summary type="html"><![CDATA[サマリーCronツールは、混合ケースのコマンドペイロードを受け入れることができます。 影響を受けるバージョンでは、混合ケースのペイロードの種類は、エージェント・フェース・シェル・実行ガードを通過し、コマンド・ジョブに正規化することができます。 このアドバイザリーは、モデル・フェース・クロン・ツールによって作成または編集されたcronジョブにスコープ付けられます。 直接CLIおよび公認のゲートウェイ]]></summary>
+        <content type="html"><![CDATA[サマリーCronツールは、混合ケースのコマンドペイロードを受け入れることができます。 影響を受けるバージョンでは、混合ケースのペイロードの種類は、エージェント・フェース・シェル・実行ガードを通過し、コマンド・ジョブに正規化することができます。 このアドバイザリーは、モデル・フェース・クロン・ツールによって作成または編集されたcronジョブにスコープ付けられます。 直接CLIおよび公認のゲートウェイスケジューリング表面は信頼できるオペレータ制御を維持します。 ツール対応のエージェントをスタイリングできるアクターは、攻撃者選択されたコマンドをOpenClawプロセスユーザの特権で実行した永続的なcronジョブを作成できます。 実用的なインパクトは、ホストファイル、資格情報、およびスケジュールされたサービスの可用性へのアクセスを含みます。 パッチ付きバージョン 最初の安定したパッチバージョンは2026.7.1.Mitigationsupgrade to openclaw@2026.7.1以降です。 アップグレードする前に、cron ツールをエージェントから削除し、低トラスト コンテンツにさら]]></content>
+        <published>2026-12-22T22:45:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[zeep] zeep: WS-Security のシグネチャー・ラッピング | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-26xg-pprf-xrpv</id>
+        <link href="https://github.com/advisories/GHSA-26xg-pprf-xrpv"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:48:55.000Z</updated>
+        <summary type="html"><![CDATA[サマリーゼップのWS-Securityシグネチャ認証(zeep.wsse.signature.Signature,MemorySignature, BinarySignature and validate_envelope())は、脆弱なtoXMLシグネチャーラッピング(XSW)です。 署名は、参照された要素に対して、暗号化的に有効であることを確認しましたが、それらの要素はアプリケーションプロセス]]></summary>
+        <content type="html"><![CDATA[サマリーゼップのWS-Securityシグネチャ認証(zeep.wsse.signature.Signature,MemorySignature, BinarySignature and validate_envelope())は、脆弱なtoXMLシグネチャーラッピング(XSW)です。 署名は、参照された要素に対して、暗号化的に有効であることを確認しましたが、それらの要素はアプリケーションプロセスのものであったことではありません。 信頼できるパーティーによって署名された任意のメッセージを保持する攻撃者は、zeepは、任意の、署名されていないSOAPボディでメッセージを受け入れることができます。 DetailsFor すべてのds:シグネチャの参照、zeep は一致する wsu でドキュメントの最初の要素を調べました。 Id と xmlsec がダイジェストを検証します。 SOAP ボディ(Envelope の直接子)が署名された要素の中にあったこと、また参照された wsu であることは確認できません。 イド・ワニク 攻撃者は、元のボディをtheenvelopeの別の部分(例えば、 bo]]></content>
+        <published>2026-12-22T19:48:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-connector-python] - [snowflake-Connector-python - [snowflake-Connector-python] - [snowflake-connector-python - [snowflake-connector-python] - [snowflake-python - [snowflake-Connector-python] - [snowflake-Connector-python - [s-python - [snowflake-python - [snowflake-Connector-python-python - [snowflake-python] - [s - [snow-python] - [snowflake-Connector-python-python - [snowflake-python-python - [snowflake-Connector-python - [snow- スノーフレークの運転者: ログインホストの検証前に生成されるワークロード・アイデンティティの証明 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-q57w-g8rw-8595</id>
+        <link href="https://github.com/advisories/GHSA-q57w-g8rw-8595"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:45:53.000Z</updated>
+        <summary type="html"><![CDATA[影響を受けた Snowflake ドライバーでは、WORKLOAD_IDENTITY 認証では、クラウドのワークロード・アイデンティティ・トークンをリクエストし、設定されたホストが Snowflake エンドポイントであることを検証せずにログインリクエストに添付します。 接続設定を変更できる攻撃者は、ドライバーが新しい認証をミントにし、制御するホストに送ることができます。 キャプチャされたトークン]]></summary>
+        <content type="html"><![CDATA[影響を受けた Snowflake ドライバーでは、WORKLOAD_IDENTITY 認証では、クラウドのワークロード・アイデンティティ・トークンをリクエストし、設定されたホストが Snowflake エンドポイントであることを検証せずにログインリクエストに添付します。 接続設定を変更できる攻撃者は、ドライバーが新しい認証をミントにし、制御するホストに送ることができます。 キャプチャされたトークンは、ワークロード ID が既に登録されているアカウントの残りの生涯のために Snowflake に再生することができます。 Azure では、トークンオーディエンスも接続構成から取り出されます。 攻撃者制御のホストと組み合わせると、ドライバーは、管理されたアイデンティティアクセストークンを非Snowflake Azureリソースにリクエストし、攻撃者に配信することができます。 そのパスは、Snowflakeを超えて影響が及ぶ唯一のケースです。トークンの寿命と管理されたアイデンティティの許可によって拘束されます。 成功した悪用は、すでに周囲のクラウドアイデンティティを持つワークロードでWORKL]]></content>
+        <published>2026-12-22T19:45:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[抽象統合モジュール] アブストラクト統合 モジュール: ピクルスルはP2Pの層の保証脆弱性を荷を積みます | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-cj6c-8r52-wgg4</id>
+        <link href="https://github.com/advisories/GHSA-cj6c-8r52-wgg4"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:44:18.000Z</updated>
+        <summary type="html"><![CDATA[脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性には:Vulnerability — pickle.loads() が署名検証の前に含まれます(line 6797)CONFIRMED. 正確なシーケンスは:message = pickle.loads(data) # line 6797 — 最初の例は self._verify_s]]></summary>
+        <content type="html"><![CDATA[脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性には:Vulnerability — pickle.loads() が署名検証の前に含まれます(line 6797)CONFIRMED. 正確なシーケンスは:message = pickle.loads(data) # line 6797 — 最初の例は self._verify_signature(...) ではありません。 # ライン 6802 — 検証 AFTERこれは、実際の事前認証脆弱性です。 ソケットに到達できる任意の攻撃者は、任意のコードBEFORE を実行して作成されたピクルデータを送信することができます署名がチェックされます。 パッチ問題 パッチを当てたところ、下流パッチは:0.8.2で固定:→ PRODUCTION/HARDENED モードに allow_ips を空にする 代わりに DENIESexternal IPs を スタートアップ検証は、ローカルエージェントのcomms→のために常に許可されている危険なコンフィグの組み合わせ→ループバック(1]]></content>
+        <published>2026-12-22T19:44:18.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[抽象統合モジュール] アブストラクト統合 モジュール:P2P層の特定の端の場合の保証脆弱性で許可されるIP | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-38q3-4r84-crr8</id>
+        <link href="https://github.com/advisories/GHSA-38q3-4r84-crr8"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:43:09.000Z</updated>
+        <summary type="html"><![CDATA[脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性は次のとおりです。 脆弱性 — allow_ips の空 = 全てを許可します (ライン 5714)CONFIRMED. ロジック:self.allowed_ips と ip が self.allowed_ips:return でない場合 ファルス allow_ips が空のセット(]]></summary>
+        <content type="html"><![CDATA[脆弱性と影響 アブストラクト統合 モジュールには、ソケットベースのコムを使用してP2Pレイヤーで脆弱性があり、脆弱性は次のとおりです。 脆弱性 — allow_ips の空 = 全てを許可します (ライン 5714)CONFIRMED. ロジック:self.allowed_ips と ip が self.allowed_ips:return でない場合 ファルス allow_ips が空のセット(デフォルト、5652) の場合は、False → への条件のショートカットは True → すべての IP が許可されます。 これは、コメント "Empty = すべてを許可する" ごとの設計によるものですが、クレーム 1 と組み合わせると、ANY IP は安全でないdeserializationをトリガーできます。 PatchesThe 問題は、他の関連脆弱性とともにパッチを当てています。このパッチは、0.8.2 で修正されます。→ PRODUCTION/HARDENED モードに allow_ips を空にする 代わりに DENIESexternal IPs を 起動検証は、ローカルエージ]]></content>
+        <published>2026-12-22T19:43:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[抽象統合モジュール] アブストラクト統合 モジュール:P2P層の制限されていない結合の保証脆弱性 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-qmjv-pqjf-57mh</id>
+        <link href="https://github.com/advisories/GHSA-qmjv-pqjf-57mh"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:41:39.000Z</updated>
+        <summary type="html"><![CDATA[脆弱性と影響 アブストラクト統合 モジュールはソケットによって基づくcommsを使用してP2P層の脆弱性が、脆弱性には次のものを含んでいます: 脆弱性 — 0.0.0.0 にバインド (ライン 6010)CONFIRMED. ベータ版のバインドレベルのIP制限はありません。 PatchesThe 問題は、他の関連脆弱性とともにパッチを当てています。このパッチは、0.8.2 で修正されます。→ PR]]></summary>
+        <content type="html"><![CDATA[脆弱性と影響 アブストラクト統合 モジュールはソケットによって基づくcommsを使用してP2P層の脆弱性が、脆弱性には次のものを含んでいます: 脆弱性 — 0.0.0.0 にバインド (ライン 6010)CONFIRMED. ベータ版のバインドレベルのIP制限はありません。 PatchesThe 問題は、他の関連脆弱性とともにパッチを当てています。このパッチは、0.8.2 で修正されます。→ PRODUCTION/HARDENED モードに allow_ips を空にする 代わりに DENIESexternal IPs を 起動検証は、ローカルエージェントのcomms→ DEVELOPMENT/STAGING で常に許可されている危険なコンビネーション→ Loopback (127.0.0.1) について警告するすべての動作を保持します。 ローカル P2P テストでは、 json を使用する必要があります。 より良いセキュリティのためにutf-8でエンコードされたロード。 デプロイメントのためにP2Pを使用する必要があるすべてのユーザーは、バージョン0.8.2+を使用する必要があります]]></content>
+        <published>2026-12-22T19:41:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[mcp-shell-server] mcp-shell-server: 許可された `git` は、フィルタされていない `git -c` 設定キー (core.fsmonitor, diff.external) による任意のコマンド実行を許可します。 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-56qh-7rgp-wfgr</id>
+        <link href="https://github.com/advisories/GHSA-56qh-7rgp-wfgr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:41:25.000Z</updated>
+        <summary type="html"><![CDATA[概要mcp-shell-server は、MCP クライアントのシェルコマンドを実行し、コマンド allowlist とコマンド引数の 1 つごとに安全を維持するために固執します。 このプロジェクトは、git が allowlist にある場合でも、任意のコマンドを実行するために使用することはできません。 その SECURITY.md は、デフォルト引数の硬化が拒否する「git -c alias.]]></summary>
+        <content type="html"><![CDATA[概要mcp-shell-server は、MCP クライアントのシェルコマンドを実行し、コマンド allowlist とコマンド引数の 1 つごとに安全を維持するために固執します。 このプロジェクトは、git が allowlist にある場合でも、任意のコマンドを実行するために使用することはできません。 その SECURITY.md は、デフォルト引数の硬化が拒否する「git -c alias.pwn=!sh -c "touch marker" が git 自体が許可された場合でも pwn などの外部エイリアスを "git する。 ツイート 約束は守られません。 バリデータは3つのgit設定項目(alias.*=!...、core.pager、core.sshcommand)のみを検査します。 Gitには、外部コマンドを実行するには、他の多くの設定キーがあります。 denylist が不完全であるため、 git を実行できるクライアントは、 git -c を介して非濾過キーの 1 つを渡すことで、ホスト上で任意のコマンドを実行できます。 これは、プロジェクトのSECURITYを発行す]]></content>
+        <published>2026-12-22T19:41:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[suricata-update] suricata-update: ルール アーカイブ パス traversal を使用すると、任意のファイル書き込みが可能 | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</id>
+        <link href="https://github.com/advisories/GHSA-6v4p-4w5x-9fp2"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:37:16.000Z</updated>
+        <summary type="html"><![CDATA[Impactsuricata-update は、ダウンロードした規則のアーカイブの埋め込みファイル処理が、lua、filemd5、fileha1、fileha256などの規則キーワードで参照されたファイルの宛先パスを混在させなかった。 悪意のある tar または zip ルール アーカイブ は、 ../ を含むメンバーを参照できるため、 suricata-update は、設定されたルールディレク]]></summary>
+        <content type="html"><![CDATA[Impactsuricata-update は、ダウンロードした規則のアーカイブの埋め込みファイル処理が、lua、filemd5、fileha1、fileha256などの規則キーワードで参照されたファイルの宛先パスを混在させなかった。 悪意のある tar または zip ルール アーカイブ は、 ../ を含むメンバーを参照できるため、 suricata-update は、設定されたルールディレクトリの外に攻撃者制御ファイルを書きます。 suricata-update へのパッチアップグレード 1.3.8. Suricata、Suricata 8.0.6 および 7.0.17 と同梱されている Suricata-Update を使用する場合は、Suricata-Update 1.3.8 が含まれています。 ワークアラウンド ルートとしてSuricata-Updateを実行しないでください。代わりに、専用のアカウントを使用します。 Suricata のドキュメントのルート以外のユーザとして実行するを参照してください。 さらに、信頼できないルールセットのアーカイブは避けてください。 Cre]]></content>
+        <published>2026-12-22T19:37:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ujson] ujson は、再帰的 `default` で返されたオブジェクトを漏洩させます。 ハンドラ | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-8g3h-c45c-7pg3</id>
+        <link href="https://github.com/advisories/GHSA-8g3h-c45c-7pg3"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-21T22:56:07.000Z</updated>
+        <summary type="html"><![CDATA[概要ultrajson は、失敗した ujson.dumps()/ujson.dump()/ujson.encode() は、デフォルト=ハンドラを使用し、ハンドラが再帰的に Ultrajson の再帰制限がキックされるまで、非シリアライズ可能なオブジェクトを返します。 Detailsultrajson のシリアライゼーション関数はオプションの default() 関数をとり、非シリアライズ可能な]]></summary>
+        <content type="html"><![CDATA[概要ultrajson は、失敗した ujson.dumps()/ujson.dump()/ujson.encode() は、デフォルト=ハンドラを使用し、ハンドラが再帰的に Ultrajson の再帰制限がキックされるまで、非シリアライズ可能なオブジェクトを返します。 Detailsultrajson のシリアライゼーション関数はオプションの default() 関数をとり、非シリアライズ可能なタイプをシリアライズ可能なものに変換します。 この関数は、シリアライズ可能なオブジェクトが返されるか、3 の最大深さが到達されるまで、デフォルト() に fed される非シリアライズ可能なタイプを返すかもしれません。 この TypeError が起動すると、欠落したクリーンアップステップにより、デフォルト() 関数の最新の出力は削除されません。 拡張性 悪用されるためには、デフォルトのハンドラを使用する必要があります。そして、攻撃者は、デフォルトの関数が非指定のオブジェクトを返すようにするいくつかの方法を持っている必要があります。 Remediation12492c2deb0e60ac66da]]></content>
+        <published>2026-12-21T22:56:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[getplumber/plumber] 配管工: 信頼できないリポジトリからリモートコード実行と任意のファイル読み込み | Security Advisory for Github Actions]]></title>
+        <id>https://github.com/advisories/GHSA-w2xj-4v44-6rqr</id>
+        <link href="https://github.com/advisories/GHSA-w2xj-4v44-6rqr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-18T17:58:43.000Z</updated>
+        <summary type="html"><![CDATA[プロフィール Plumberは、解析するリポジトリから設定とCIファイルを読み込みます。 配管工が信頼できないブランチに対して実行する場合、例えばフォークプルリクエストやマージリクエストパイプラインなど、それらのファイルは攻撃者によって制御されます。 2つの別々の欠陥は、プラムバー分析を実行するマシンでクラフト化されたリポジトリが機能することを可能にします。 CIで一番重要なことは 露出した回数は]]></summary>
+        <content type="html"><![CDATA[プロフィール Plumberは、解析するリポジトリから設定とCIファイルを読み込みます。 配管工が信頼できないブランチに対して実行する場合、例えばフォークプルリクエストやマージリクエストパイプラインなど、それらのファイルは攻撃者によって制御されます。 2つの別々の欠陥は、プラムバー分析を実行するマシンでクラフト化されたリポジトリが機能することを可能にします。 CIで一番重要なことは 露出した回数はプラットフォームとトリガーによって異なります。一部のセットアップは、攻撃者だけをエピヘムアルランナーに与えますが、他の人は仕事のトークンと秘密を公開します。 詳細はインパクトセクションを参照してください。 第1号(リモートコード実行)はv0.3.86で修正されました。 問題2(任意のファイル読み込み)はv0.3.87で修正されました。 両方の修正を得るためにv0.3.87以降にアップグレードします。 課題1:gitleaksによるリモートコード実行 .plumber.yamlSummaryplumberのパスはgitleaksによって示されるバイナリを実行します .plumber.yamlと.]]></content>
+        <published>2026-12-18T17:58:43.000Z</published>
+    </entry>
+</feed>

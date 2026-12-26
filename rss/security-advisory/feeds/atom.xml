@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/</id>
+    <title>GitHub Security Advisory｜企業テックブログRSS</title>
+    <updated>2026-12-26T14:04:21.358Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/feeds/atom.xml"/>
+    <subtitle>GitHub Security Advisoryセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[[wsgidav] WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-wm65-64rq-rh8r</id>
+        <link href="https://github.com/advisories/GHSA-wm65-64rq-rh8r"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-23T22:00:01.000Z</updated>
+        <summary type="html"><![CDATA[WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, wh]]></summary>
+        <content type="html"><![CDATA[WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the shared tree already contains an intermediate directory symlink that points outside the configured root, a WebDAV client can request a non-link descendant so the leaf-only guard and lexical containment]]></content>
+        <published>2026-12-23T22:00:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@novu/application-generic] Novu: Environment-scoped API keys can read sibling-environment workflows | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-f37j-mqhm-fvh9</id>
+        <link href="https://github.com/advisories/GHSA-f37j-mqhm-fvh9"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-23T19:16:05.000Z</updated>
+        <summary type="html"><![CDATA[SummaryAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path ]]></summary>
+        <content type="html"><![CDATA[SummaryAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the environment-scope guard that the integrations endpoints enforce. So a Development key can read a Production workflow's full configuration. The 3.17.0 hardening added that guard to integrations, environment ]]></content>
+        <published>2026-12-23T19:16:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@line/liff] line/liff: DOM-based cross-site scripting | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-wppr-qmp4-w627</id>
+        <link href="https://github.com/advisories/GHSA-wppr-qmp4-w627"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-23T16:07:59.000Z</updated>
+        <summary type="html"><![CDATA[SummaryLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may ex]]></summary>
+        <content type="html"><![CDATA[SummaryLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may execute in the origin of the affected LIFF application's endpoint.ImpactDepending on the application's state and implementation, an attacker may be able to:Read authentication tokens or other sensitive data accessible to JavaScript in the application's origin.Read localStorage data or cookies accessib]]></content>
+        <published>2026-12-23T16:07:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[openclaw] OpenClaw : Workspace dotenv files could override provider credentials | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-4pqj-3c56-5fqq</id>
+        <link href="https://github.com/advisories/GHSA-4pqj-3c56-5fqq"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:46:54.000Z</updated>
+        <summary type="html"><![CDATA[SummaryWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within]]></summary>
+        <content type="html"><![CDATA[SummaryWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary.This advisory is scoped to the named feature and configuration. It does not change OpenClaw's trusted-operator model: authenticated Gateway operators, installed plugins, and intentional local execution surfaces remain trusted unless a separate policy, approval, allowlist, sandb]]></content>
+        <published>2026-12-22T22:46:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[openclaw] OpenClaw : OpenShell filesystem mutations could race path validation | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-crg9-c62w-j2p5</id>
+        <link href="https://github.com/advisories/GHSA-crg9-c62w-j2p5"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:46:23.000Z</updated>
+        <summary type="html"><![CDATA[SummaryOpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-sa]]></summary>
+        <content type="html"><![CDATA[SummaryOpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-safety check.This advisory is scoped to OpenShell local mirror mutations during a concurrent path change. It does not rely on an operator intentionally granting host filesystem access outside the sandbox.ImpactAn attacker able to win the filesystem race could cause a sandboxed operation to mutate a ho]]></content>
+        <published>2026-12-22T22:46:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[openclaw] OpenClaw: Group activation changes could omit owner authorization | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</id>
+        <link href="https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:45:48.000Z</updated>
+        <summary type="html"><![CDATA[SummaryGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.This advisor]]></summary>
+        <content type="html"><![CDATA[SummaryGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.This advisory is scoped to persistent /activation policy changes. It does not make session presence or conversation ownership a security boundary; the failed control is the documented owner requirement for changing channel trigger policy.ImpactA non-owner sender could make the agent respond more broadly in a gr]]></content>
+        <published>2026-12-22T22:45:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[openclaw] OpenClaw : Cron tool could accept mixed-case command payloads | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</id>
+        <link href="https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T22:45:16.000Z</updated>
+        <summary type="html"><![CDATA[SummaryCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.This]]></summary>
+        <content type="html"><![CDATA[SummaryCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.This advisory is scoped to cron jobs created or edited through the model-facing cron tool. Direct CLI and authorized Gateway scheduling surfaces remain trusted operator controls.ImpactAn actor able to steer a tool-enabled agent could create a persistent cron job that executed attacker-selected commands ]]></content>
+        <published>2026-12-22T22:45:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[zeep] zeep: XML Signature Wrapping in WS-Security signature verification | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-26xg-pprf-xrpv</id>
+        <link href="https://github.com/advisories/GHSA-26xg-pprf-xrpv"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:48:55.000Z</updated>
+        <summary type="html"><![CDATA[Summaryzeep's WS-Security signature verification (zeep.wsse.signature.Signature,MemorySignature, BinarySignature and verify_envelope()) is vulnerable toXML Signature Wrapping (XSW). Verification check]]></summary>
+        <content type="html"><![CDATA[Summaryzeep's WS-Security signature verification (zeep.wsse.signature.Signature,MemorySignature, BinarySignature and verify_envelope()) is vulnerable toXML Signature Wrapping (XSW). Verification checked that the signature wascryptographically valid for the elements it referenced, but not that thoseelements were the ones the application processes. An attacker holding anymessage signed by the trusted party can make zeep accept a message with anarbitrary, unsigned SOAP Body.DetailsFor every ds:Refe]]></content>
+        <published>2026-12-22T19:48:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[snowflake-connector-python] Snowflake drivers: Workload identity attestation generated before login host validation | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-q57w-g8rw-8595</id>
+        <link href="https://github.com/advisories/GHSA-q57w-g8rw-8595"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:45:53.000Z</updated>
+        <summary type="html"><![CDATA[In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake ]]></summary>
+        <content type="html"><![CDATA[In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fresh attestation and send it to a host they control. The captured token can be replayed to Snowflake for its remaining lifetime in accounts where that workload identity is already registered. On Azure, ]]></content>
+        <published>2026-12-22T19:45:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-cj6c-8r52-wgg4</id>
+        <link href="https://github.com/advisories/GHSA-cj6c-8r52-wgg4"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:44:18.000Z</updated>
+        <summary type="html"><![CDATA[Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — pickle.loads() before signature verificati]]></summary>
+        <content type="html"><![CDATA[Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — pickle.loads() before signature verification (line 6797)CONFIRMED. The exact sequence is:message = pickle.loads(data) # line 6797 — deserializes firstif not self._verify_signature(...): # line 6802 — verifies AFTERThis is a real pre-auth deserialization vulnerability.Any attacker who can reach the socket can send crafted pickledata that exe]]></content>
+        <published>2026-12-22T19:44:18.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-38q3-4r84-crr8</id>
+        <link href="https://github.com/advisories/GHSA-38q3-4r84-crr8"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:43:09.000Z</updated>
+        <summary type="html"><![CDATA[Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:✅ Vulnerability — allowed_ips empty = allow all (line 5714]]></summary>
+        <content type="html"><![CDATA[Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:✅ Vulnerability — allowed_ips empty = allow all (line 5714)CONFIRMED. The logic:if self.allowed_ips and ip not in self.allowed_ips:return FalseWhen allowed_ips is an empty set (default, line 5652),the condition short-circuits to False → return True → all IPs allowed.This is by design per the comment "Empty = allow all" but combinedwith claim 1, means ANY I]]></content>
+        <published>2026-12-22T19:43:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-qmjv-pqjf-57mh</id>
+        <link href="https://github.com/advisories/GHSA-qmjv-pqjf-57mh"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:41:39.000Z</updated>
+        <summary type="html"><![CDATA[Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — binds to 0.0.0.0 (line 6010)CONFIRMED. No ]]></summary>
+        <content type="html"><![CDATA[Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — binds to 0.0.0.0 (line 6010)CONFIRMED. No IP restriction at the bind level in beta version.PatchesThe Problem Has been Patched along with other related Vulnerabilities, the underlying patches are:Fixed in 0.8.2:→ Empty allowed_ips in PRODUCTION/HARDENED mode now DENIESexternal IPs instead of allowing all→ Startup validation warns about dang]]></content>
+        <published>2026-12-22T19:41:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[mcp-shell-server] mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-56qh-7rgp-wfgr</id>
+        <link href="https://github.com/advisories/GHSA-56qh-7rgp-wfgr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:41:25.000Z</updated>
+        <summary type="html"><![CDATA[Summarymcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on]]></summary>
+        <content type="html"><![CDATA[Summarymcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands. Its SECURITY.md states that default argument hardening rejects "git external aliases such as git -c alias.pwn=!sh -c "touch marker" pwn even when git itself is allowlisted."That promise is not kept. The validator only inspects three git co]]></content>
+        <published>2026-12-22T19:41:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[suricata-update] suricata-update: rule archive path traversal allows arbitrary file write | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</id>
+        <link href="https://github.com/advisories/GHSA-6v4p-4w5x-9fp2"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-22T19:37:16.000Z</updated>
+        <summary type="html"><![CDATA[Impactsuricata-update's embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A ma]]></summary>
+        <content type="html"><![CDATA[Impactsuricata-update's embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A malicious tar or zip rule archive can reference members containing ../ so that suricata-update writes attacker-controlled files outside the configured rules directory.PatchesUpgrade to suricata-update 1.3.8. If using Suricata-Update as bundled with Suricata, Suricata 8.0.6 and 7.0.17 will contain Suri]]></content>
+        <published>2026-12-22T19:37:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ujson] ujson leaks objects returned by a recursive `default` handler | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-8g3h-c45c-7pg3</id>
+        <link href="https://github.com/advisories/GHSA-8g3h-c45c-7pg3"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-21T22:56:07.000Z</updated>
+        <summary type="html"><![CDATA[Summaryultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ul]]></summary>
+        <content type="html"><![CDATA[Summaryultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.Detailsultrajson's serialisation functions take an optional default() function to convert non-serialisable types into serialisable ones. This function may return a non-serialisable type which will be fed back into default() until either a serialisable object is ret]]></content>
+        <published>2026-12-21T22:56:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[getplumber/plumber] plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories | Security Advisory for Github Actions]]></title>
+        <id>https://github.com/advisories/GHSA-w2xj-4v44-6rqr</id>
+        <link href="https://github.com/advisories/GHSA-w2xj-4v44-6rqr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-18T17:58:43.000Z</updated>
+        <summary type="html"><![CDATA[OverviewPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are c]]></summary>
+        <content type="html"><![CDATA[OverviewPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that runs plumber analyze. This matters most in CI. How much it exposes depends on the platform and the trigger: some setups only give the attacker an ephemeral runner, while others expose the job's tokens and ]]></content>
+        <published>2026-12-18T17:58:43.000Z</published>
+    </entry>
+</feed>

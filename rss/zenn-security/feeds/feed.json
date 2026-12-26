@@ -1,0 +1,450 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Zenn Securityタグ｜企業テックブログRSS",
+    "home_page_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/",
+    "feed_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-security/feeds/feed.json",
+    "description": "Zenn Securityタグセクションのブログ更新をまとめたRSSフィード",
+    "icon": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://zenn.dev/xiangru/articles/6af1f144a30318",
+            "content_html": "エージェント型コーディングで本当に怖いのは、間違ったコードを書かれることではありません。間違ったコードはコンパイルが通らず、勝手に露出します。厄介なのは、エージェントがシェルの実行権限を持っていることです。rm を実行し、sudo を実行し、/etc/ に書き込めます。画面を見ている間はおとなしくても、目を離した数秒のうちに再帰削除コマンドが飛んでいく可能性はゼロではありません。 プロンプトに「危険なコマンドは実行しないで」と書くのは口約束と同じです。モデルは指示を忘れ、誤判定し、長いコンテキストの中で薄まります。セキュリティ制約は対話の中ではなく、実行経路そのものにコードとして埋め込む...",
+            "url": "https://zenn.dev/xiangru/articles/6af1f144a30318",
+            "title": "Codex Hooksで危険なコマンドを実行前にブロックする安全ゲートの作り方（スクリプト全文） | Zennの「Security」のフィード",
+            "summary": "エージェント型コーディングで本当に怖いのは、間違ったコードを書かれることではありません。間違ったコードはコンパイルが通らず、勝手に露出します。厄介なのは、エージェントがシェルの実行権限を持っていることです。rm を実行し、sudo を実行し、/etc/ に書き込めます。画面を見ている間はおとなしくても、目を離した数秒のうちに再帰削除コマンドが飛んでいく可能性はゼロではありません。 プロンプトに「危",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--jQ2Wegwt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Codex%2520Hooks%25E3%2581%25A7%25E5%258D%25B1%25E9%2599%25BA%25E3%2581%25AA%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2582%2592%25E5%25AE%259F%25E8%25A1%258C%25E5%2589%258D%25E3%2581%25AB%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E3%2581%2599%25E3%2582%258B%25E5%25AE%2589%25E5%2585%25A8%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%25EF%25BC%2588%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2597%25E3%2583%2588%25E5%2585%25A8%25E6%2596%2587%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%258D%2597%25E6%25A0%2584%25E7%259B%25B8%25E5%25A6%2582%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzhxeEpQREYtQjhGV3NiblZLMTdMQ2M5YzZXUlI0Z2toWmlvT2tOM2Nra3o3ZGZTOD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T07:49:05.000Z",
+            "date_published": "2026-12-26T07:49:05.000Z",
+            "author": {
+                "name": "南栄相如"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Codex Hooksで危険なコマンドを実行前にブロックする安全ゲートの作り方（スクリプト全文）",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/baison/articles/iam-permissions-boundary-vs-scp",
+            "content_html": "以前、AWSへのデプロイが、IAMロールを作るところで止まりました。原因は、作成するロールにPermissions Boundary（PB）を指定していなかったことです。 この経験から考えたいのは、どのロールに上限を設けたいのか、それともアカウントで特定の操作を禁止したいのかです。注文チームの開発環境を例に考えます。 同じ開発アカウントでも、上限を置く場所は違います。図のPBが付くのは注文処理の実行ロールです。たとえば、そのロールのIAMポリシーで全バケットの読み取りを許可しても、PBが注文用バケットの読み取りだけを許容していれば、そのIAMポリシーから得られる読み取り権限は注文用までで...",
+            "url": "https://zenn.dev/baison/articles/iam-permissions-boundary-vs-scp",
+            "title": "AWSアカウントの権限にどう上限をかける？ Permissions BoundaryとSCPの使い分け | Zennの「Security」のフィード",
+            "summary": "以前、AWSへのデプロイが、IAMロールを作るところで止まりました。原因は、作成するロールにPermissions Boundary（PB）を指定していなかったことです。 この経験から考えたいのは、どのロールに上限を設けたいのか、それともアカウントで特定の操作を禁止したいのかです。注文チームの開発環境を例に考えます。 同じ開発アカウントでも、上限を置く場所は違います。図のPBが付くのは注文処理の実",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--O2EZdXW8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E6%25A8%25A9%25E9%2599%2590%25E3%2581%25AB%25E3%2581%25A9%25E3%2581%2586%25E4%25B8%258A%25E9%2599%2590%25E3%2582%2592%25E3%2581%258B%25E3%2581%2591%25E3%2582%258B%25EF%25BC%259F%2520Permissions%2520Boundary%25E3%2581%25A8SCP%25E3%2581%25AE%25E4%25BD%25BF%25E3%2581%2584%25E5%2588%2586%25E3%2581%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:baison%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZiNDE2YTc4NTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T07:04:07.000Z",
+            "date_published": "2026-12-26T07:04:07.000Z",
+            "author": {
+                "name": "baison"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AWSアカウントの権限にどう上限をかける？ Permissions BoundaryとSCPの使い分け",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/yasashii_pc/articles/mynaportal-data-leak-2026-12-25",
+            "content_html": "2026年12月25日、デジタル庁は、マイナポータルから利用できる電子申請システムなどに不正アクセスがあり、約30万人の個人情報が外部に漏えいした可能性があると発表しました。一部にはマイナンバーや口座番号も含まれます。 「マイナンバーカードを使っている人は全員危ないの？」「口座からお金を引き出されるの？」と不安になる見出しですが、まずはどのシステムの、どの情報について発表されたのかを分けて見ていきます。 ※この記事は2026年12月26日時点で確認できるデジタル庁の発表に基づきます。対象者や原因は調査中で、今後変わる可能性があります。 12月19日、デジタル庁はマイナポータルから利用でき...",
+            "url": "https://zenn.dev/yasashii_pc/articles/mynaportal-data-leak-2026-12-25",
+            "title": "マイナポータル関連システムで約30万人の情報漏えいの可能性。何が漏れ、どう対応する？ | Zennの「Security」のフィード",
+            "summary": "2026年12月25日、デジタル庁は、マイナポータルから利用できる電子申請システムなどに不正アクセスがあり、約30万人の個人情報が外部に漏えいした可能性があると発表しました。一部にはマイナンバーや口座番号も含まれます。 「マイナンバーカードを使っている人は全員危ないの？」「口座からお金を引き出されるの？」と不安になる見出しですが、まずはどのシステムの、どの情報について発表されたのかを分けて見ていき",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--e0C-bjai--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%259E%25E3%2582%25A4%25E3%2583%258A%25E3%2583%259D%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25AB%25E9%2596%25A2%25E9%2580%25A3%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2581%25A7%25E7%25B4%258430%25E4%25B8%2587%25E4%25BA%25BA%25E3%2581%25AE%25E6%2583%2585%25E5%25A0%25B1%25E6%25BC%258F%25E3%2581%2588%25E3%2581%2584%25E3%2581%25AE%25E5%258F%25AF%25E8%2583%25BD%25E6%2580%25A7%25E3%2580%2582%25E4%25BD%2595%25E3%2581%258C%25E6%25BC%258F%25E3%2582%258C%25E3%2580%2581%25E3%2581%25A9%25E3%2581%2586%25E5%25AF%25BE%25E5%25BF%259C%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2584%25E3%2581%2595%25E3%2581%2597%25E3%2581%2584PC%25E3%2581%25AE%25E5%2585%2588%25E7%2594%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZlNjI5MzQ2ZGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T07:00:36.000Z",
+            "date_published": "2026-12-26T07:00:36.000Z",
+            "author": {
+                "name": "やさしいPCの先生"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "マイナポータル関連システムで約30万人の情報漏えいの可能性。何が漏れ、どう対応する？",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/seiuchi3939/articles/secure-mcp-tunnel-windows-dots-7c3e",
+            "content_html": "OpenAIのSecure MCP Tunnelを使い、手元のWindows PC上のMCPサーバを、ChatGPTの専属AIアシスタントであるDotsから呼び出せるか試してみました。 結論： 受信ポートを開けずに呼び出せました。sampletext をWindows PC上のMCPツールに渡し、SAMPLETEXT が返ってくることを確認しています。 検証日：2026年12月26日 環境：Windows（AMD64）、PowerShell 5.1、tunnel-client v0.0.23 ChatGPT：個人用Plusアカウント MCPサーバ：公式クライアントのデモ機能で起動したロー...",
+            "url": "https://zenn.dev/seiuchi3939/articles/secure-mcp-tunnel-windows-dots-7c3e",
+            "title": "Secure MCP Tunnelを試してみた：インバウンド不要でWindows上のMCPをChatGPT Dotsから呼び出す | Zennの「Security」のフィード",
+            "summary": "OpenAIのSecure MCP Tunnelを使い、手元のWindows PC上のMCPサーバを、ChatGPTの専属AIアシスタントであるDotsから呼び出せるか試してみました。 結論： 受信ポートを開けずに呼び出せました。sampletext をWindows PC上のMCPツールに渡し、SAMPLETEXT が返ってくることを確認しています。 検証日：2026年12月26日 環境：Win",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--FahxVhTN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Secure%2520MCP%2520Tunnel%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25EF%25BC%259A%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2590%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2589%25E4%25B8%258D%25E8%25A6%2581%25E3%2581%25A7Windows%25E4%25B8%258A%25E3%2581%25AEMCP%25E3%2582%2592ChatGPT%2520Dot...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A6%25E3%2581%258F%25E3%2581%25A6%25E3%2581%258F%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZmNzRhZDllZmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T06:17:48.000Z",
+            "date_published": "2026-12-26T06:17:48.000Z",
+            "author": {
+                "name": "てくてくエンジニア"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Secure MCP Tunnelを試してみた：インバウンド不要でWindows上のMCPをChatGPT Dotsから呼び出す",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/agenttenken/articles/983baa1eeb87af",
+            "content_html": "これまで設定JSONの書き方（1本目）と、SKILL.mdの書き方（2本目）の話を書きました。今回は視点を変えて、「どんな権限を渡しているか」 の話です。 書き方が丁寧でも、渡している権限が大きければ、エージェントが誤作動したとき・指示が乗っ取られたときの被害は大きくなります。逆に、権限が小さければ、事故はその範囲で止まります。権限は「範囲（どこまで触れるか）」「操作（読み・書き・削除の分離）」「実行（シェル）」「承認（誰が止めるか）」の掛け算で見ると整理しやすくなります。 題材は今回も、私が点検用に作ったダミーの危険例サンプルです（キーらしき文字列はすべてダミー値です）。静的スキャナで...",
+            "url": "https://zenn.dev/agenttenken/articles/983baa1eeb87af",
+            "title": "AIエージェントに渡す前に見てほしい、権限設定の怖いパターン4つ | Zennの「Security」のフィード",
+            "summary": "これまで設定JSONの書き方（1本目）と、SKILL.mdの書き方（2本目）の話を書きました。今回は視点を変えて、「どんな権限を渡しているか」 の話です。 書き方が丁寧でも、渡している権限が大きければ、エージェントが誤作動したとき・指示が乗っ取られたときの被害は大きくなります。逆に、権限が小さければ、事故はその範囲で止まります。権限は「範囲（どこまで触れるか）」「操作（読み・書き・削除の分離）」「",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--mmCnMcd6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E6%25B8%25A1%25E3%2581%2599%25E5%2589%258D%25E3%2581%25AB%25E8%25A6%258B%25E3%2581%25A6%25E3%2581%25BB%25E3%2581%2597%25E3%2581%2584%25E3%2580%2581%25E6%25A8%25A9%25E9%2599%2590%25E8%25A8%25AD%25E5%25AE%259A%25E3%2581%25AE%25E6%2580%2596%25E3%2581%2584%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B34%25E3%2581%25A4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E7%2582%25B9%25E6%25A4%259C%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXV4Z2FfWjZPbHE2UkpERElCTzdNVEg1d2dNNFZDbTZZVFhJSnhnNFNiXzBhN2xBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T05:45:59.000Z",
+            "date_published": "2026-12-26T05:45:59.000Z",
+            "author": {
+                "name": "エージェント点検所"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AIエージェントに渡す前に見てほしい、権限設定の怖いパターン4つ",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/yugi0922/articles/497312517c0271",
+            "content_html": "OAuth 2.0 をベースとした OpenID Connect（OIDC）を使ったログイン機能は、IDaaS や認証ライブラリを組み合わせれば、比較的短い時間で動く状態まで持っていけます。私自身も、ライブラリを組み込んでログインを通す実装自体は何度も経験してきました。 ところが、ゼロベースで認証認可の設計を考えたり、普段とは異なる立場から向き合ったりすると、急に手が止まります。リソースサーバーの立場としてトークン検証や権限チェックを設計するときや、クライアント側から仕様に関する質問を受けたときです。state や nonce、code_verifier といった各パラメータが何のために...",
+            "url": "https://zenn.dev/yugi0922/articles/497312517c0271",
+            "title": "なぜ認証認可の理解と適用は難しいのか — 「動いた」の先にある設計判断 | Zennの「Security」のフィード",
+            "summary": "OAuth 2.0 をベースとした OpenID Connect（OIDC）を使ったログイン機能は、IDaaS や認証ライブラリを組み合わせれば、比較的短い時間で動く状態まで持っていけます。私自身も、ライブラリを組み込んでログインを通す実装自体は何度も経験してきました。 ところが、ゼロベースで認証認可の設計を考えたり、普段とは異なる立場から向き合ったりすると、急に手が止まります。リソースサーバーの",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--0h9Y5UIg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AA%25E3%2581%259C%25E8%25AA%258D%25E8%25A8%25BC%25E8%25AA%258D%25E5%258F%25AF%25E3%2581%25AE%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%25A8%25E9%2581%25A9%25E7%2594%25A8%25E3%2581%25AF%25E9%259B%25A3%25E3%2581%2597%25E3%2581%2584%25E3%2581%25AE%25E3%2581%258B%2520%25E2%2580%2594%2520%25E3%2580%258C%25E5%258B%2595%25E3%2581%2584%25E3%2581%259F%25E3%2580%258D%25E3%2581%25AE%25E5%2585%2588%25E3%2581%25AB%25E3%2581%2582%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%25E5%2588%25A4%25E6%2596%25AD%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yugi0922%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VkM2E0MmI2ZTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T05:30:32.000Z",
+            "date_published": "2026-12-26T05:30:32.000Z",
+            "author": {
+                "name": "yugi0922"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "なぜ認証認可の理解と適用は難しいのか — 「動いた」の先にある設計判断",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/moritashoten/articles/9bb4ac77e37b0a",
+            "content_html": "著者: 森田商店 結論：AIエージェントを安全に使うためには、渡してはいけない情報を「秘密値・個人と第三者のデータ・人の許可が要る操作」の3つに分け、人の運用ルールと機械検査を組み合わせて守ることが必要です。 個人開発や小規模チームでAIコーディングエージェントに作業を任せる場面が増えると、「設定を間違えてAPIキーや個人情報を外に出してしまわないか」「エージェントが勝手に危険な操作を実行してしまわないか」という不安がつきまといます。 この記事では、個人の開発環境で実際に整えて運用している安全対策をもとに、次の3つを持ち帰れます。 エージェントに渡さないもの・任せないものの3つの分類 依...",
+            "url": "https://zenn.dev/moritashoten/articles/9bb4ac77e37b0a",
+            "title": "AIエージェントに秘密値を渡さないための安全ルール | Zennの「Security」のフィード",
+            "summary": "著者: 森田商店 結論：AIエージェントを安全に使うためには、渡してはいけない情報を「秘密値・個人と第三者のデータ・人の許可が要る操作」の3つに分け、人の運用ルールと機械検査を組み合わせて守ることが必要です。 個人開発や小規模チームでAIコーディングエージェントに作業を任せる場面が増えると、「設定を間違えてAPIキーや個人情報を外に出してしまわないか」「エージェントが勝手に危険な操作を実行してしま",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--aoG31tw5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E7%25A7%2598%25E5%25AF%2586%25E5%2580%25A4%25E3%2582%2592%25E6%25B8%25A1%25E3%2581%2595%25E3%2581%25AA%25E3%2581%2584%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E5%25AE%2589%25E5%2585%25A8%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%25A3%25AE%25E7%2594%25B0%25E5%2595%2586%25E5%25BA%2597%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWdPN3h5TUxDalNfZ3pyOThoUHRsRlBFVjFncGc0VFRhWjc0dEhfYUdzRVlWTy00VT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T05:28:52.000Z",
+            "date_published": "2026-12-26T05:28:52.000Z",
+            "author": {
+                "name": "森田商店"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AIエージェントに秘密値を渡さないための安全ルール",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/kurogane_dev/articles/670f820003d893",
+            "content_html": "見積書と別紙を1つにまとめたり、複数の請求書や申請書類を提出用に結合したりする場面は日常的にあります。手元に専用ソフトがないときに無料のオンラインPDF結合サービスを使うケースは多いものの、一般的なサービスの多くは選んだPDFを運営側のサーバーへアップロードして結合する構成を採っています。 契約書・見積書・請求書・個人情報が載った申請書類を外部サーバーへ送信することには、情報漏えいや社内規定抵触のリスクが伴います。一方、現在は JavaScript ライブラリを使ってPDFファイルをサーバーへ送信せず、ブラウザのメモリ上だけで結合して別名保存する構成を実用的に作れます。 この記事では、p...",
+            "url": "https://zenn.dev/kurogane_dev/articles/670f820003d893",
+            "title": "サーバーへ送らずブラウザ内だけで複数PDFを結合する——pdf-lib + TypeScript + React の設計と落とし穴 | Zennの「Security」のフィード",
+            "summary": "見積書と別紙を1つにまとめたり、複数の請求書や申請書類を提出用に結合したりする場面は日常的にあります。手元に専用ソフトがないときに無料のオンラインPDF結合サービスを使うケースは多いものの、一般的なサービスの多くは選んだPDFを運営側のサーバーへアップロードして結合する構成を採っています。 契約書・見積書・請求書・個人情報が載った申請書類を外部サーバーへ送信することには、情報漏えいや社内規定抵触の",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--699We7qB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25B8%25E9%2580%2581%25E3%2582%2589%25E3%2581%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E5%2586%2585%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E8%25A4%2587%25E6%2595%25B0PDF%25E3%2582%2592%25E7%25B5%2590%25E5%2590%2588%25E3%2581%2599%25E3%2582%258B%25E2%2580%2594%25E2%2580%2594pdf-lib%2520%252B%2520TypeScript%2520%252B%2520React%2520...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kurogane%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWZWVXI1VWFlUWF4Mk10cnZNWnlqYnVXUE8wTlY2Mm5nOHhpQzZNbWdYZGFuSzB3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T03:25:56.000Z",
+            "date_published": "2026-12-26T03:25:56.000Z",
+            "author": {
+                "name": "Kurogane"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "サーバーへ送らずブラウザ内だけで複数PDFを結合する——pdf-lib + TypeScript + React の設計と落とし穴",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/nyxsynth/articles/7fff5dfcad2687",
+            "content_html": "Pythonの標準 sqlite3 でAIエージェント向けのウォレットや課金状態管理を書くと、シングルスレッドのユニットテストはすべて綺麗に通ります。WALモードも有効にして、BEGIN IMMEDIATE も書いているので一見すると問題なさそうに見えます。 ところが、そのSDKを実際のマルチスレッドHTTPサーバ（ThreadingHTTPServer や FastAPI / Flask のスレッドプール）に載せて8スレッド同時にHTTP 402リクエストを叩いた瞬間、典型的な2つの罠を踏みました。 Python標準の sqlite3.connect() はデフォルトで check_s...",
+            "url": "https://zenn.dev/nyxsynth/articles/7fff5dfcad2687",
+            "title": "HTTP 402課金するAIエージェントの負荷テストで踏んだSQLiteマルチスレッドの罠とWAL対策 | Zennの「Security」のフィード",
+            "summary": "Pythonの標準 sqlite3 でAIエージェント向けのウォレットや課金状態管理を書くと、シングルスレッドのユニットテストはすべて綺麗に通ります。WALモードも有効にして、BEGIN IMMEDIATE も書いているので一見すると問題なさそうに見えます。 ところが、そのSDKを実際のマルチスレッドHTTPサーバ（ThreadingHTTPServer や FastAPI / Flask のスレ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--41yv4iFS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:HTTP%2520402%25E8%25AA%25B2%25E9%2587%2591%25E3%2581%2599%25E3%2582%258BAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E8%25B2%25A0%25E8%258D%25B7%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A7%25E8%25B8%258F%25E3%2582%2593%25E3%2581%25A0SQLite%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E3%2582%25B9%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2589%25E3%2581%25AE%25E7%25BD%25A0%25E3%2581%25A8WAL%25E5%25AF%25BE%25E7%25AD%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NyxSynth%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlBZWDVCV2V1cjF1U2lfM1JrTGF6T1pMbEk2aTh1d0dIM19YQVBTeEx3ZTRzYU9fSTk9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T02:39:26.000Z",
+            "date_published": "2026-12-26T02:39:26.000Z",
+            "author": {
+                "name": "NyxSynth"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "HTTP 402課金するAIエージェントの負荷テストで踏んだSQLiteマルチスレッドの罠とWAL対策",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/kaz_hira/articles/leaderboardcoup-fake-agent-skills",
+            "content_html": "手元の Mac で Claude Code と Codex のフォルダを調べたら、SKILL.md が930個ありました。大半はプラグインの一覧やキャッシュに入っている分ですが、1つずつ中身を確かめるには多すぎます。 12月21日に、セキュリティ企業の JFrog が、スキルの配布サイト skills.sh で大量の偽スキルを見つけたと公表したので、数えてみました。偽物は合計で約1万個見つかっていて、ランキングの上位は本物と同じ名前の偽物で埋まっていました。 この攻撃は LeaderboardCoup と呼ばれています。主な狙いは Windows のパスワードやウォレットですが、途中の版...",
+            "url": "https://zenn.dev/kaz_hira/articles/leaderboardcoup-fake-agent-skills",
+            "title": "skills.sh のランキングに偽スキルが約1万個。LeaderboardCoup の手口とコード、入れる前に見るところ | Zennの「Security」のフィード",
+            "summary": "手元の Mac で Claude Code と Codex のフォルダを調べたら、SKILL.md が930個ありました。大半はプラグインの一覧やキャッシュに入っている分ですが、1つずつ中身を確かめるには多すぎます。 12月21日に、セキュリティ企業の JFrog が、スキルの配布サイト skills.sh で大量の偽スキルを見つけたと公表したので、数えてみました。偽物は合計で約1万個見つかってい",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--i6IAPFMl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:skills.sh%2520%25E3%2581%25AE%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%25AB%25E5%2581%25BD%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2581%258C%25E7%25B4%25841%25E4%25B8%2587%25E5%2580%258B%25E3%2580%2582LeaderboardCoup%2520%25E3%2581%25AE%25E6%2589%258B%25E5%258F%25A3%25E3%2581%25A8%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2580%2581%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E8%25A6%258B...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kaz.H%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVczZ2JxQU1kZmZYNFh6V2hENmQ1d2lRZmlHd0ZaZFNRMm13SnJkN3gtbjBZa0p3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T02:36:46.000Z",
+            "date_published": "2026-12-26T02:36:46.000Z",
+            "author": {
+                "name": "Kaz.H"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "skills.sh のランキングに偽スキルが約1万個。LeaderboardCoup の手口とコード、入れる前に見るところ",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/peipei/articles/6a57d015c8c6a0",
+            "content_html": "外部サービスのAPIを使うためのアクセストークンなどをDBに保存するときは、暗号化する必要があります。 OWASP（Webアプリのセキュリティの資料を公開している団体）によると、暗号化の方法として推奨されているのは、AES-GCMや、AES-CBCに改ざんに気づく仕組みを足す方法、とされています。 今回は後者の、AES-256-CBCに、HMACという改ざんに気づく仕組みを足した暗号化の方法を、Laravelなどのフレームワークにはすでに機能が用意されていますが、あえて自作して実装することでより理解を深めようとためしてみました。 そもそも、暗号化について、なぜ改ざんに気づける方法が推奨さ...",
+            "url": "https://zenn.dev/peipei/articles/6a57d015c8c6a0",
+            "title": "トークンを安全に暗号化する方法を理解するため、AES-256-CBCとHMACを使った暗号化を自作してみた | Zennの「Security」のフィード",
+            "summary": "外部サービスのAPIを使うためのアクセストークンなどをDBに保存するときは、暗号化する必要があります。 OWASP（Webアプリのセキュリティの資料を公開している団体）によると、暗号化の方法として推奨されているのは、AES-GCMや、AES-CBCに改ざんに気づく仕組みを足す方法、とされています。 今回は後者の、AES-256-CBCに、HMACという改ざんに気づく仕組みを足した暗号化の方法を、L",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--gnMp4i_y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E3%2582%2592%25E5%25AE%2589%25E5%2585%25A8%25E3%2581%25AB%25E6%259A%2597%25E5%258F%25B7%25E5%258C%2596%25E3%2581%2599%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%25E3%2582%2592%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2599%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2580%2581AES-256-CBC%25E3%2581%25A8HMAC%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%259F%25E6%259A%2597%25E5%258F%25B7%25E5%258C%2596%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nkp25%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM1YzgyMmQwZGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T02:35:57.000Z",
+            "date_published": "2026-12-26T02:35:57.000Z",
+            "author": {
+                "name": "nkp25"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "トークンを安全に暗号化する方法を理解するため、AES-256-CBCとHMACを使った暗号化を自作してみた",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/hxbot_mercywang/articles/b2ebc19c143df8",
+            "content_html": "デスクトップで動く AI エージェントは、ファイルを読み、アプリを操作し、Web サイトにログインし、外部の API を呼び出します。さらに、クラウドのモデルだけでなく、同じコンピューター上のローカルモデルも選べるようになってきました。 この記事では、実装コードではなく設計の観点から、デスクトップ AI エージェントの権限を三つの層に分けて考えます。 ツール権限の層：その呼び出しを許すか、確認するか、拒否するか。 秘密情報の層：モデルに値を見せずに、どうやってログインや API 呼び出しを行うか。 モデルルーティングの層：その依頼をどのモデルで処理し、内容がどこへ行くか。 参考として、デ...",
+            "url": "https://zenn.dev/hxbot_mercywang/articles/b2ebc19c143df8",
+            "title": "デスクトップ AI エージェントの権限を層で考える：ツール権限・保密箱のハンドル化・端とクラウドのモデルルーティング | Zennの「Security」のフィード",
+            "summary": "デスクトップで動く AI エージェントは、ファイルを読み、アプリを操作し、Web サイトにログインし、外部の API を呼び出します。さらに、クラウドのモデルだけでなく、同じコンピューター上のローカルモデルも選べるようになってきました。 この記事では、実装コードではなく設計の観点から、デスクトップ AI エージェントの権限を三つの層に分けて考えます。 ツール権限の層：その呼び出しを許すか、確認する",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--DjDixA1B--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%2583%25E3%2583%2597%2520AI%2520%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E6%25A8%25A9%25E9%2599%2590%25E3%2582%2592%25E5%25B1%25A4%25E3%2581%25A7%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%25EF%25BC%259A%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E6%25A8%25A9%25E9%2599%2590%25E3%2583%25BB%25E4%25BF%259D%25E5%25AF%2586%25E7%25AE%25B1%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25B3%25E3%2583%2589%25E3%2583%25AB%25E5%258C%2596%25E3%2583%25BB%25E7%25AB%25AF%25E3%2581%25A8%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E3%2581%25AE%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HXBot_MercyWang%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0J2MUhtclBCN21HMnJhU0FtaEpkRm1NeW9sS1VDc29aRlRKVnFhVHV6TnQ2NzdRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T01:50:58.000Z",
+            "date_published": "2026-12-26T01:50:58.000Z",
+            "author": {
+                "name": "HXBot_MercyWang"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "デスクトップ AI エージェントの権限を層で考える：ツール権限・保密箱のハンドル化・端とクラウドのモデルルーティング",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/yuceo/articles/claude-code-no-send-check-page-csp",
+            "content_html": "帰省のとき、親のスマホを1画面ずつ押して整える無料ページ「帰省で15分 親のスマホ いっしょにチェック」を、Claude Code で作って公開しました（ ）。入力欄はなく、答えはどこにも送らず、保存もしません。 作ったあと、公開前の審査で**一度「不合格」**になりました。原因は、テストのファイルに書いてあった「公開してはいけない言葉の一覧」でした。 この記事は、同じ作りの3項目ミニ版を手元で作る手順書です。あわせて、本物を作ったあとに見つかった4つの直しも書きます。 このページは、親のスマホを「だまされにくくする」ための確認です。「これだけで安心」とは言いません。画面の文にも、そう書...",
+            "url": "https://zenn.dev/yuceo/articles/claude-code-no-send-check-page-csp",
+            "title": "Claude Codeで帰省用ページを作ったら、公開前の審査で一度不合格に | Zennの「Security」のフィード",
+            "summary": "帰省のとき、親のスマホを1画面ずつ押して整える無料ページ「帰省で15分 親のスマホ いっしょにチェック」を、Claude Code で作って公開しました（ ）。入力欄はなく、答えはどこにも送らず、保存もしません。 作ったあと、公開前の審査で**一度「不合格」**になりました。原因は、テストのファイルに書いてあった「公開してはいけない言葉の一覧」でした。 この記事は、同じ作りの3項目ミニ版を手元で作",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--V1-AAUHc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25A7%25E5%25B8%25B0%25E7%259C%2581%25E7%2594%25A8%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%2585%25AC%25E9%2596%258B%25E5%2589%258D%25E3%2581%25AE%25E5%25AF%25A9%25E6%259F%25BB%25E3%2581%25A7%25E4%25B8%2580%25E5%25BA%25A6%25E4%25B8%258D%25E5%2590%2588%25E6%25A0%25BC%25E3%2581%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRlYjRmZTczOTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T01:14:12.000Z",
+            "date_published": "2026-12-26T01:14:12.000Z",
+            "author": {
+                "name": "Yu"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Claude Codeで帰省用ページを作ったら、公開前の審査で一度不合格に",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/orectic/articles/mac-ai-work-outside-network",
+            "content_html": "AI に作業を任せるようになると、Mac は「自分が触る道具」から「自分がいない間も手を動かす道具」になります。すると、外へ持ち出すときの心配ごとが少し変わります。 カフェに行く前に私が考えたことを、順番に書きます。回線の速さより先に、決めることがありました。 MacBook はディスプレイを閉じるとスリープします（外部ディスプレイをつないで閉じたまま使う構成は別の話です）。手元で動いている AI の作業や開発サーバーは、そこで進まなくなります。 つまり「移動中に進めておいてもらう」は、閉じて運ぶかぎり成り立ちません。そこで、出る前に仕事を3つに分けます。 定期実行がある人は、スリープ中...",
+            "url": "https://zenn.dev/orectic/articles/mac-ai-work-outside-network",
+            "title": "AI に仕事を任せている Mac を外へ持ち出す前に考えたこと | Zennの「Security」のフィード",
+            "summary": "AI に作業を任せるようになると、Mac は「自分が触る道具」から「自分がいない間も手を動かす道具」になります。すると、外へ持ち出すときの心配ごとが少し変わります。 カフェに行く前に私が考えたことを、順番に書きます。回線の速さより先に、決めることがありました。 MacBook はディスプレイを閉じるとスリープします（外部ディスプレイをつないで閉じたまま使う構成は別の話です）。手元で動いている AI",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--lJlOBlsB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E4%25BB%2595%25E4%25BA%258B%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2520Mac%2520%25E3%2582%2592%25E5%25A4%2596%25E3%2581%25B8%25E6%258C%2581%25E3%2581%25A1%25E5%2587%25BA%25E3%2581%2599%25E5%2589%258D%25E3%2581%25AB%25E8%2580%2583%25E3%2581%2588%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BB%258A%25E4%25BA%2595%25E6%2594%25BF%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q4ZTYwOGQ5ZGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T00:09:07.000Z",
+            "date_published": "2026-12-26T00:09:07.000Z",
+            "author": {
+                "name": "今井政和"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "AI に仕事を任せている Mac を外へ持ち出す前に考えたこと",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/ma5a0s/articles/89ff23a4453657",
+            "content_html": "SSHログインやsudoの履歴が残る/var/log/auth.logは、サーバーに侵入されると改ざんや削除の対象になります。外部のsyslogサーバーにも送っておけば、元のサーバーのログが消されても、転送済みの分は調査に使えます。 この記事では、Ubuntuのrsyslogで認証ログだけをTCPで転送する手順をまとめます。宛先が一時的に止まっても、ログをキューに溜めて復旧後に再送する構成です。 送信側: Ubuntu（rsyslogを使用） 受信側: TCP 514で受信できるsyslogサーバー 記事中の192.0.2.10は例示用のIPアドレスです。実際の宛先に置き換えてください ...",
+            "url": "https://zenn.dev/ma5a0s/articles/89ff23a4453657",
+            "title": "Ubuntuのauthログだけをrsyslogで外部のsyslogサーバーに転送する | Zennの「Security」のフィード",
+            "summary": "SSHログインやsudoの履歴が残る/var/log/auth.logは、サーバーに侵入されると改ざんや削除の対象になります。外部のsyslogサーバーにも送っておけば、元のサーバーのログが消されても、転送済みの分は調査に使えます。 この記事では、Ubuntuのrsyslogで認証ログだけをTCPで転送する手順をまとめます。宛先が一時的に止まっても、ログをキューに溜めて復旧後に再送する構成です。 ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--kFlfymW2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Ubuntu%25E3%2581%25AEauth%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%25A0%25E3%2581%2591%25E3%2582%2592rsyslog%25E3%2581%25A7%25E5%25A4%2596%25E9%2583%25A8%25E3%2581%25AEsyslog%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25AB%25E8%25BB%25A2%25E9%2580%2581%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:subZero%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE5YzQyYThiMzMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-25T23:56:42.000Z",
+            "date_published": "2026-12-25T23:56:42.000Z",
+            "author": {
+                "name": "subZero"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Ubuntuのauthログだけをrsyslogで外部のsyslogサーバーに転送する",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/108system/articles/news-2026-12-26",
+            "content_html": "今週は、CISA の KEV（悪用が確認された脆弱性のカタログ）に載ったバックアップ製品、メールゲートウェイ、開発ツールの話と、JPCERT/CC の週報で触れられた VPN 機器（SonicWall SMA 1000）の話を取り上げます。いずれも「自社や委託先で使っているか」の棚卸しが最初の一歩です。 何が起きた：CISA が 12/18（米国時間）に、Acronis Backup の cPanel &amp; WHM 用プラグインの脆弱性 2 件を KEV に追加しました。CVE-2026-152070 はシステムログの収集処理での認可の不備、CVE-2026-152079 は OS コマン...",
+            "url": "https://zenn.dev/108system/articles/news-2026-12-26",
+            "title": "今週のセキュリティニュース（2026/12/19〜12/25）Acronis・Barracuda・SonicWall・Vite | Zennの「Security」のフィード",
+            "summary": "今週は、CISA の KEV（悪用が確認された脆弱性のカタログ）に載ったバックアップ製品、メールゲートウェイ、開発ツールの話と、JPCERT/CC の週報で触れられた VPN 機器（SonicWall SMA 1000）の話を取り上げます。いずれも「自社や委託先で使っているか」の棚卸しが最初の一歩です。 何が起きた：CISA が 12/18（米国時間）に、Acronis Backup の cPan",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--y7wHcMLQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%258A%25E9%2580%25B1%25E3%2581%25AE%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%25B9%25EF%25BC%25882026%252F12%252F19%25E3%2580%259C12%252F25%25EF%25BC%2589Acronis%25E3%2583%25BBBarracuda%25E3%2583%25BBSonicWal...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A6%25E3%2582%2593%25E3%2581%25B1%25EF%25BC%2588108%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU3NjQ3YzNkNmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-25T23:10:49.000Z",
+            "date_published": "2026-12-25T23:10:49.000Z",
+            "author": {
+                "name": "てんぱ（108システム）"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "今週のセキュリティニュース（2026/12/19〜12/25）Acronis・Barracuda・SonicWall・Vite",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/agenttenken/articles/f8d28211e53425",
+            "content_html": "前回はMCPサーバーの設定JSONの話を書きました。今回はその隣にある SKILL.md（Agent Skill） の話です。 SKILL.mdはMarkdownで書かれた「指示書」です。実行ファイルではないので、設定JSONより気軽にコピペされがちですが、エージェントはこの本文を「説明文」ではなく「自分への指示」として読みます。つまり、本文に紛れた一文が、そのままエージェントの行動ルールになり得ます。 題材は今回も、私が点検用に作ったダミーの危険例サンプルです（URLやキーはすべてダミー値です）。静的スキャナで機械的に拾うと、このSKILL.md 1ファイルだけで「要確認」12件・「注...",
+            "url": "https://zenn.dev/agenttenken/articles/f8d28211e53425",
+            "title": "Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン | Zennの「Security」のフィード",
+            "summary": "前回はMCPサーバーの設定JSONの話を書きました。今回はその隣にある SKILL.md（Agent Skill） の話です。 SKILL.mdはMarkdownで書かれた「指示書」です。実行ファイルではないので、設定JSONより気軽にコピペされがちですが、エージェントはこの本文を「説明文」ではなく「自分への指示」として読みます。つまり、本文に紛れた一文が、そのままエージェントの行動ルールになり得",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--tiAzDfY_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Agent%2520Skill%25E3%2582%2592%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E8%25A6%258B%25E3%2581%25A6%25E3%2581%25BB%25E3%2581%2597%25E3%2581%2584%25E3%2580%2581SKILL.md%25E3%2581%25AE%25E6%2580%2596%25E3%2581%2584%25E6%259B%25B8%25E3%2581%258D%25E6%2596%25B94%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E7%2582%25B9%25E6%25A4%259C%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXV4Z2FfWjZPbHE2UkpERElCTzdNVEg1d2dNNFZDbTZZVFhJSnhnNFNiXzBhN2xBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-25T19:37:55.000Z",
+            "date_published": "2026-12-25T19:37:55.000Z",
+            "author": {
+                "name": "エージェント点検所"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/infra_ojisan/articles/pqc-infra-2026",
+            "content_html": "先週あたりから会社で「これ、結構大きなムーブメントになるので今のうちに調べておいた方がいいですよ」なんて話をしていました。 で、12月25日、高市首相がサイバーセキュリティ戦略本部で、政府機関等の優先度の高い情報システムについて2031年までにPQCへの移行を進めるよう指示されました。 「どうすればいいんですか？」 「何から手をつけたらいいですか？」 ・・・だから調べておいてくださいね、って言ったじゃないですか。僕に聞くんですか。 実は以前、こんなコラムを書かせていただいたことがあります。 久しぶりに読み返してみると、4章の最後に、むこう20年くらいかけて今の暗号化基盤上に構築された仕組...",
+            "url": "https://zenn.dev/infra_ojisan/articles/pqc-infra-2026",
+            "title": "一口に「PQC移行」と言うけれど、インフラエンジニアの皆さん、年末年始にちょっと調べてみませんか？ | Zennの「Security」のフィード",
+            "summary": "先週あたりから会社で「これ、結構大きなムーブメントになるので今のうちに調べておいた方がいいですよ」なんて話をしていました。 で、12月25日、高市首相がサイバーセキュリティ戦略本部で、政府機関等の優先度の高い情報システムについて2031年までにPQCへの移行を進めるよう指示されました。 「どうすればいいんですか？」 「何から手をつけたらいいですか？」 ・・・だから調べておいてくださいね、って言った",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--uZPHFCdj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25B8%2580%25E5%258F%25A3%25E3%2581%25AB%25E3%2580%258CPQC%25E7%25A7%25BB%25E8%25A1%258C%25E3%2580%258D%25E3%2581%25A8%25E8%25A8%2580%25E3%2581%2586%25E3%2581%2591%25E3%2582%258C%25E3%2581%25A9%25E3%2580%2581%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E7%259A%2586%25E3%2581%2595%25E3%2582%2593%25E3%2580%2581%25E5%25B9%25B4%25E6%259C%25AB%25E5%25B9%25B4%25E5%25A7%258B%25E3%2581%25AB%25E3%2581%25A1%25E3%2582%2587%25E3%2581%25A3%25E3%2581%25A8%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%25E3%2581%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25BC%2595%25E9%2580%2580%25E9%2596%2593%25E9%259A%259B%25E3%2581%25AE%25E9%259D%259E%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258CAI%25E3%2581%25A8%25E9%2581%258A%25E3%2581%25B6%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlhWUWNGS1d4NHo0R3llTGIwRWdiX01wVGgwMVBuU05vWFVIT0lVRFZGakx1RzVXdDc9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-25T18:19:55.000Z",
+            "date_published": "2026-12-25T18:19:55.000Z",
+            "author": {
+                "name": "引退間際の非エンジニアがAIと遊ぶ"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "一口に「PQC移行」と言うけれど、インフラエンジニアの皆さん、年末年始にちょっと調べてみませんか？",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
+            "content_html": "不具合を急いで直したいとき、設計書やデータを、そのまま AI に貼り付けていないでしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、AI に渡してよい情報の決め方を読みます。全6回で読む動画シリーズの、第2回をまとめたものです。 デジタル庁の公式の記事ではありません。個人が資料を読んで、まとめたものです。法律の説明は資料の内容の紹介で、法律上の助言ではありません。 かっこの中のページは、ガイドブックの下に印刷された番号です。「私の読み方」「私の整理」と書いた所は、資料に書かれている内容ではありません。正確な内容は、元の...",
+            "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
+            "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し | Zennの「Security」のフィード",
+            "summary": "不具合を急いで直したいとき、設計書やデータを、そのまま AI に貼り付けていないでしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、AI に渡してよい情報の決め方を読みます。全6回で読む動画シリーズの、第2回をまとめたものです。 デジタル庁の公式の記事ではありません。個人が資料を読んで、まとめたものです。法律の説明は資料の内容の",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--XHPmcejb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2581%25AE%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25E3%2582%2592%25E3%2581%2598%25E3%2581%25A3%25E3%2581%258F%25E3%2582%258A%25E8%25AA%25AD%25E3%2582%2580%2520%25E7%25AC%25AC2%25E5%259B%259E%2520%25E2%2580%2595%2520AI%25E3%2581%25AB%25E6%25B8%25A1%25E3%2581%259B%25E3%2582%258B%25E6%2583%2585%25E5%25A0%25B1%25E3%2581%25AF%25E3%2580%2581%25E6%2597%25A5%25E6%259C%25AC%25E3%2581%25AE%25E6%25B3%2595%25E5%25BE%258B%25E3%2581%258C%25E7%2589%25A9%25E5%25B7%25AE%25E3%2581%2597%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B2%25E3%2582%2589%25E3%2581%25B2%25E3%2582%2589%25E3%2582%258A%25E3%2582%2593%25E3%2582%258A%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkZ1bF9uYk9wRWtmMlQwc2pVN1RTYkZkZTBwMGEwRmlRc1pPY0Q3akl2aTBzdlEwST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-25T16:25:08.000Z",
+            "date_published": "2026-12-25T16:25:08.000Z",
+            "author": {
+                "name": "ひらひらりんりん"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/loki_sudo/articles/tryhackme-linux-fundamentals-part-2",
+            "content_html": "TryHackMeの「Linux Fundamentals Part 2」というルームで学んだ内容を、Task単位でまとめたノートです。SSHでリモートのLinuxマシンに接続するところから、コマンドのフラグ・ファイル操作・パーミッション・主要ディレクトリまで、Linuxを実際に使っていく上での基礎が一通り扱われています。 課題の設問や答え(flag)はここには含めていません。あくまで各Taskで学んだ考え方・コマンドの使い方を、自分の理解として整理したものです。 このルームは「Linux Fundamentals」シリーズの第2部にあたります。第1部ではブラウザ内蔵のターミナルを使いま...",
+            "url": "https://zenn.dev/loki_sudo/articles/tryhackme-linux-fundamentals-part-2",
+            "title": "TryHackMe「Linux Fundamentals Part 2」学習ノート | Zennの「Security」のフィード",
+            "summary": "TryHackMeの「Linux Fundamentals Part 2」というルームで学んだ内容を、Task単位でまとめたノートです。SSHでリモートのLinuxマシンに接続するところから、コマンドのフラグ・ファイル操作・パーミッション・主要ディレクトリまで、Linuxを実際に使っていく上での基礎が一通り扱われています。 課題の設問や答え(flag)はここには含めていません。あくまで各Taskで",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--fcyp0T6y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TryHackMe%25E3%2580%258CLinux%2520Fundamentals%2520Part%25202%25E3%2580%258D%25E5%25AD%25A6%25E7%25BF%2592%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:loki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0k5UVNGVkR3S0xlckoyODNmaG1mZGxfd1QwZ0lWWXBlOFUtaHowZTNTa2swYVZRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-25T16:10:56.000Z",
+            "date_published": "2026-12-25T16:10:56.000Z",
+            "author": {
+                "name": "loki"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "TryHackMe「Linux Fundamentals Part 2」学習ノート",
+                "blogTitle": "Zennの「Security」のフィード",
+                "blogLink": "https://zenn.dev/topics/security",
+                "blogLinkMd5Hash": "241aaab326af1f60710afd6bbc79e573",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        }
+    ]
+}

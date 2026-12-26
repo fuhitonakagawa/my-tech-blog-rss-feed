@@ -1,0 +1,905 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>GitHub Security Advisory｜企業テックブログRSS</title>
+        <link>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/</link>
+        <description>初回掲載順の通知用RSS。日次統計以外は元記事の公開日時を本文に記載します。</description>
+        <lastBuildDate>Thu, 24 Dec 2026 01:06:46 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <copyright>fuhitonakagawa/my-tech-blog-rss-feed</copyright>
+        <atom:link href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[wsgidav] WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-wm65-64rq-rh8r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wm65-64rq-rh8r</guid>
+            <pubDate>Thu, 24 Dec 2026 01:06:46 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 7:00:01（日本時間）
+
+WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, wh]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 7:00:01（日本時間）<br><br>WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, wh</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@novu/application-generic] Novu: Environment-scoped API keys can read sibling-environment workflows | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f37j-mqhm-fvh9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f37j-mqhm-fvh9</guid>
+            <pubDate>Wed, 23 Dec 2026 21:06:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 4:16:05（日本時間）
+
+SummaryAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment&#39;s id in a query parameter. The workflow read path ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 4:16:05（日本時間）<br><br>SummaryAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment&#39;s id in a query parameter. The workflow read path </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@line/liff] line/liff: DOM-based cross-site scripting | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wppr-qmp4-w627</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wppr-qmp4-w627</guid>
+            <pubDate>Wed, 23 Dec 2026 21:06:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 1:07:59（日本時間）
+
+SummaryLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may ex]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 1:07:59（日本時間）<br><br>SummaryLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may ex</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw: Trusted-host DNS checks could admit unspecified addresses | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-72p2-79fg-pvph</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-72p2-79fg-pvph</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:44:16（日本時間）
+
+SummaryTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to 0.0.0.0 or :: could connect to a loopback service despite OpenClaw&#39;s SSRF de]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:44:16（日本時間）<br><br>SummaryTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to 0.0.0.0 or :: could connect to a loopback service despite OpenClaw&#39;s SSRF de</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : Cron tool could accept mixed-case command payloads | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:45:16（日本時間）
+
+SummaryCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.This]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:45:16（日本時間）<br><br>SummaryCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.This</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@enclave-vm/core] @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5hp9-7522-fv96</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5hp9-7522-fv96</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:45（日本時間）
+
+SummaryWith the reference sidecar enabled and allowComposites: false (the default at STRICT and SECURE), a script could still make the host resolve a composite of stored references. The policy was app]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:45（日本時間）<br><br>SummaryWith the reference sidecar enabled and allowComposites: false (the default at STRICT and SECURE), a script could still make the host resolve a composite of stored references. The policy was app</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw: Group activation changes could omit owner authorization | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:45:48（日本時間）
+
+SummaryGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.This advisor]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:45:48（日本時間）<br><br>SummaryGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.This advisor</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Nested feed items multiply media objects in getFeed() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-67qx-9g9r-35qr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-67qx-9g9r-35qr</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:52（日本時間）
+
+ImpactApplications that read RSS or Atom feeds from untrusted input with domutils&#39; getFeed(), including through htmlparser2&#39;s parseFeed(), are affected. getFeed() collected item and entry elements at ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:52（日本時間）<br><br>ImpactApplications that read RSS or Atom feeds from untrusted input with domutils&#39; getFeed(), including through htmlparser2&#39;s parseFeed(), are affected. getFeed() collected item and entry elements at </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : OpenShell filesystem mutations could race path validation | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-crg9-c62w-j2p5</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-crg9-c62w-j2p5</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:46:23（日本時間）
+
+SummaryOpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-sa]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:46:23（日本時間）<br><br>SummaryOpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-sa</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5mrc-77hj-xjxv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5mrc-77hj-xjxv</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:43:47（日本時間）
+
+SummaryWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace .env could set CLOUDSDK_PYTHON_ARGS. Gmail setup inherited that value when star]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:43:47（日本時間）<br><br>SummaryWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace .env could set CLOUDSDK_PYTHON_ARGS. Gmail setup inherited that value when star</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : Workspace dotenv files could override provider credentials | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4pqj-3c56-5fqq</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4pqj-3c56-5fqq</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:46:54（日本時間）
+
+SummaryWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:46:54（日本時間）<br><br>SummaryWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sanitize-html] sanitize-html: SMIL attributeName extra-colon bypass (e.g. &quot;xlink:href:x&quot;) allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8g6g-w2rq-xcmc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8g6g-w2rq-xcmc</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:47:59（日本時間）
+
+Summarysanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL &lt;animate&gt; or &lt;set&gt; element animate a link&#39;s xlink:href to a javascript: URL when attributeName has an extra colon, for example attribut]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:47:59（日本時間）<br><br>Summarysanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL &lt;animate&gt; or &lt;set&gt; element animate a link&#39;s xlink:href to a javascript: URL when attributeName has an extra colon, for example attribut</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[snowflake-connector-python] Snowflake drivers: Workload identity attestation generated before login host validation | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-q57w-g8rw-8595</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q57w-g8rw-8595</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:45:53（日本時間）
+
+In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:45:53（日本時間）<br><br>In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[zeep] zeep: XML Signature Wrapping in WS-Security signature verification | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-26xg-pprf-xrpv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-26xg-pprf-xrpv</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:55（日本時間）
+
+Summaryzeep&#39;s WS-Security signature verification (zeep.wsse.signature.Signature,MemorySignature, BinarySignature and verify_envelope()) is vulnerable toXML Signature Wrapping (XSW). Verification check]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:55（日本時間）<br><br>Summaryzeep&#39;s WS-Security signature verification (zeep.wsse.signature.Signature,MemorySignature, BinarySignature and verify_envelope()) is vulnerable toXML Signature Wrapping (XSW). Verification check</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : message.action could trust spoofed requester provenance | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4wvr-f35r-f8w4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4wvr-f35r-f8w4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:44:44（日本時間）
+
+Summarymessage.action could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender&#39;s identifier to channe]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:44:44（日本時間）<br><br>Summarymessage.action could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender&#39;s identifier to channe</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-38q3-4r84-crr8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-38q3-4r84-crr8</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:43:09（日本時間）
+
+Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:✅ Vulnerability — allowed_ips empty = allow all (line 5714]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:43:09（日本時間）<br><br>Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:✅ Vulnerability — allowed_ips empty = allow all (line 5714</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5pwf-qwq7-cwxj</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5pwf-qwq7-cwxj</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:48:50（日本時間）
+
+ImpactApplications that search untrusted HTML or XML documents with domutils&#39; findOne(), existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a dee]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:48:50（日本時間）<br><br>ImpactApplications that search untrusted HTML or XML documents with domutils&#39; findOne(), existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a dee</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cj6c-8r52-wgg4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cj6c-8r52-wgg4</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:44:18（日本時間）
+
+Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — pickle.loads() before signature verificati]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:44:18（日本時間）<br><br>Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — pickle.loads() before signature verificati</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@hono/aws-lambda] Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fchq-xxfc-3c5m</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fchq-xxfc-3c5m</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:47:27（日本時間）
+
+SummaryThe AWS Lambda adapter joined the Host header and the path as text to build the request URL, and did not check the Host value. A value such as x/admin# changed the path that Hono routes on.Deta]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:47:27（日本時間）<br><br>SummaryThe AWS Lambda adapter joined the Host header and the path as text to build the request URL, and did not check the Host value. A value such as x/admin# changed the path that Hono routes on.Deta</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[svglib] svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal &lt;image href=&quot;#...&quot;&gt; Vector References in SvgRenderer.renderNode() | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cmj4-5g24-pp37</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cmj4-5g24-pp37</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:37:47（日本時間）
+
+SummaryIn svglib &lt;= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) allows &lt;image xlink:href=&quot;#...&quot;&gt; / &lt;image href=&quot;#...&quot;&gt; elements to resolve and recursively re]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:37:47（日本時間）<br><br>SummaryIn svglib &lt;= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) allows &lt;image xlink:href=&quot;#...&quot;&gt; / &lt;image href=&quot;#...&quot;&gt; elements to resolve and recursively re</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-42h4-gpjh-8xhf</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-42h4-gpjh-8xhf</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:50:56（日本時間）
+
+ImpactApplications that pass many nodes of untrusted HTML or XML documents to domutils&#39; removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roo]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:50:56（日本時間）<br><br>ImpactApplications that pass many nodes of untrusted HTML or XML documents to domutils&#39; removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roo</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[es-toolkit] es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-mc5p-3gj7-h877</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-mc5p-3gj7-h877</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:43:31（日本時間）
+
+Summarytemplate in es-toolkit/compat assembles the body of a JavaScript function asa string and compiles it with new Function. Three separate values taken fromthe caller&#39;s options object are spliced i]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:43:31（日本時間）<br><br>Summarytemplate in es-toolkit/compat assembles the body of a JavaScript function asa string and compiles it with new Function. Three separate values taken fromthe caller&#39;s options object are spliced i</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Deeply nested documents overflow the call stack during text extraction | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f3vc-4w2g-4762</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f3vc-4w2g-4762</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:49:00（日本時間）
+
+ImpactApplications that extract text from untrusted HTML or XML documents with domutils&#39; getText(), textContent() or innerText() are affected. These functions called themselves once per level of the d]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:49:00（日本時間）<br><br>ImpactApplications that extract text from untrusted HTML or XML documents with domutils&#39; getText(), textContent() or innerText() are affected. These functions called themselves once per level of the d</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-qmjv-pqjf-57mh</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qmjv-pqjf-57mh</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:41:39（日本時間）
+
+Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — binds to 0.0.0.0 (line 6010)CONFIRMED. No ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:41:39（日本時間）<br><br>Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — binds to 0.0.0.0 (line 6010)CONFIRMED. No </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Deeply nested documents make find() and findAll() take quadratic time | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-qx47-vpjg-465w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qx47-vpjg-465w</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:49:10（日本時間）
+
+ImpactApplications that search untrusted HTML or XML documents with domutils&#39; find() or findAll(), or with the helpers built on find() (filter(), getElements(), getElementsByTagName(), getElementsByCl]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:49:10（日本時間）<br><br>ImpactApplications that search untrusted HTML or XML documents with domutils&#39; find() or findAll(), or with the helpers built on find() (filter(), getElements(), getElementsByTagName(), getElementsByCl</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[suricata-update] suricata-update: rule archive path traversal allows arbitrary file write | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:37:16（日本時間）
+
+Impactsuricata-update&#39;s embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A ma]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:37:16（日本時間）<br><br>Impactsuricata-update&#39;s embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A ma</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sqlparse] sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-xmww-55xg-h3vc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xmww-55xg-h3vc</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:37:19（日本時間）
+
+SummaryThe fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:37:19（日本時間）<br><br>SummaryThe fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[wcmatch] Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-5fhc-4v76-7q52</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5fhc-4v76-7q52</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:42:19（日本時間）
+
+SummaryWhen the GLOBSTAR flag is enabled, matching a long path against a pattern that has three or more ** separated by other text, such as **/src/**/test/**/*.py, takes time that grows as a high powe]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:42:19（日本時間）<br><br>SummaryWhen the GLOBSTAR flag is enabled, matching a long path against a pattern that has three or more ** separated by other text, such as **/src/**/test/**/*.py, takes time that grows as a high powe</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[postcss-selector-parser] postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-67xj-gfww-g738</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-67xj-gfww-g738</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:42:51（日本時間）
+
+SummaryFour code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untru]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:42:51（日本時間）<br><br>SummaryFour code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untru</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[hono] Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wh4w-qw73-cw25</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wh4w-qw73-cw25</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 9:34:49（日本時間）
+
+Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-fchq-xxfc-3c5m. This link is maintained to preserve external references.Original DescriptionHono before 4.13.26, an]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 9:34:49（日本時間）<br><br>Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-fchq-xxfc-3c5m. This link is maintained to preserve external references.Original DescriptionHono before 4.13.26, an</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Comparing the positions of deeply nested nodes takes quadratic time | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-pvqx-4ghw-x6gp</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-pvqx-4ghw-x6gp</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:48:30（日本時間）
+
+ImpactApplications that call domutils&#39; compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node&#39;s chain of ancestor]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:48:30（日本時間）<br><br>ImpactApplications that call domutils&#39; compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node&#39;s chain of ancestor</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pypdf]  pypdf allows excessive memory use through crafted CMap entries | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-vxwm-8m4v-3m2w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-vxwm-8m4v-3m2w</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:45:44（日本時間）
+
+ImpactAn attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already s]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:45:44（日本時間）<br><br>ImpactAn attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already s</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pnpm] pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-jg5c-8mvg-5wph</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jg5c-8mvg-5wph</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:44:10（日本時間）
+
+SummaryOn the Rust pnpm v12 install path, a dependency&#39;s package.json version string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a projec]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:44:10（日本時間）<br><br>SummaryOn the Rust pnpm v12 install path, a dependency&#39;s package.json version string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a projec</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[mcp-shell-server] mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-56qh-7rgp-wfgr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-56qh-7rgp-wfgr</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:41:25（日本時間）
+
+Summarymcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:41:25（日本時間）<br><br>Summarymcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[keyguard-express] KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f3h5-h6ch-chp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f3h5-h6ch-chp2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:37:00（日本時間）
+
+keyguard-express supports two admin token roles: owner (full access) and org_admin (intended to be scoped to a single organization). The middleware requireOrgAccess only verified that a calling token ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:37:00（日本時間）<br><br>keyguard-express supports two admin token roles: owner (full access) and org_admin (intended to be scoped to a single organization). The middleware requireOrgAccess only verified that a calling token </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/charts] Highcharts library bundled with Vaadin Charts has multiple vulnerabilities | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-cfx6-c7xx-c77g</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cfx6-c7xx-c77g</guid>
+            <pubDate>Tue, 22 Dec 2026 05:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 9:15:23（日本時間）
+
+Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclose]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 9:15:23（日本時間）<br><br>Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclose</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pillow] Pillow: ImageMath integer division and modulo can trigger a hardware exception | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-rr9w-vmjp-9cg9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rr9w-vmjp-9cg9</guid>
+            <pubDate>Tue, 22 Dec 2026 05:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 9:26:04（日本時間）
+
+SummaryImageMath&#39;s integer divide and modulo operators guard against a zero divisor but not against INT32_MIN divided by -1, which overflows and raises a hardware divide exception. A mode-I image carr]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 9:26:04（日本時間）<br><br>SummaryImageMath&#39;s integer divide and modulo operators guard against a zero divisor but not against INT32_MIN divided by -1, which overflows and raises a hardware divide exception. A mode-I image carr</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[cron-parser] cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-r9w7-75q6-r884</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r9w7-75q6-r884</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:41:27（日本時間）
+
+SummaryA crafted cron expression whose single field repeats a wildcard-list token(*,*,*,…) makes CronExpressionParser.parse() expand that field, at parse time, into anarray of 30 elements per input by]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:41:27（日本時間）<br><br>SummaryA crafted cron expression whose single field repeats a wildcard-list token(*,*,*,…) makes CronExpressionParser.parse() expand that field, at parse time, into anarray of 30 elements per input by</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5v8x-rm7w-m4c7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5v8x-rm7w-m4c7</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:55:17（日本時間）
+
+Found with AploSec and confirmed by execution.SummaryIn the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while wait]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:55:17（日本時間）<br><br>Found with AploSec and confirmed by execution.SummaryIn the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while wait</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-7pqp-3q23-mwr8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-7pqp-3q23-mwr8</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:55:04（日本時間）
+
+SummaryIn the stream and URL paths, an AVIF file whose first ftyp box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resol]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:55:04（日本時間）<br><br>SummaryIn the stream and URL paths, an AVIF file whose first ftyp box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resol</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[mysql2] mysql2: SQL injection under the server&#39;s NO_BACKSLASH_ESCAPES SQL mode | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f763-mv98-7rv9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f763-mv98-7rv9</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 4:32:13（日本時間）
+
+SummaryWhen a MySQL server runs with the NO_BACKSLASH_ESCAPES SQL mode, mysql2&#39;sclient-side escaping is unsafe and values passed to connection.query() arevulnerable to SQL injection - including throug]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 4:32:13（日本時間）<br><br>SummaryWhen a MySQL server runs with the NO_BACKSLASH_ESCAPES SQL mode, mysql2&#39;sclient-side escaping is unsafe and values passed to connection.query() arevulnerable to SQL injection - including throug</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[numcodecs] numcodecs: Arbitrary code execution when decoding data with the Pickle codec | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-jqc8-qjfv-5m6r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jqc8-qjfv-5m6r</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:57:01（日本時間）
+
+SummaryThe numcodecs.pickles.Pickle codec decodes data by calling pickle.loads onthe input buffer. Deserializing untrusted pickle data can execute arbitrary codeduring decoding. Because the Pickle cod]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:57:01（日本時間）<br><br>SummaryThe numcodecs.pickles.Pickle codec decodes data by calling pickle.loads onthe input buffer. Deserializing untrusted pickle data can execute arbitrary codeduring decoding. Because the Pickle cod</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gvwc-5hr5-44p8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gvwc-5hr5-44p8</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:54:31（日本時間）
+
+Found with AploSec and confirmed by execution.SummaryA 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes probe.sync block the event loop for about 23 seconds. The cost g]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:54:31（日本時間）<br><br>Found with AploSec and confirmed by execution.SummaryA 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes probe.sync block the event loop for about 23 seconds. The cost g</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ujson] ujson leaks objects returned by a recursive `default` handler | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-8g3h-c45c-7pg3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8g3h-c45c-7pg3</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:56:07（日本時間）
+
+Summaryultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ul]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:56:07（日本時間）<br><br>Summaryultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ul</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/rich-text-editor] Vaadin Rich Text Editor video embeds enable stored cross-site scripting | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-25pm-c39m-65gr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-25pm-c39m-65gr</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:19:33（日本時間）
+
+SummaryThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:19:33（日本時間）<br><br>SummaryThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[terriajs-server] TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-r86g-382c-jjp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r86g-382c-jjp2</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:13:21（日本時間）
+
+The blacklistedAddresses array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.DetailsThe current blacklist incl]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:13:21（日本時間）<br><br>The blacklistedAddresses array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.DetailsThe current blacklist incl</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4j9p-q6f9-vmwg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4j9p-q6f9-vmwg</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:21:04（日本時間）
+
+Cross-site scripting in Vaadin Icon. fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the ap]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:21:04（日本時間）<br><br>Cross-site scripting in Vaadin Icon. fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the ap</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/component-base] Prototype pollution in Vaadin Charts and Component Base deep merge helpers | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gwfx-7pfc-xg68</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gwfx-7pfc-xg68</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 6:45:35（日本時間）
+
+A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 6:45:35（日本時間）<br><br>A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node] Node.js: V8&#39;s JSON parser has a use-after-free | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x786-6gw9-p85p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x786-6gw9-p85p</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/18 6:34:47（日本時間）
+
+A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/18 6:34:47（日本時間）<br><br>A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[getplumber/plumber] plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories | Security Advisory for Github Actions]]></title>
+            <link>https://github.com/advisories/GHSA-w2xj-4v44-6rqr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w2xj-4v44-6rqr</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:58:43（日本時間）
+
+OverviewPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are c]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:58:43（日本時間）<br><br>OverviewPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are c</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pretalx] pretalx: Stored Cross-Site Scripting in Organiser Backend | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-5948-5q78-cvg6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5948-5q78-cvg6</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:39:45（日本時間）
+
+SummarySeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can atta]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:39:45（日本時間）<br><br>SummarySeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can atta</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[monailabel] MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-qc22-rmgc-vg94</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qc22-rmgc-vg94</guid>
+            <pubDate>Thu, 17 Dec 2026 01:40:04 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 6:47:55（日本時間）
+
+Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622Solved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 6:47:55（日本時間）<br><br>Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622Solved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vite] Vite: Network-exposed development server permits remote code execution | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-p4f5-76q4-ffq7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-p4f5-76q4-ffq7</guid>
+            <pubDate>Wed, 16 Dec 2026 20:06:24 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 2:26:37（日本時間）
+
+SummaryBy sending an HTTP request to the dev server, a arbitrary code execution was possible.ImpactOnly apps that match the following condition are affected:explicitly exposes the Vite dev server to t]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 2:26:37（日本時間）<br><br>SummaryBy sending an HTTP request to the dev server, a arbitrary code execution was possible.ImpactOnly apps that match the following condition are affected:explicitly exposes the Vite dev server to t</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vllm] vllm: Oversized images can exhaust server memory and disrupt service | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-v267-gpq6-pvhv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-v267-gpq6-pvhv</guid>
+            <pubDate>Wed, 16 Dec 2026 20:06:24 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 3:30:48（日本時間）
+
+SummaryThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.DetailsThe loader opened]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 3:30:48（日本時間）<br><br>SummaryThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.DetailsThe loader opened</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vllm] vllm explicit truncation-side handling can cause excessive tokenizer resource consumption | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-984c-w4rc-mv87</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-984c-w4rc-mv87</guid>
+            <pubDate>Wed, 16 Dec 2026 20:06:24 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 3:29:17（日本時間）
+
+SummaryAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.DetailsThe frontend performed truncation after tokenization when a requ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 3:29:17（日本時間）<br><br>SummaryAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.DetailsThe frontend performed truncation after tokenization when a requ</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-rfgr-cjwv-66j6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rfgr-cjwv-66j6</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 6:16:58（日本時間）
+
+SummaryParsing a crafted version range containing a long sequence of v or = characters can cause excessive CPU use in semver. Processing time grows quadratically with input length: doubling the input ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 6:16:58（日本時間）<br><br>SummaryParsing a crafted version range containing a long sequence of v or = characters can cause excessive CPU use in semver. Processing time grows quadratically with input length: doubling the input </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[coder.coder-remote] Coder VS Code extension allowed workspace settings to trigger command execution | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9q2g-22gh-hmgg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9q2g-22gh-hmgg</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 6:12:36（日本時間）
+
+ImpactThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a .vscode/settings.json file that change]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 6:12:36（日本時間）<br><br>ImpactThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a .vscode/settings.json file that change</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[network-ai] Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-m4jg-6w3q-gm86</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-m4jg-6w3q-gm86</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 1:28:57（日本時間）
+
+SummaryThe new secret / checkAuth() in v5.12.2 is sound, but it is wired into only the two POST mutating routes(/approve, /deny). The advisory&#39;s Recommended fix #1 (&quot;verify it … on the list/stats/SSE ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 1:28:57（日本時間）<br><br>SummaryThe new secret / checkAuth() in v5.12.2 is sound, but it is wired into only the two POST mutating routes(/approve, /deny). The advisory&#39;s Recommended fix #1 (&quot;verify it … on the list/stats/SSE </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[network-ai] network-ai: APSAdapter fail-open signature verification enables privilege escalation | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-3jf7-33vc-hgf4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-3jf7-33vc-hgf4</guid>
+            <pubDate>Tue, 15 Dec 2026 23:08:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/16 1:30:33（日本時間）
+
+SummaryAPSAdapter in network-ai initialises with a verificationMode of &#39;local&#39; by default. When no custom verifySignature callback is provided, the built-in fallback verifier at adapters/aps-adapter.t]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/16 1:30:33（日本時間）<br><br>SummaryAPSAdapter in network-ai initialises with a verificationMode of &#39;local&#39; by default. When no custom verifySignature callback is provided, the built-in fallback verifier at adapters/aps-adapter.t</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex] Convex CLI hardcoded local deployment secret enables code execution via malicious websites | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x7w9-v9f4-288p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x7w9-v9f4-288p</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:17:11（日本時間）
+
+SummaryFix: in each project that uses a local deployment, update to convex@1.41.0 or later, then run npx convex dev before using the local deployment again.Before convex@1.41.0, the Convex CLI started]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:17:11（日本時間）<br><br>SummaryFix: in each project that uses a local deployment, update to convex@1.41.0 or later, then run npx convex dev before using the local deployment again.Before convex@1.41.0, the Convex CLI started</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] Convex Auth v1: Password brute force bypassing the sign-in rate limit | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8294-qrgq-r2pw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8294-qrgq-r2pw</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:20:54（日本時間）
+
+SummaryConvex strongly recommends Convex Auth v1 users to update to @convex-dev/auth@0.0.99 or later.@convex-dev/auth up to 0.0.98 does not apply its failed sign-in rate limit to every path that check]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:20:54（日本時間）<br><br>SummaryConvex strongly recommends Convex Auth v1 users to update to @convex-dev/auth@0.0.99 or later.@convex-dev/auth up to 0.0.98 does not apply its failed sign-in rate limit to every path that check</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tedious] Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-667v-p4hv-c6vx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-667v-p4hv-c6vx</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 6:32:53（日本時間）
+
+Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-2mw9-3rwf-qwcg. This link is maintained to preserve external references.Original Descriptiontedious from 0.0.5 befo]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 6:32:53（日本時間）<br><br>Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-2mw9-3rwf-qwcg. This link is maintained to preserve external references.Original Descriptiontedious from 0.0.5 befo</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[parse-nested-form-data] Duplicate Advisory: Unbounded array index in field names causes event loop DoS | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-rxmq-gmrf-5fpx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rxmq-gmrf-5fpx</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 6:32:55（日本時間）
+
+Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-27g4-8gfp-mm2j. This link is maintained to preserve external references.Original Descriptionparse-nested-form-data ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 6:32:55（日本時間）<br><br>Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-27g4-8gfp-mm2j. This link is maintained to preserve external references.Original Descriptionparse-nested-form-data </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-579h-4cfp-fh53</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-579h-4cfp-fh53</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:11:20（日本時間）
+
+ImpactAn unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can&#39;t be guessed, but are often available within apps that query data.PatchesUpgrading to v0.0.96 close]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:11:20（日本時間）<br><br>ImpactAn unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can&#39;t be guessed, but are often available within apps that query data.PatchesUpgrading to v0.0.96 close</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex] Convex CLI improperly validates local deployment backend versions | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9mw5-7p28-rvv4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9mw5-7p28-rvv4</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:13:57（日本時間）
+
+SummaryFix: upgrade to convex@1.48.0 or later.In convex 1.32.0 through 1.47.x, the Convex CLI used the backendVersion field of a local deployment&#39;s config.json without validating it. Since 1.32.0, tha]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:13:57（日本時間）<br><br>SummaryFix: upgrade to convex@1.48.0 or later.In convex 1.32.0 through 1.47.x, the Convex CLI used the backendVersion field of a local deployment&#39;s config.json without validating it. Since 1.32.0, tha</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[parse-nested-form-data] parse-nested-form-data vulnerable to denial of service via large array indices | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-27g4-8gfp-mm2j</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-27g4-8gfp-mm2j</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 3:05:20（日本時間）
+
+ImpactA single form field with a large array index in its name, such as a[100000000], blocks the JavaScript event loop while parseFormData runs. The time grows with the index: about 1.4 s for a[100000]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 3:05:20（日本時間）<br><br>ImpactA single form field with a large array index in its name, such as a[100000000], blocks the JavaScript event loop while parseFormData runs. The time grows with the index: about 1.4 s for a[100000</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] Convex Auth v1: Account takeover with phone sign-in | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-v5f6-vr9p-5pr6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-v5f6-vr9p-5pr6</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 1:22:22（日本時間）
+
+SummaryIn @convex-dev/auth before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.Convex rolled out a temporary server-side fix]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 1:22:22（日本時間）<br><br>SummaryIn @convex-dev/auth before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.Convex rolled out a temporary server-side fix</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tedious] tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-2mw9-3rwf-qwcg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-2mw9-3rwf-qwcg</guid>
+            <pubDate>Tue, 15 Dec 2026 03:06:35 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/15 7:07:23（日本時間）
+
+SummaryThe client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. OutgoingMessageStream._write() computes the payload length as packetSize - 8. With a packet size of 8 the len]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/15 7:07:23（日本時間）<br><br>SummaryThe client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. OutgoingMessageStream._write() computes the payload length as packetSize - 8. With a packet size of 8 the len</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-p8mc-r577-q897</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-p8mc-r577-q897</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:38:49（日本時間）
+
+SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.From convex 1.22.0 to 1.40.0, npx convex dev in anonymous mode (including agent mode) started a local HTTP server that returned ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:38:49（日本時間）<br><br>SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.From convex 1.22.0 to 1.40.0, npx convex dev in anonymous mode (including agent mode) started a local HTTP server that returned </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@convex-dev/auth] Convex-dev/auth: Account takeover via verification-code brute force | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-hmvv-g278-4x95</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-hmvv-g278-4x95</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:16:36（日本時間）
+
+SummaryWe strongly recommend updating to @convex-dev/auth@0.0.98 or later.@convex-dev/auth from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affect]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:16:36（日本時間）<br><br>SummaryWe strongly recommend updating to @convex-dev/auth@0.0.98 or later.@convex-dev/auth from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affect</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/directus9] d9: Public registration sends the verification email to the submitted address instead of the matched account | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8882-8vh7-g5jc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8882-8vh7-g5jc</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:00:24（日本時間）
+
+Port of upstream GHSA-8xp8-xrh2-88vr. The same vulnerability affects d9&#39;s public registration (#375). Fixed in d9 by #533, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryPublic reg]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:00:24（日本時間）<br><br>Port of upstream GHSA-8xp8-xrh2-88vr. The same vulnerability affects d9&#39;s public registration (#375). Fixed in d9 by #533, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryPublic reg</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-j4r8-p2w5-vqg7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-j4r8-p2w5-vqg7</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:57:45（日本時間）
+
+Fixed in d9 by #534, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAn authenticated user with update (or delete) permission on any collection can filter &quot;by query&quot; on fields and r]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:57:45（日本時間）<br><br>Fixed in d9 by #534, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAn authenticated user with update (or delete) permission on any collection can filter &quot;by query&quot; on fields and r</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-mf59-3w52-vvfv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-mf59-3w52-vvfv</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:00:13（日本時間）
+
+Fixed in d9 by #540, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryThe Mail Service&#39;s renderTemplate resolves a user-influenced template name with path.resolve/path.join and never]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:00:13（日本時間）<br><br>Fixed in d9 by #540, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryThe Mail Service&#39;s renderTemplate resolves a user-influenced template name with path.resolve/path.join and never</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8fq9-3c25-x53p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8fq9-3c25-x53p</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:00:55（日本時間）
+
+Fixed in d9 by #539, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of th]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:00:55（日本時間）<br><br>Fixed in d9 by #539, released in @wbce-d9/api 12.9.2, @wbce-d9/directus9 12.0.30.SummaryAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of th</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-qw8j-4xj7-6f28</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qw8j-4xj7-6f28</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:40:34（日本時間）
+
+SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.In convex 1.41.0 to 1.47.0, the local dashboard that npx convex dev serves in anonymous mode (including agent mode) was vulnerab]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:40:34（日本時間）<br><br>SummaryFix: update to convex@1.48.0 or later and restart npx convex dev.In convex 1.41.0 to 1.47.0, the local dashboard that npx convex dev serves in anonymous mode (including agent mode) was vulnerab</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x6rf-prwv-q8pp</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x6rf-prwv-q8pp</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:34:40（日本時間）
+
+Port of upstream GHSA-7vcx-mhxq-9j96. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDenial of service on GET ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:34:40（日本時間）<br><br>Port of upstream GHSA-7vcx-mhxq-9j96. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDenial of service on GET </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[convex-helpers] convex-helpers: Default-deny RLS bypass via ID-only database calls | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wpxp-gqx6-4p5w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wpxp-gqx6-4p5w</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 9:21:24（日本時間）
+
+SummaryWhen row-level security (RLS) from convex-helpers/server/rowLevelSecurity was configured with { defaultPolicy: &quot;deny&quot; }, the default-deny policy was not applied to db.get(id) calls that omit th]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 9:21:24（日本時間）<br><br>SummaryWhen row-level security (RLS) from convex-helpers/server/rowLevelSecurity was configured with { defaultPolicy: &quot;deny&quot; }, the default-deny policy was not applied to db.get(id) calls that omit th</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-vj8w-6ggc-jp53</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-vj8w-6ggc-jp53</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:35:14（日本時間）
+
+Port of upstream GHSA-xw72-c69j-h2rj. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDirectus exposed the util]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:35:14（日本時間）<br><br>Port of upstream GHSA-xw72-c69j-h2rj. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryDirectus exposed the util</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/directus9] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-3422-566c-6jgv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-3422-566c-6jgv</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:39:20（日本時間）
+
+Port of upstream GHSA-gwvv-rr68-cmv6. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA single unauthenticated ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:39:20（日本時間）<br><br>Port of upstream GHSA-gwvv-rr68-cmv6. d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA single unauthenticated </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@wbce-d9/api] d9: Directus GraphQL Field Duplication Denial of Service | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-xgcf-vwwf-555c</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xgcf-vwwf-555c</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:33 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/12 8:55:22（日本時間）
+
+Port of upstream GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA denial]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/12 8:55:22（日本時間）<br><br>Port of upstream GHSA-7hmh-pfrp-vcx4 (CVE-2024-39895). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in @wbce-d9/api 12.9.1, @wbce-d9/directus9 12.0.29.SummaryA denial</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-2756-j7rr-9464</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-2756-j7rr-9464</guid>
+            <pubDate>Tue, 08 Dec 2026 01:08:12 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/8 7:12:24（日本時間）
+
+A path traversal vulnerability exists in unzipper that allows ZIP archive entries to be written outside the intended extraction directory.Although CVE-2018-1002203 addressed classic ../../ traversal a]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/8 7:12:24（日本時間）<br><br>A path traversal vulnerability exists in unzipper that allows ZIP archive entries to be written outside the intended extraction directory.Although CVE-2018-1002203 addressed classic ../../ traversal a</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+    </channel>
+</rss>
