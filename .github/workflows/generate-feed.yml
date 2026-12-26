@@ -102,6 +102,9 @@ jobs:
       - uses: ./.github/actions/save-feed-cache
         # 取得済み記事を生成失敗後も保存する。復元・生成開始前の失敗では保存しない。
         if: ${{ always() && steps.restore_feed_cache.outcome == 'success' && steps.generate_feeds.outcome != 'skipped' }}
+      # キャッシュは全画像を保持し、今回の公開対象からだけ未参照画像を除く。
+      - name: Prune unreferenced public thumbnails
+        run: node .github/scripts/prune-public-thumbnails.cjs
       - name: Upload site
         id: site_artifact
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
