@@ -1,0 +1,428 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Zenn Physical AI関連タグ｜企業テックブログRSS",
+    "home_page_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-physical-ai/",
+    "feed_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/zenn-physical-ai/feeds/feed.json",
+    "description": "Zenn Physical AI関連タグセクションのブログ更新をまとめたRSSフィード",
+    "icon": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://zenn.dev/aungkaung1928/articles/d59f72c1ce2d58",
+            "content_html": "シミュレーションの中のロボットアーム（SO-ARM100）が、赤いキューブを持ち上げようとしています。キューブの位置は左右で同じです。左のモデルは次の動作を1ステップ分だけ予測し、右のモデルは20ステップ分、時間にして1秒分をまとめて予測します。 この映像では左が失敗し、右が成功しています。ただ、これはノートPCで学習したモデルの、1回分の例にすぎません。そこで Kaggle の無料 GPU を使い、それぞれ16回ずつ学習し直して成功率を比べました。 平均では20ステップのほうが上です。ただ、20ステップ版には成功率6%のモデルも87%のモデルもあります。コードも200本のデモも学習の設...",
+            "url": "https://zenn.dev/aungkaung1928/articles/d59f72c1ce2d58",
+            "title": "ロボットの模倣学習で1ステップ予測と20ステップ予測を比較してみた。16回ずつ学習して見えた成功率のばらつき | Zennの「robotics」のフィード",
+            "summary": "シミュレーションの中のロボットアーム（SO-ARM100）が、赤いキューブを持ち上げようとしています。キューブの位置は左右で同じです。左のモデルは次の動作を1ステップ分だけ予測し、右のモデルは20ステップ分、時間にして1秒分をまとめて予測します。 この映像では左が失敗し、右が成功しています。ただ、これはノートPCで学習したモデルの、1回分の例にすぎません。そこで Kaggle の無料 GPU を使",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--3ABsVO01--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AD%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E3%2581%25AE%25E6%25A8%25A1%25E5%2580%25A3%25E5%25AD%25A6%25E7%25BF%2592%25E3%2581%25A71%25E3%2582%25B9%25E3%2583%2586%25E3%2583%2583%25E3%2583%2597%25E4%25BA%2588%25E6%25B8%25AC%25E3%2581%25A820%25E3%2582%25B9%25E3%2583%2586%25E3%2583%2583%25E3%2583%2597%25E4%25BA%2588%25E6%25B8%25AC%25E3%2582%2592%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25E3%2580%258216%25E5%259B%259E%25E3%2581%259A%25E3%2581%25A4%25E5%25AD%25A6%25E7%25BF%2592%25E3%2581%2597%25E3%2581%25A6%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%25E6%2588%2590%25E5%258A%259F%25E7%258E%2587%25E3%2581%25AE%25E3%2581%25B0%25E3%2582%2589%25E3%2581%25A4%25E3%2581%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Aung%2520Kaung%2520Myat%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTElIMTNqenY3anFMa3lUQVNVa282dGF1Mzk5MXJ1UHFpUVlObUVFaGlCbjBvdk5Ndmg9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2027-01-01T07:20:37.000Z",
+            "date_published": "2027-01-01T07:20:37.000Z",
+            "author": {
+                "name": "Aung Kaung Myat"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "ロボットの模倣学習で1ステップ予測と20ステップ予測を比較してみた。16回ずつ学習して見えた成功率のばらつき",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/coh/articles/isaac-sim-6-3-so101-python-camera",
+            "content_html": "前回の記事では、GCP 上に NVIDIA L4 の検証環境を立てて Isaac Sim 6.3 を WebRTC で動かすところまで構築しました。 今回はその続きとして、LeRobot でおなじみの 6 軸ロボットアーム SO-101 の公式 URDF を Isaac Sim 6.3 に読み込み、Python（Script Editor）から 6 軸の関節を動かしつつ、カメラ映像を画像として自動取得する ところまでやってみました。 「カメラで見て → Python / AI で判断して → SO-101 を動かす」ための最初の土台づくりになります。 本題の前に、クラウド GPU 運用な...",
+            "url": "https://zenn.dev/coh/articles/isaac-sim-6-3-so101-python-camera",
+            "title": "GCP の Isaac Sim 6.3 に SO-101 を読み込んで、Python で関節制御とカメラ撮影をしてみた | Zennの「robotics」のフィード",
+            "summary": "前回の記事では、GCP 上に NVIDIA L4 の検証環境を立てて Isaac Sim 6.3 を WebRTC で動かすところまで構築しました。 今回はその続きとして、LeRobot でおなじみの 6 軸ロボットアーム SO-101 の公式 URDF を Isaac Sim 6.3 に読み込み、Python（Script Editor）から 6 軸の関節を動かしつつ、カメラ映像を画像として自動",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--KUsp_16E--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GCP%2520%25E3%2581%25AE%2520Isaac%2520Sim%25206.3%2520%25E3%2581%25AB%2520SO-101%2520%25E3%2582%2592%25E8%25AA%25AD%25E3%2581%25BF%25E8%25BE%25BC%25E3%2582%2593%25E3%2581%25A7%25E3%2580%2581Python%2520%25E3%2581%25A7%25E9%2596%25A2%25E7%25AF%2580%25E5%2588%25B6%25E5%25BE%25A1%25E3%2581%25A8%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%25E6%2592%25AE%25E5%25BD%25B1%25E3%2582%2592%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Coconiwa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRiMWM3MDc5MDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-31T07:50:34.000Z",
+            "date_published": "2026-12-31T07:50:34.000Z",
+            "author": {
+                "name": "Coconiwa"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "GCP の Isaac Sim 6.3 に SO-101 を読み込んで、Python で関節制御とカメラ撮影をしてみた",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/aungkaung1928/articles/310d7734109cb8",
+            "content_html": "Hugging Face で公開されている SO-100 のデータセット lerobot/svla_so100_stacking から、3つのエピソードを並べた画像です。左から開始、中間、終了のフレームです。 赤いキューブを青いキューブに積むタスクなのに、中段と下段ではアームが止まったままです。下段に至っては、最初から積んであったキューブが途中で崩れています。録画を止め忘れたのか、片付けの場面が入ったのかもしれません。 こういうデモは外したほうが良さそうに見えます。そこで、外すとアクションの予測誤差が本当に減るのかを調べてみました。 先に結果を書くと、減りませんでした。誤差をはっきり増や...",
+            "url": "https://zenn.dev/aungkaung1928/articles/310d7734109cb8",
+            "title": "LeRobotの公開データセットから怪しいデモを外すと、予測誤差は減るのか調べてみた | Zennの「robotics」のフィード",
+            "summary": "Hugging Face で公開されている SO-100 のデータセット lerobot/svla_so100_stacking から、3つのエピソードを並べた画像です。左から開始、中間、終了のフレームです。 赤いキューブを青いキューブに積むタスクなのに、中段と下段ではアームが止まったままです。下段に至っては、最初から積んであったキューブが途中で崩れています。録画を止め忘れたのか、片付けの場面が入",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--KRNb_O2E--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:LeRobot%25E3%2581%25AE%25E5%2585%25AC%25E9%2596%258B%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2581%258B%25E3%2582%2589%25E6%2580%25AA%25E3%2581%2597%25E3%2581%2584%25E3%2583%2587%25E3%2583%25A2%25E3%2582%2592%25E5%25A4%2596%25E3%2581%2599%25E3%2581%25A8%25E3%2580%2581%25E4%25BA%2588%25E6%25B8%25AC%25E8%25AA%25A4%25E5%25B7%25AE%25E3%2581%25AF%25E6%25B8%259B%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Aung%2520Kaung%2520Myat%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTElIMTNqenY3anFMa3lUQVNVa282dGF1Mzk5MXJ1UHFpUVlObUVFaGlCbjBvdk5Ndmg9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-31T06:43:39.000Z",
+            "date_published": "2026-12-31T06:43:39.000Z",
+            "author": {
+                "name": "Aung Kaung Myat"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "LeRobotの公開データセットから怪しいデモを外すと、予測誤差は減るのか調べてみた",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/asyncyu/articles/7e676c65e94d62",
+            "content_html": "フィジカルAI（ロボットが物理世界で作業するためのAI）のデータ収集コストを下げる最短の組み合わせは、事前学習にウェブ動画とEgocentric（一人称視点）映像、操作精度の学習にUMI、仕上げに少量の実機データを使う構成です。Bright Dataのビデオデータは、ウェブ動画を大量に収集し、動画からロボット方策を学習するVLA（Vision-Language-Action）向けの経路であり、収集用ハードウェアも現場作業者も不要です。 UMI（Universal Manipulation Interface）は、ロボットを使わずに手持ちグリッパーで見本を収集する方式です。原論文ではグリッ...",
+            "url": "https://zenn.dev/asyncyu/articles/7e676c65e94d62",
+            "title": "フィジカルAIのデータ収集コストを比較する：UMI・Egocentric・世界モデル・合成データ・ウェブ動画 | Zennの「Physical AI」のフィード",
+            "summary": "フィジカルAI（ロボットが物理世界で作業するためのAI）のデータ収集コストを下げる最短の組み合わせは、事前学習にウェブ動画とEgocentric（一人称視点）映像、操作精度の学習にUMI、仕上げに少量の実機データを使う構成です。Bright Dataのビデオデータは、ウェブ動画を大量に収集し、動画からロボット方策を学習するVLA（Vision-Language-Action）向けの経路であり、収集",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--YfBjurxK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B8%25E3%2582%25AB%25E3%2583%25ABAI%25E3%2581%25AE%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E5%258F%258E%25E9%259B%2586%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259AUMI%25E3%2583%25BBEgocentric%25E3%2583%25BB%25E4%25B8%2596%25E7%2595%258C%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2583%25BB%25E5%2590%2588%25E6%2588%2590%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BB%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E5%258B%2595%25E7%2594%25BB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Bright%2520Data%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-31T02:38:09.000Z",
+            "date_published": "2026-12-31T02:38:09.000Z",
+            "author": {
+                "name": "Bright Data"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "フィジカルAIのデータ収集コストを比較する：UMI・Egocentric・世界モデル・合成データ・ウェブ動画",
+                "blogTitle": "Zennの「Physical AI」のフィード",
+                "blogLink": "https://zenn.dev/topics/physicalai",
+                "blogLinkMd5Hash": "34e402e185b982e8083f7236d5d0a22f",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/coh/articles/isaac-sim-6-3-gcp-l4-setup",
+            "content_html": "最近、ロボティクスや Physical AI の文脈で NVIDIA Isaac Sim を触ってみたいと思うようになりました。 ただ、調べ始めてすぐぶつかったのが ハードウェアの壁 です。 Isaac Sim をローカルで快適に動かせる RTX 4090 / 5090 クラスのワークステーションを組もうとすると、かなりの出費になります。 欲しい気持ちはもちろんあるものの、冷静に考えると： 本当に自分の用途で Isaac Sim を使い倒すか、まだ分からない VRAM は 24GB で足りるのか、32GB 以上必要なのかも実測していない まずはチュートリアルや基本操作を触って手応えを確か...",
+            "url": "https://zenn.dev/coh/articles/isaac-sim-6-3-gcp-l4-setup",
+            "title": "ローカルGPUマシンを買う前に、GCP Spot（NVIDIA L4）で Isaac Sim 6.3 を始めてみた | Zennの「robotics」のフィード",
+            "summary": "最近、ロボティクスや Physical AI の文脈で NVIDIA Isaac Sim を触ってみたいと思うようになりました。 ただ、調べ始めてすぐぶつかったのが ハードウェアの壁 です。 Isaac Sim をローカルで快適に動かせる RTX 4090 / 5090 クラスのワークステーションを組もうとすると、かなりの出費になります。 欲しい気持ちはもちろんあるものの、冷静に考えると： 本当に",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--OCoE6Icb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABGPU%25E3%2583%259E%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%2592%25E8%25B2%25B7%25E3%2581%2586%25E5%2589%258D%25E3%2581%25AB%25E3%2580%2581GCP%2520Spot%25EF%25BC%2588NVIDIA%2520L4%25EF%25BC%2589%25E3%2581%25A7%2520Isaac%2520Sim%25206.3%2520%25E3%2582%2592%25E5%25A7%258B%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Coconiwa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRiMWM3MDc5MDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-31T01:20:39.000Z",
+            "date_published": "2026-12-31T01:20:39.000Z",
+            "author": {
+                "name": "Coconiwa"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "ローカルGPUマシンを買う前に、GCP Spot（NVIDIA L4）で Isaac Sim 6.3 を始めてみた",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/atokiwa/articles/dexscale-dexrl-g1-h2-eval",
+            "content_html": "NVlabs の分散強化学習フレームワーク DexScale と DexRL の設計を前段で図解し、後段で Isaac Lab 標準の rsl_rl と比較した Unitree G1・H2 歩行の実測結果を報告します。ライブ編集の速さと 2 GPU 同期での線形スケーリングを確認できましたが、素の PPO での非同期実行では学習が停止し、rsl_rl との間に安定性の差も現れました。 Isaac Lab（Mittal ら, 2025）と rsl_rl（Rudin ら, 2021）や skrl（Serrano-Muñoz ら, 2023）などの一体型（モノリシック）ライブラリにより、単一 ...",
+            "url": "https://zenn.dev/atokiwa/articles/dexscale-dexrl-g1-h2-eval",
+            "title": "Isaac Lab で DexScale / DexRL と rsl_rl を比較する（Unitree G1・H2 歩行） | Zennの「robotics」のフィード",
+            "summary": "NVlabs の分散強化学習フレームワーク DexScale と DexRL の設計を前段で図解し、後段で Isaac Lab 標準の rsl_rl と比較した Unitree G1・H2 歩行の実測結果を報告します。ライブ編集の速さと 2 GPU 同期での線形スケーリングを確認できましたが、素の PPO での非同期実行では学習が停止し、rsl_rl との間に安定性の差も現れました。 Isaac ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--Jh3VqKrF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Isaac%2520Lab%2520%25E3%2581%25A7%2520DexScale%2520%252F%2520DexRL%2520%25E3%2581%25A8%2520rsl_rl%2520%25E3%2582%2592%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%2599%25E3%2582%258B%25EF%25BC%2588Unitree%2520G1%25E3%2583%25BBH2...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:a.tokiwa%2520%257C%2520%25E5%25B8%25B8%25E7%259B%25A4%25E6%2599%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDczdE9TLVE1NjJsOGplTldTRU9TTXRUdG82RGMzaEVreGZvVEJLamxvVWZwLVBCND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-30T01:00:06.000Z",
+            "date_published": "2026-12-30T01:00:06.000Z",
+            "author": {
+                "name": "a.tokiwa | 常盤晟"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Isaac Lab で DexScale / DexRL と rsl_rl を比較する（Unitree G1・H2 歩行）",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers",
+            "content_html": "最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関心が高まっています。 一方で、ソフトウェアエンジニアの視点からこの分野を見たとき、実際にロボットを動かすためには何が必要で、どのような技術がどこで使われているのか、全体像をつかむのは意外と難しいのではないでしょうか。 本記事では、ロボティクスに興味はあるものの、まだ本格的に触れたことがないソフトウェアエンジニアに向けて、以下の内容を整理します。 Physical AIとは何か、どのような分野に応用されるのか ロボットの身体と、それ...",
+            "url": "https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers",
+            "title": "ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩 | Zennの「Physical AI」のフィード",
+            "summary": "最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関心が高まっています。 一方で、ソフトウェアエンジニアの視点からこの分野を見たとき、実際にロボットを動かすためには何が必要で、どのような技術がどこで使われているのか、全体像をつかむのは意外と難しいのではないでしょうか。 本記事では、ロボティク",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--jQBE3SYD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25A2%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AEPhysical%2520AI%25E5%2585%25A5%25E9%2596%2580%2520%25E2%2580%2595%2520%25E6%258A%2580%25E8%25A1%2593%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25AE%25E5%2585%25A8%25E4%25BD%2593%25E5%2583%258F%25E3%2581%25A8%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25E4%25B8%2580%25E6%25AD%25A9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gakutofurukawa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWdnc2JwOTdpMEZYa2VqdzRrdF9RUE9zcGFPSDFJODRvUE5pMXgtdXZuckRWWGwwY2w9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-29T13:47:41.000Z",
+            "date_published": "2026-12-29T13:47:41.000Z",
+            "author": {
+                "name": "gakutofurukawa"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩",
+                "blogTitle": "Zennの「Physical AI」のフィード",
+                "blogLink": "https://zenn.dev/topics/physicalai",
+                "blogLinkMd5Hash": "34e402e185b982e8083f7236d5d0a22f",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers",
+            "content_html": "最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関心が高まっています。 一方で、ソフトウェアエンジニアの視点からこの分野を見たとき、実際にロボットを動かすためには何が必要で、どのような技術がどこで使われているのか、全体像をつかむのは意外と難しいのではないでしょうか。 本記事では、ロボティクスに興味はあるものの、まだ本格的に触れたことがないソフトウェアエンジニアに向けて、以下の内容を整理します。 Physical AIとは何か、どのような分野に応用されるのか ロボットの身体と、それ...",
+            "url": "https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers",
+            "title": "ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩 | Zennの「robotics」のフィード",
+            "summary": "最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関心が高まっています。 一方で、ソフトウェアエンジニアの視点からこの分野を見たとき、実際にロボットを動かすためには何が必要で、どのような技術がどこで使われているのか、全体像をつかむのは意外と難しいのではないでしょうか。 本記事では、ロボティク",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--jQBE3SYD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25A2%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AEPhysical%2520AI%25E5%2585%25A5%25E9%2596%2580%2520%25E2%2580%2595%2520%25E6%258A%2580%25E8%25A1%2593%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25AE%25E5%2585%25A8%25E4%25BD%2593%25E5%2583%258F%25E3%2581%25A8%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25E4%25B8%2580%25E6%25AD%25A9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gakutofurukawa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWdnc2JwOTdpMEZYa2VqdzRrdF9RUE9zcGFPSDFJODRvUE5pMXgtdXZuckRWWGwwY2w9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-29T13:47:41.000Z",
+            "date_published": "2026-12-29T13:47:41.000Z",
+            "author": {
+                "name": "gakutofurukawa"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/taigensato/books/7a028216e00a53",
+            "content_html": "研究者でも専門家でもない者の思考実験としては、そろそろ限界かも知れません。例により、保証はできませんので、検証、実機での実験は自己責任でお願いいたします。無償公開およびMITライセンスに従います。 今回も軽量、安全を軸に、古典を組み合わせて、確率の世界と現実のストーリをつなごうと試みました。3章で終了予定でしたが、菲才浅学故、上手くいかないので、思考実験のプロセスを7章まで見て頂くしかないと割り切りました。何かのお役に立てば幸いです。述語論理は、AI冬の時代のナレッジエンジニア不足の頃に学んだものです。何が起こるか説明できないが大量の学習した 対 ロジック以外は、会話しようか という思考実験です。本書の構成（第0章から第6章までのつながり）第0章：身体性の獲得• 第1章 記号接地と基準語閉辞書FOL）• 第2章 非同期マルチレート統合• 第3章 統合リファレンス• 第4章 視覚認識の現実解• 第5章 未知障害物の幾何学的検出と「機能属性ベース（OCP）」• 第6章 拡張設計その2：一階述語論理（FOL）の仕組みと120語基本動詞のアクチュエータ直結統合• 第7章 拡張設計その3：人とロ",
+            "url": "https://zenn.dev/taigensato/books/7a028216e00a53",
+            "title": "Engineering Notes From A Retired Engineer to Future Ones　現実と戦う知能の試行錯誤 | Zennの「robotics」のフィード",
+            "summary": "研究者でも専門家でもない者の思考実験としては、そろそろ限界かも知れません。例により、保証はできませんので、検証、実機での実験は自己責任でお願いいたします。無償公開およびMITライセンスに従います。 今回も軽量、安全を軸に、古典を組み合わせて、確率の世界と現実のストーリをつなごうと試みました。3章で終了予定でしたが、菲才浅学故、上手くいかないので、思考実験のプロセスを7章まで見て頂くしかないと割り切",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--1CWg_knr--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci8wOGRmYjYwZjIwLmpwZWc=%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
+            "date_modified": "2026-12-29T13:20:49.000Z",
+            "date_published": "2026-12-29T13:20:49.000Z",
+            "author": {
+                "name": "taigen"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Engineering Notes From A Retired Engineer to Future Ones　現実と戦う知能の試行錯誤",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/hiouchiy/articles/ac235cb9d4a952",
+            "content_html": "個人の検証結果であり、所属組織の公式見解やサポートを示すものではありません。数値はすべてシミュレーションでの結果で、実機のロボットでは試していません。 まずは、5 分 26 秒のデモ動画を見てください（字幕とナレーションつき）。 ナレーションは、日本語の音声合成モデル Irodori-TTS v5-Small（MIT ライセンス）で作った AI の音声です。合成も Databricks の AI Runtime（A10 1 枚）で行い、読み間違いがないかを音声認識（Whisper）で確かめました。 ロボットアームが赤いキューブをつかんで、緑のキューブの上に積んでいます。操作しているのは人...",
+            "url": "https://zenn.dev/hiouchiy/articles/ac235cb9d4a952",
+            "title": "AIが自分でコードを書いてロボットを動かす：ETA-RL-27BをDatabricksで動かし、日本語で積み木を積ませてみた | Zennの「robotics」のフィード",
+            "summary": "個人の検証結果であり、所属組織の公式見解やサポートを示すものではありません。数値はすべてシミュレーションでの結果で、実機のロボットでは試していません。 まずは、5 分 26 秒のデモ動画を見てください（字幕とナレーションつき）。 ナレーションは、日本語の音声合成モデル Irodori-TTS v5-Small（MIT ライセンス）で作った AI の音声です。合成も Databricks の AI ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--kyY4dBHO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E6%259B%25B8%25E3%2581%2584%25E3%2581%25A6%25E3%2583%25AD%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%25EF%25BC%259AETA-RL-27B%25E3%2582%2592Databricks%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2580%2581%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2581%25A7%25E7%25A9%258D%25E3%2581%25BF%25E6%259C%25A8%25E3%2582%2592%25E7%25A9%258D...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Hiroshi%2520Ouchiyama%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM4YjIxMDI2YzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-29T11:34:11.000Z",
+            "date_published": "2026-12-29T11:34:11.000Z",
+            "author": {
+                "name": "Hiroshi Ouchiyama (Databricks Japan)"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AIが自分でコードを書いてロボットを動かす：ETA-RL-27BをDatabricksで動かし、日本語で積み木を積ませてみた",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/atokiwa/articles/psi01-planner-goal-ablation",
+            "content_html": "USC Physical Superintelligence Lab のヒューマノイド基盤モデル Ψ0.1 は、言語指示を「Δt 秒先の頭部カメラ画像 1 枚」へ変換して VLA に入力し、長期タスクを外から誘導する手法です。前半では課題と三層アーキテクチャ、他手法との位置づけを図とともに整理し、後半では 12 GB GPU 上でアクションプランナー単体を動作させて目標画像の寄与をアブレーション検証した実測結果を報告します。 長期のヒューマノイド全身操作には従来手法ごとに 3 つの課題があります。先行研究 Ψ₀ のようなエンドツーエンド型（単一モデル型）VLA は、未知の物体や配置で言語...",
+            "url": "https://zenn.dev/atokiwa/articles/psi01-planner-goal-ablation",
+            "title": "目標画像で行動はどれだけ変わるか？VLA「Ψ0.1（Psi0.1）」を 12 GB GPU で単体検証 | Zennの「robotics」のフィード",
+            "summary": "USC Physical Superintelligence Lab のヒューマノイド基盤モデル Ψ0.1 は、言語指示を「Δt 秒先の頭部カメラ画像 1 枚」へ変換して VLA に入力し、長期タスクを外から誘導する手法です。前半では課題と三層アーキテクチャ、他手法との位置づけを図とともに整理し、後半では 12 GB GPU 上でアクションプランナー単体を動作させて目標画像の寄与をアブレーション検",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--9js-Sbcw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%259B%25AE%25E6%25A8%2599%25E7%2594%25BB%25E5%2583%258F%25E3%2581%25A7%25E8%25A1%258C%25E5%258B%2595%25E3%2581%25AF%25E3%2581%25A9%25E3%2582%258C%25E3%2581%25A0%25E3%2581%2591%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2581%258B%25EF%25BC%259FVLA%25E3%2580%258C%25CE%25A80.1%25EF%25BC%2588Psi0.1%25EF%25BC%2589%25E3%2580%258D%25E3%2582%2592%252012%2520GB%2520GPU%2520%25E3%2581%25A7%25E5%258D%2598%25E4%25BD%2593%25E6%25A4%259C%25E8%25A8%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:a.tokiwa%2520%257C%2520%25E5%25B8%25B8%25E7%259B%25A4%25E6%2599%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDczdE9TLVE1NjJsOGplTldTRU9TTXRUdG82RGMzaEVreGZvVEJLamxvVWZwLVBCND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-29T01:00:05.000Z",
+            "date_published": "2026-12-29T01:00:05.000Z",
+            "author": {
+                "name": "a.tokiwa | 常盤晟"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "目標画像で行動はどれだけ変わるか？VLA「Ψ0.1（Psi0.1）」を 12 GB GPU で単体検証",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/yuu7/articles/amd-radeon-isaac-sim-isaac-lab",
+            "content_html": "Linux で NVIDIA Isaac Sim や Isaac Lab を動かそうとすると、RTX レンダラや CUDA 依存のため NVIDIA GPU が必須と思われがちでした。 自作の isaac-radeon-bridge は、Mesa RADV（VK_KHR_ray_query + VK_KHR_cooperative_matrix）、ROCm/HIP、パッチ済み ZLUDA を使って AMD Radeon Linux 上で Isaac Sim 6.2.0 と Isaac Lab v3.0 / v3.1 をネイティブ動作させる互換ブリッジです。OptiX や DLSS など非...",
+            "url": "https://zenn.dev/yuu7/articles/amd-radeon-isaac-sim-isaac-lab",
+            "title": "AMD Radeon（Linux）で NVIDIA Isaac Sim 6.2 & Isaac Lab を動かす | Zennの「robotics」のフィード",
+            "summary": "Linux で NVIDIA Isaac Sim や Isaac Lab を動かそうとすると、RTX レンダラや CUDA 依存のため NVIDIA GPU が必須と思われがちでした。 自作の isaac-radeon-bridge は、Mesa RADV（VK_KHR_ray_query + VK_KHR_cooperative_matrix）、ROCm/HIP、パッチ済み ZLUDA を使って",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--9-tM70Ur--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AMD%2520Radeon%25EF%25BC%2588Linux%25EF%25BC%2589%25E3%2581%25A7%2520NVIDIA%2520Isaac%2520Sim%25206.2%2520%2526%2520Isaac%2520Lab%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yuu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiN2E2MDYzZTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-28T12:42:09.000Z",
+            "date_published": "2026-12-28T12:42:09.000Z",
+            "author": {
+                "name": "Yuu"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AMD Radeon（Linux）で NVIDIA Isaac Sim 6.2 & Isaac Lab を動かす",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/atokiwa/articles/agentmimic-g1-to-h2-ablation",
+            "content_html": "AgentMimic は Unitree G1 向けの学習済み全身動作追従ポリシー SONIC に対し、4 つの LLM エージェントが機体差を解析し、重みを直接編集して強化学習（RL）なしで大型機 Unitree H2 などへ転移させる手法です。前半では論文の課題・仕組み・他手法との比較を図解で整理し、後半では手元の MuJoCo で「脚 PD ゲインの変更のみ」と「重み編集を含む完全版」を比較したアブレーション検証の結果を報告します。 SONIC や SuperMimic のような単一機体向けの全身動作追従ポリシーは、関節名を合わせて Unitree H2 にそのまま適用しても制御が...",
+            "url": "https://zenn.dev/atokiwa/articles/agentmimic-g1-to-h2-ablation",
+            "title": "AgentMimic の LLM 重み編集は本当に要るのか？Unitree H2 転移を MuJoCo で検証した | Zennの「robotics」のフィード",
+            "summary": "AgentMimic は Unitree G1 向けの学習済み全身動作追従ポリシー SONIC に対し、4 つの LLM エージェントが機体差を解析し、重みを直接編集して強化学習（RL）なしで大型機 Unitree H2 などへ転移させる手法です。前半では論文の課題・仕組み・他手法との比較を図解で整理し、後半では手元の MuJoCo で「脚 PD ゲインの変更のみ」と「重み編集を含む完全版」を比較",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--ervd5wD8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AgentMimic%2520%25E3%2581%25AE%2520LLM%2520%25E9%2587%258D%25E3%2581%25BF%25E7%25B7%25A8%25E9%259B%2586%25E3%2581%25AF%25E6%259C%25AC%25E5%25BD%2593%25E3%2581%25AB%25E8%25A6%2581%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259FUnitree%2520H2%2520%25E8%25BB%25A2%25E7%25A7%25BB%25E3%2582%2592%2520MuJoCo%2520%25E3%2581%25A7%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:a.tokiwa%2520%257C%2520%25E5%25B8%25B8%25E7%259B%25A4%25E6%2599%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDczdE9TLVE1NjJsOGplTldTRU9TTXRUdG82RGMzaEVreGZvVEJLamxvVWZwLVBCND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-28T01:00:06.000Z",
+            "date_published": "2026-12-28T01:00:06.000Z",
+            "author": {
+                "name": "a.tokiwa | 常盤晟"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AgentMimic の LLM 重み編集は本当に要るのか？Unitree H2 転移を MuJoCo で検証した",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/headwaters/articles/39180d131c9c7c",
+            "content_html": "2027/1/20にEUで、「学習して振る舞いが変わる安全部品」が、第三者審査の対象に。 EU機械規則の適用が始まります。VLAのように学習で動きが変わる制御を、機械の安全にかかわる部分に使うなら、その説明が求められるようになります。 Physical AIの2027年を、「すでに決まっているイベント」と、2026年後半の流れの延長で、予測します。 【事実】には出典のリンクを付けています。 【予測】の確度は3段階です。高：日程が決まっている、または複数の動きが同じ方向を向いている／中：方向ははっきりしているが、時期や規模は外れうる／低：兆しはあるが、反対の材料もある 2026年後半の動き...",
+            "url": "https://zenn.dev/headwaters/articles/39180d131c9c7c",
+            "title": "2027年のPhysical AIはどうなる？ 7つの予測 | Zennの「Physical AI」のフィード",
+            "summary": "2027/1/20にEUで、「学習して振る舞いが変わる安全部品」が、第三者審査の対象に。 EU機械規則の適用が始まります。VLAのように学習で動きが変わる制御を、機械の安全にかかわる部分に使うなら、その説明が求められるようになります。 Physical AIの2027年を、「すでに決まっているイベント」と、2026年後半の流れの延長で、予測します。 【事実】には出典のリンクを付けています。 【予測",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--JqLUPXu5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2027%25E5%25B9%25B4%25E3%2581%25AEPhysical%2520AI%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2586%25E3%2581%25AA%25E3%2582%258B%25EF%25BC%259F%25207%25E3%2581%25A4%25E3%2581%25AE%25E4%25BA%2588%25E6%25B8%25AC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:koki%2520takeishi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjNGExY2UxMDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ3M2E2MGRhNDcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-28T00:29:01.000Z",
+            "date_published": "2026-12-28T00:29:01.000Z",
+            "author": {
+                "name": "koki takeishi"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "2027年のPhysical AIはどうなる？ 7つの予測",
+                "blogTitle": "Zennの「Physical AI」のフィード",
+                "blogLink": "https://zenn.dev/topics/physicalai",
+                "blogLinkMd5Hash": "34e402e185b982e8083f7236d5d0a22f",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/headwaters/articles/39180d131c9c7c",
+            "content_html": "2027/1/20にEUで、「学習して振る舞いが変わる安全部品」が、第三者審査の対象に。 EU機械規則の適用が始まります。VLAのように学習で動きが変わる制御を、機械の安全にかかわる部分に使うなら、その説明が求められるようになります。 Physical AIの2027年を、「すでに決まっているイベント」と、2026年後半の流れの延長で、予測します。 【事実】には出典のリンクを付けています。 【予測】の確度は3段階です。高：日程が決まっている、または複数の動きが同じ方向を向いている／中：方向ははっきりしているが、時期や規模は外れうる／低：兆しはあるが、反対の材料もある 2026年後半の動き...",
+            "url": "https://zenn.dev/headwaters/articles/39180d131c9c7c",
+            "title": "2027年のPhysical AIはどうなる？ 7つの予測 | Zennの「robotics」のフィード",
+            "summary": "2027/1/20にEUで、「学習して振る舞いが変わる安全部品」が、第三者審査の対象に。 EU機械規則の適用が始まります。VLAのように学習で動きが変わる制御を、機械の安全にかかわる部分に使うなら、その説明が求められるようになります。 Physical AIの2027年を、「すでに決まっているイベント」と、2026年後半の流れの延長で、予測します。 【事実】には出典のリンクを付けています。 【予測",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--JqLUPXu5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2027%25E5%25B9%25B4%25E3%2581%25AEPhysical%2520AI%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2586%25E3%2581%25AA%25E3%2582%258B%25EF%25BC%259F%25207%25E3%2581%25A4%25E3%2581%25AE%25E4%25BA%2588%25E6%25B8%25AC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:koki%2520takeishi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjNGExY2UxMDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ3M2E2MGRhNDcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-28T00:29:01.000Z",
+            "date_published": "2026-12-28T00:29:01.000Z",
+            "author": {
+                "name": "koki takeishi"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "2027年のPhysical AIはどうなる？ 7つの予測",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/_flux/articles/corl-2026-robottt",
+            "content_html": "こんにちは！FLUX CTOのEdwin Liです。 数分かかる組み立てをロボットに任せると、途中で「どこまで終わったか」が分からなくなることがあります。多くのVLAは、いまのカメラ画像から次の動作を決めているからです。部品が一つ付いたかどうかは、画像だけでは判断しにくい場面もあります。 CoRL 2026でBest Student Paperを受賞したRoboTTTは、ここに ロボットのコンテキスト長は、トークン数ではなく、何ステップ前の観測を使えるかで考える という見方を持ち込みます。仕掛けは、過去の画像をため込むのではなく、観測するたびに小さなネットワークの重みを書き換えること。同...",
+            "url": "https://zenn.dev/_flux/articles/corl-2026-robottt",
+            "title": "【CoRL 2026】「さっきの続き」ができるロボットへ。RoboTTTのfast weights | Zennの「robotics」のフィード",
+            "summary": "こんにちは！FLUX CTOのEdwin Liです。 数分かかる組み立てをロボットに任せると、途中で「どこまで終わったか」が分からなくなることがあります。多くのVLAは、いまのカメラ画像から次の動作を決めているからです。部品が一つ付いたかどうかは、画像だけでは判断しにくい場面もあります。 CoRL 2026でBest Student Paperを受賞したRoboTTTは、ここに ロボットのコンテキ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--JW3IoJp6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590CoRL%25202026%25E3%2580%2591%25E3%2580%258C%25E3%2581%2595%25E3%2581%25A3%25E3%2581%258D%25E3%2581%25AE%25E7%25B6%259A%25E3%2581%258D%25E3%2580%258D%25E3%2581%258C%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2583%25AD%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E3%2581%25B8%25E3%2580%2582RoboTTT%25E3%2581%25AEfast%2520weights%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Edwin%2520Li%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E5ZTU2Yjc2NDAuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:FLUX%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJkOGE2MmUxMGMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-27T23:00:06.000Z",
+            "date_published": "2026-12-27T23:00:06.000Z",
+            "author": {
+                "name": "Edwin Li"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "【CoRL 2026】「さっきの続き」ができるロボットへ。RoboTTTのfast weights",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/oggata/articles/878b1bc40658b1",
+            "content_html": "この記事は、Zennの2冊の本 「SO-101ロボットアーム 実践ガイド」 の第17章と、「NVIDIA Cosmos 3 実践ガイド — Cosmos3-Edge で学ぶフィジカル AI の世界モデル」 の第15章に書いた内容を、1本の記事にまとめたものです。 部品代約5万円のロボットアーム SO-101 を、組み立てから模倣学習、シミュレーション、VLA基盤モデルまで、手を動かしながら学ぶ本です。 NVIDIAの世界モデル Cosmos 3 を、一番小さいモデル Cosmos3-Edge (4B) で動かしながら学ぶ本です。画像や動画を言葉にする、未来の映像を作る、映像から動きを逆算...",
+            "url": "https://zenn.dev/oggata/articles/878b1bc40658b1",
+            "title": "Cosmos3-Edge - SO-101を覚えさせて、作った動画から関節の座標を取り出す | Zennの「robotics」のフィード",
+            "summary": "この記事は、Zennの2冊の本 「SO-101ロボットアーム 実践ガイド」 の第17章と、「NVIDIA Cosmos 3 実践ガイド — Cosmos3-Edge で学ぶフィジカル AI の世界モデル」 の第15章に書いた内容を、1本の記事にまとめたものです。 部品代約5万円のロボットアーム SO-101 を、組み立てから模倣学習、シミュレーション、VLA基盤モデルまで、手を動かしながら学ぶ本で",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--pYFddCA_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cosmos3-Edge%2520-%2520SO-101%25E3%2582%2592%25E8%25A6%259A%25E3%2581%2588%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E3%2580%2581%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E5%258B%2595%25E7%2594%25BB%25E3%2581%258B%25E3%2582%2589%25E9%2596%25A2%25E7%25AF%2580%25E3%2581%25AE%25E5%25BA%25A7%25E6%25A8%2599%25E3%2582%2592%25E5%258F%2596%25E3%2582%258A%25E5%2587%25BA%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Fumitoshi%2520Ogata%2520%25E7%25B7%2592%25E6%2596%25B9%25E6%2596%2587%25E4%25BF%258A%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1OGJmMTVjNTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-27T07:36:54.000Z",
+            "date_published": "2026-12-27T07:36:54.000Z",
+            "author": {
+                "name": "Fumitoshi Ogata 緒方文俊"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Cosmos3-Edge - SO-101を覚えさせて、作った動画から関節の座標を取り出す",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/headwaters/articles/26520265dd194f",
+            "content_html": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53秒まで延びています。 同じ12月には、Amazonが「自社のロボット基盤モデルが、本番の約500台で動いている」と発表しました。Figureは、400台のヒューマノイドで実環境の強化学習を回す施設を公開しています。 研究・デモ・マーケティング要素が強かったPhysical AIが、「サービスとして使う」「本番で台数を回す」準備段階に入った。2026年の後...",
+            "url": "https://zenn.dev/headwaters/articles/26520265dd194f",
+            "title": "2026年後半のPhysical AIをざっくり振り返る | Zennの「Physical AI」のフィード",
+            "summary": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53秒まで延びています。 同じ12月には、Amazonが「自社のロボット基盤モデルが、本番の約500台で動いている」と発表しました。Figureは、400台のヒューマ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--s0RPMUVw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%25E5%25BE%258C%25E5%258D%258A%25E3%2581%25AEPhysical%2520AI%25E3%2582%2592%25E3%2581%2596%25E3%2581%25A3%25E3%2581%258F%25E3%2582%258A%25E6%258C%25AF%25E3%2582%258A%25E8%25BF%2594%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:koki%2520takeishi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjNGExY2UxMDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ3M2E2MGRhNDcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T10:59:06.000Z",
+            "date_published": "2026-12-26T10:59:06.000Z",
+            "author": {
+                "name": "koki takeishi"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "2026年後半のPhysical AIをざっくり振り返る",
+                "blogTitle": "Zennの「Physical AI」のフィード",
+                "blogLink": "https://zenn.dev/topics/physicalai",
+                "blogLinkMd5Hash": "34e402e185b982e8083f7236d5d0a22f",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        },
+        {
+            "id": "https://zenn.dev/headwaters/articles/26520265dd194f",
+            "content_html": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53秒まで延びています。 同じ12月には、Amazonが「自社のロボット基盤モデルが、本番の約500台で動いている」と発表しました。Figureは、400台のヒューマノイドで実環境の強化学習を回す施設を公開しています。 研究・デモ・マーケティング要素が強かったPhysical AIが、「サービスとして使う」「本番で台数を回す」準備段階に入った。2026年の後...",
+            "url": "https://zenn.dev/headwaters/articles/26520265dd194f",
+            "title": "2026年後半のPhysical AIをざっくり振り返る | Zennの「robotics」のフィード",
+            "summary": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53秒まで延びています。 同じ12月には、Amazonが「自社のロボット基盤モデルが、本番の約500台で動いている」と発表しました。Figureは、400台のヒューマ",
+            "image": "https://res.cloudinary.com/zenn/image/upload/s--s0RPMUVw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%25E5%25BE%258C%25E5%258D%258A%25E3%2581%25AEPhysical%2520AI%25E3%2582%2592%25E3%2581%2596%25E3%2581%25A3%25E3%2581%258F%25E3%2582%258A%25E6%258C%25AF%25E3%2582%258A%25E8%25BF%2594%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:koki%2520takeishi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjNGExY2UxMDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ3M2E2MGRhNDcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "date_modified": "2026-12-26T10:59:06.000Z",
+            "date_published": "2026-12-26T10:59:06.000Z",
+            "author": {
+                "name": "koki takeishi"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "2026年後半のPhysical AIをざっくり振り返る",
+                "blogTitle": "Zennの「robotics」のフィード",
+                "blogLink": "https://zenn.dev/topics/robotics",
+                "blogLinkMd5Hash": "60206ae2ead25790cb0974b4f4afb3db",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>GitHub Security Advisory｜企業テックブログRSS</title>
+        <link>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/</link>
+        <description>初回掲載順の通知用RSS。日次統計以外は元記事の公開日時を本文に記載します。</description>
+        <lastBuildDate>Thu, 31 Dec 2026 02:07:27 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <copyright>fuhitonakagawa/my-tech-blog-rss-feed</copyright>
+        <atom:link href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-w7p6-25gg-jppr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w7p6-25gg-jppr</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 6:17:40（日本時間）
+
+ImpactA peer can crash the other peer&#39;s process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from &#39;node:http&#39;;import zlib from &#39;no]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 6:17:40（日本時間）<br><br>ImpactA peer can crash the other peer&#39;s process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from &#39;node:http&#39;;import zlib from &#39;no</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ws] ws: DoS via unaborted decompression after payload limit exceeded | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8862-65x6-997w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8862-65x6-997w</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 9:23:09（日本時間）
+
+ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, t]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 9:23:09（日本時間）<br><br>ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, t</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[minimatch] minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-69rp-mmxg-f33g</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-69rp-mmxg-f33g</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 9:27:09（日本時間）
+
+Summaryminimatch&#39;s matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.The issue is reachable with fixed, tr]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 9:27:09（日本時間）<br><br>Summaryminimatch&#39;s matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.The issue is reachable with fixed, tr</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sglang] SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-r8xv-p3w3-58q4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r8xv-p3w3-58q4</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 6:36:24（日本時間）
+
+SummarySGLang&#39;s /server_info and deprecated /get_server_info endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.From 0.5.20, the resp]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 6:36:24（日本時間）<br><br>SummarySGLang&#39;s /server_info and deprecated /get_server_info endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.From 0.5.20, the resp</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[glob] Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-w4g8-mp59-hhc3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w4g8-mp59-hhc3</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 9:30:44（日本時間）
+
+SummaryGlobWalker.#step() only calls #childrenIgnored(target) on the step&#39;s input directory and never checks childrenIgnored() on intermediate literal path segments, root-anchored starts, **/.. parent]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 9:30:44（日本時間）<br><br>SummaryGlobWalker.#step() only calls #childrenIgnored(target) on the step&#39;s input directory and never checks childrenIgnored() on intermediate literal path segments, root-anchored starts, **/.. parent</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ws] ws: DoS via event loop blocking when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-25qv-j4h4-x525</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-25qv-j4h4-x525</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 9:19:33（日本時間）
+
+ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 9:19:33（日本時間）<br><br>ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sglang] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cpqq-22v3-2wfm</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cpqq-22v3-2wfm</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 6:44:40（日本時間）
+
+SummarySGLang&#39;s weight-transfer endpoints let an HTTP caller do two things:enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model we]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 6:44:40（日本時間）<br><br>SummarySGLang&#39;s weight-transfer endpoints let an HTTP caller do two things:enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model we</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[minimatch] minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-x3pc-7mcg-p4r2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x3pc-7mcg-p4r2</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 9:18:32（日本時間）
+
+SummaryThe top-level minimatch() function stores every compiled Minimatch object in a module-global cache. Release 11.0.8 added cacheWeight() to stop the cache retaining large brace expansions (GHSA-h]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 9:18:32（日本時間）<br><br>SummaryThe top-level minimatch() function stores every compiled Minimatch object in a module-global cache. Release 11.0.8 added cacheWeight() to stop the cache retaining large brace expansions (GHSA-h</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[glob] Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-ph72-6qx5-m2gq</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-ph72-6qx5-m2gq</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 6:25:41（日本時間）
+
+SummaryIn glob 15.0.3, src/walker.ts #matchEmit builds the internal ignore pattern for includeChildMatches:false by interpolating the literal directory name without escaping glob magic:const ign = `${]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 6:25:41（日本時間）<br><br>SummaryIn glob 15.0.3, src/walker.ts #matchEmit builds the internal ignore pattern for includeChildMatches:false by interpolating the literal directory name without escaping glob magic:const ign = `${</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ws] ws: Memory exhaustion DoS via retained backing buffers | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-rx28-c24h-x234</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rx28-c24h-x234</guid>
+            <pubDate>Thu, 31 Dec 2026 02:07:27 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/31 6:10:48（日本時間）
+
+ImpactA peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward maxPayload, keeping those ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/31 6:10:48（日本時間）<br><br>ImpactA peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward maxPayload, keeping those </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: TLS certificate verification bypass when replies are processed synchronously | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-7v6x-962f-pq9p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-7v6x-962f-pq9p</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:45:55（日本時間）
+
+SummaryWhen a forge.tls connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer&#39;s reply to process() before its tlsDa]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:45:55（日本時間）<br><br>SummaryWhen a forge.tls connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer&#39;s reply to process() before its tlsDa</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vite-plus] Vite+: Code execution via project registry settings forwarded by npm | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wjh6-3hx9-jchm</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wjh6-3hx9-jchm</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:21:53（日本時間）
+
+SummaryWhen npm launches Vite+ inside a project, it can pass the project&#39;s registry settings to Vite+ through environment variables.Vite+ trusted these settings when downloading managed package manage]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:21:53（日本時間）<br><br>SummaryWhen npm launches Vite+ inside a project, it can pass the project&#39;s registry settings to Vite+ through environment variables.Vite+ trusted these settings when downloading managed package manage</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[html-minifier] HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-xwg2-h89f-j6f4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xwg2-h89f-j6f4</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:43:42（日本時間）
+
+Fixed in html-minifier 5.6.2. Users of html-minifier-next should move to html-minifier 5.6.2 or later; users of html-minifier-terser can do so at their discretion, if there is no fix for html-minifier]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:43:42（日本時間）<br><br>Fixed in html-minifier 5.6.2. Users of html-minifier-next should move to html-minifier 5.6.2 or later; users of html-minifier-terser can do so at their discretion, if there is no fix for html-minifier</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[minimatch] minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-p9q2-3w37-w9wr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-p9q2-3w37-w9wr</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:40:10（日本時間）
+
+SummaryUnder default options (optimizationLevel: 1, noext: false), Minimatch.mergeRows() recomputes the full prefix/suffix key matrix via this.#mergeKeys() inside the per-column loop (for (let k = 0; ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:40:10（日本時間）<br><br>SummaryUnder default options (optimizationLevel: 1, noext: false), Minimatch.mergeRows() recomputes the full prefix/suffix key matrix via this.#mergeKeys() inside the per-column loop (for (let k = 0; </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Denial of service via long host names in X.509 name constraint checks | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-54mv-5qqw-jjmg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-54mv-5qqw-jjmg</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:45:06（日本時間）
+
+SummaryIn node-forge 1.4.5, pki.verifyCertificateChain() can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doe]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:45:06（日本時間）<br><br>SummaryIn node-forge 1.4.5, pki.verifyCertificateChain() can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doe</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: TLS server certificate verification bypass via sessions of other hosts | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wh4r-fjr5-fj52</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wh4r-fjr5-fj52</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:46:16（日本時間）
+
+SummaryA forge.tls client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:46:16（日本時間）<br><br>SummaryA forge.tls client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: TLS client certificate requirement bypass via session resumption | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-w9q8-q27m-pgqx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w9q8-q27m-pgqx</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:47:04（日本時間）
+
+SummaryA forge.tls server with verifyClient set to true resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.DetailsWhen a server resumes a session, the clien]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:47:04（日本時間）<br><br>SummaryA forge.tls server with verifyClient set to true resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.DetailsWhen a server resumes a session, the clien</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[html-minifier] HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-xj2w-hgmw-33h3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xj2w-hgmw-33h3</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:51:28（日本時間）
+
+With minifyJS or minifyCSS, HTML Minifier could write escaped ampersands in attribute values (e.g., &#92;u0026#34; in event handlers) as character references, which browsers decode, so that untrusted text]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:51:28（日本時間）<br><br>With minifyJS or minifyCSS, HTML Minifier could write escaped ampersands in attribute values (e.g., &#92;u0026#34; in event handlers) as character references, which browsers decode, so that untrusted text</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Denial of service via many signature checks in certificate chain verification | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-6jp5-wpxx-g65c</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-6jp5-wpxx-g65c</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:49:31（日本時間）
+
+Summarypki.verifyCertificateChain() didn&#39;t limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents b]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:49:31（日本時間）<br><br>Summarypki.verifyCertificateChain() didn&#39;t limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents b</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tar] node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-h4px-73qx-fmc4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-h4px-73qx-fmc4</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:44:21（日本時間）
+
+SummarySince 8.2.0, extract() and extractSync() make each file with an open that has O_EXCL, and call lstat only when that open fails with EEXIST. On Windows this open follows a symbolic link whose ta]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:44:21（日本時間）<br><br>SummarySince 8.2.0, extract() and extractSync() make each file with an open that has O_EXCL, and call lstat only when that open fails with EEXIST. On Windows this open follows a symbolic link whose ta</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: pem.decode() reads a different PEM message than other parsers | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-2c5r-wgj8-9fr5</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-2c5r-wgj8-9fr5</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:50:51（日本時間）
+
+SummaryFor some PEM strings with more than one message or body, pem.decode() skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An ap]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:50:51（日本時間）<br><br>SummaryFor some PEM strings with more than one message or body, pem.decode() skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An ap</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gf9w-p28v-g2cc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gf9w-p28v-g2cc</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:48:15（日本時間）
+
+Summarynode-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certifica]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:48:15（日本時間）<br><br>Summarynode-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certifica</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tar] node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-q375-c72j-q2hj</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q375-c72j-q2hj</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:37:53（日本時間）
+
+SummaryWhen packing files or directories from disk with platform: &#39;win32&#39; and default preservePaths: false, PackBase.#finish() in src/pack.ts calls winchars.decode() after stripAbsolutePath(). A sourc]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:37:53（日本時間）<br><br>SummaryWhen packing files or directories from disk with platform: &#39;win32&#39; and default preservePaths: false, PackBase.#finish() in src/pack.ts calls winchars.decode() after stripAbsolutePath(). A sourc</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[html-minifier] HTML Minifier: Template injection through escaped template delimiters that minification decodes | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fqqw-8w82-9whr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fqqw-8w82-9whr</guid>
+            <pubDate>Wed, 30 Dec 2026 06:07:37 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 9:52:20（日本時間）
+
+SummaryHTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example &amp;lt;% or &#92;x3c% as &lt;%. ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 9:52:20（日本時間）<br><br>SummaryHTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example &amp;lt;% or &#92;x3c% as &lt;%. </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge]  Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-g43v-85q5-vxpx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-g43v-85q5-vxpx</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:36:24（日本時間）
+
+Summarypki.verifyCertificateChain() compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as evil.com., is the same host as evil.com for host name ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:36:24（日本時間）<br><br>Summarypki.verifyCertificateChain() compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as evil.com., is the same host as evil.com for host name </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@coder/xum] @coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-jc59-wq3q-r794</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jc59-wq3q-r794</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:23:51（日本時間）
+
+SummaryThis advisory covers Xum&#39;s (formerly Mux) exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not Xum. Xum is]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:23:51（日本時間）<br><br>SummaryThis advisory covers Xum&#39;s (formerly Mux) exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not Xum. Xum is</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-v534-89xw-5wvm</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-v534-89xw-5wvm</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:35:34（日本時間）
+
+Summarypki.verifyCertificateChain() compares a wildcard dNSName such as *.example.com with excluded name constraint subtrees as written. Under a CA whose excluded subtrees contain bank.example.com, a ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:35:34（日本時間）<br><br>Summarypki.verifyCertificateChain() compares a wildcard dNSName such as *.example.com with excluded name constraint subtrees as written. Under a CA whose excluded subtrees contain bank.example.com, a </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[bun] Bun&#39;s bundled brotli decoder has an out-of-bounds write (CVE-2026-111497) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-663w-cv8g-jj2p</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-663w-cv8g-jj2p</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:16:53（日本時間）
+
+SummaryBun bundles Google&#39;s brotli library. CVE-2026-111497 is an out-of-bounds write in the brotli decoder. The brotli project states that it permits remote code execution. Bun 1.4.3 and earlier bund]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:16:53（日本時間）<br><br>SummaryBun bundles Google&#39;s brotli library. CVE-2026-111497 is an out-of-bounds write in the brotli decoder. The brotli project states that it permits remote code execution. Bun 1.4.3 and earlier bund</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: RSA public-key operations accept keys of any size | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fmgx-xj44-xhxr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fmgx-xj44-xhxr</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:30:19（日本時間）
+
+SummaryRSA public-key operations in node-forge (verify() and encrypt()) took time that grows with the sizes of the key&#39;s public exponent and modulus, with no limit, and the keys often come from untrus]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:30:19（日本時間）<br><br>SummaryRSA public-key operations in node-forge (verify() and encrypt()) took time that grows with the sizes of the key&#39;s public exponent and modulus, with no limit, and the keys often come from untrus</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[blink-server] blink-server: Agent-authenticated OTLP requests reach the Node.js Brotli decoder (CVE-2026-111497) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fqv4-87wh-p5jg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fqv4-87wh-p5jg</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:26:50（日本時間）
+
+SummaryThis advisory covers blink-server&#39;s exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not blink-server. bli]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:26:50（日本時間）<br><br>SummaryThis advisory covers blink-server&#39;s exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not blink-server. bli</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[code-server] code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gcvg-jpfh-4xm8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gcvg-jpfh-4xm8</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:22:19（日本時間）
+
+SummaryThis advisory covers code-server&#39;s exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not code-server. code-]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:22:19（日本時間）<br><br>SummaryThis advisory covers code-server&#39;s exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not code-server. code-</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vite-plus] Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs` | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-w3fr-4c3g-xhw3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w3fr-4c3g-xhw3</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:58:50（日本時間）
+
+SummaryThe Vite+ CLI reads package metadata with detectPackageMetadata() in packages/cli/src/utils/package.ts. When the requested package cannot be resolved from node_modules, the function searches up]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:58:50（日本時間）<br><br>SummaryThe Vite+ CLI reads package metadata with detectPackageMetadata() in packages/cli/src/utils/package.ts. When the requested package cannot be resolved from node_modules, the function searches up</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: ASN.1 quadratic parsing time via BIT STRING decoding | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-hvfg-x766-5wj9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-hvfg-x766-5wj9</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:34:48（日本時間）
+
+Summaryasn1.fromDer() bounded its speculative decode of BIT STRING contents by the bytes left in the enclosing structure instead of by the BIT STRING&#39;s own length. A BIT STRING whose contents start an]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:34:48（日本時間）<br><br>Summaryasn1.fromDer() bounded its speculative decode of BIT STRING contents by the bytes left in the enclosing structure instead of by the BIT STRING&#39;s own length. A BIT STRING whose contents start an</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tar] node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fv35-hr65-fh5c</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fv35-hr65-fh5c</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:41:53（日本時間）
+
+SummaryExtraction strips leading roots from each entry path. Up to 7.5.24, stripAbsolutePath re-parses the whole remaining path for every 1-2 character root it removes, so a PAX path of repeated c: ro]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:41:53（日本時間）<br><br>SummaryExtraction strips leading roots from each entry path. Up to 7.5.24, stripAbsolutePath re-parses the whole remaining path for every 1-2 character root it removes, so a PAX path of repeated c: ro</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tar] node-tar creates a symlink pointing outside the extraction directory on Linux and macOS | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4fq2-59rh-c7cw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4fq2-59rh-c7cw</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:48:59（日本時間）
+
+SummaryAttacker model: the victim extracts an attacker-supplied archive with the default API (tar.x / tar.extractSync) on a non-Windows host. No preservePaths, no second process, no platform/fs mismat]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:48:59（日本時間）<br><br>SummaryAttacker model: the victim extracts an attacker-supplied archive with the default API (tar.x / tar.extractSync) on a non-Windows host. No preservePaths, no second process, no platform/fs mismat</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[uproot] Uproot: Code Injection via TStreamerInfo Metadata | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-6946-mq52-g438</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-6946-mq52-g438</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 5:59:43（日本時間）
+
+Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 5:59:43（日本時間）<br><br>Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vite-plus] Vite+: Code execution via unverified user-selected package manager download from a repository-named registry | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9hp4-wvx6-pwcw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9hp4-wvx6-pwcw</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:57:21（日本時間）
+
+SummaryThe global vp CLI provisions and runs the package manager a project selects through its packageManager field. When vp resolves and downloads that package manager, it takes the registry from an ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:57:21（日本時間）<br><br>SummaryThe global vp CLI provisions and runs the package manager a project selects through its packageManager field. When vp resolves and downloads that package manager, it takes the registry from an </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-c8g7-6j84-27x3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-c8g7-6j84-27x3</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:30:55（日本時間）
+
+Summaryasn1.oidToDer() read each arc of an OID string with parseInt(), so arcs with trailing characters, a minus sign, spaces, leading zeros or no digits were encoded as a different OID, e.g. 2.5.29.1]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:30:55（日本時間）<br><br>Summaryasn1.oidToDer() read each arc of an OID string with parseInt(), so arcs with trailing characters, a minus sign, spaces, leading zeros or no digits were encoded as a different OID, e.g. 2.5.29.1</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-6pgf-8pq2-6hv6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-6pgf-8pq2-6hv6</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:34:25（日本時間）
+
+Summarypkcs12.pkcs12FromAsn1() and pki.decryptPrivateKeyInfo() ran key derivation with the iteration count found in the data, with no upper bound. Key derivation is synchronous, so a crafted PKCS#12 f]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:34:25（日本時間）<br><br>Summarypkcs12.pkcs12FromAsn1() and pki.decryptPrivateKeyInfo() ran key derivation with the iteration count found in the data, with no upper bound. Key derivation is synchronous, so a crafted PKCS#12 f</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vite-plus] Vite+: Repository-controlled vite-plus package executes during shell completion | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-h9gv-f842-2hfx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-h9gv-f842-2hfx</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:54:58（日本時間）
+
+SummaryVite+ 1.6.0 dynamically completes task names by launching the project-local vite-plus CLI. A repository can commit a minimal node_modules/vite-plus/package.json and node_modules/vite-plus/dist/]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:54:58（日本時間）<br><br>SummaryVite+ 1.6.0 dynamically completes task names by launching the project-local vite-plus CLI. A repository can commit a minimal node_modules/vite-plus/package.json and node_modules/vite-plus/dist/</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-ch2x-r546-f75q</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-ch2x-r546-f75q</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:19:58（日本時間）
+
+Summarypki.rsa.generateKeyPair() did not validate the public exponent e. With an even exponent, key generation never finishes and blocks the calling thread at 100% CPU; other invalid exponents (negati]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:19:58（日本時間）<br><br>Summarypki.rsa.generateKeyPair() did not validate the public exponent e. With an even exponent, key generation never finishes and blocks the calling thread at 100% CPU; other invalid exponents (negati</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[python-arango] python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()` | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-p3g4-mcgr-866r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-p3g4-mcgr-866r</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:53:56（日本時間）
+
+Vendor advisoryFixed in python-arango 8.3.4.Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, Collection.find sends the filters to PUT /_api/simple/by-example and no AQL is built from]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:53:56（日本時間）<br><br>Vendor advisoryFixed in python-arango 8.3.4.Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, Collection.find sends the filters to PUT /_api/simple/by-example and no AQL is built from</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Incomplete PKCS#7 padding validation in RC2 decryption | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-2j99-9xr9-8qvj</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-2j99-9xr9-8qvj</guid>
+            <pubDate>Wed, 30 Dec 2026 00:07:26 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 8:29:42（日本時間）
+
+SummaryRC2 decryption (forge.rc2) accepted malformed PKCS#7 padding: only a count larger than the output was rejected, so a zero count, counts larger than a block and mismatched padding bytes were acc]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 8:29:42（日本時間）<br><br>SummaryRC2 decryption (forge.rc2) accepted malformed PKCS#7 padding: only a count larger than the output was rejected, so a zero count, counts larger than a block and mismatched padding bytes were acc</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4f2g-8g52-xpr2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4f2g-8g52-xpr2</guid>
+            <pubDate>Tue, 29 Dec 2026 19:04:45 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 3:04:57（日本時間）
+
+Summarypki.verifyCertificateChain() accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first basicConstraints and keyUsage extensions]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 3:04:57（日本時間）<br><br>Summarypki.verifyCertificateChain() accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first basicConstraints and keyUsage extensions</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-m29p-c7xq-xwj3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-m29p-c7xq-xwj3</guid>
+            <pubDate>Tue, 29 Dec 2026 19:04:45 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 3:06:34（日本時間）
+
+Summarypki.verifyCertificateChain() applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a ce]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 3:06:34（日本時間）<br><br>Summarypki.verifyCertificateChain() applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a ce</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[rnrun] ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-g8j9-wcpg-fwqf</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-g8j9-wcpg-fwqf</guid>
+            <pubDate>Tue, 29 Dec 2026 19:04:45 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 2:48:00（日本時間）
+
+Impactreactnative-esm ran npm install and bun install of user-requested packages without --ignore-scripts, so a malicious package&#39;s lifecycle scripts (preinstall/postinstall) executed on the server. S]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 2:48:00（日本時間）<br><br>Impactreactnative-esm ran npm install and bun install of user-requested packages without --ignore-scripts, so a malicious package&#39;s lifecycle scripts (preinstall/postinstall) executed on the server. S</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@cubejs-backend/trino-driver] Cube: SQL Injection in database drivers via a specially crafted request | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-hfjj-rfm5-6x53</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-hfjj-rfm5-6x53</guid>
+            <pubDate>Tue, 29 Dec 2026 19:04:45 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/30 2:39:27（日本時間）
+
+ImpactA specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this m]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/30 2:39:27（日本時間）<br><br>ImpactA specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this m</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Host name check of forge.http ignores the names in subjectAltName | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9qhm-wq3j-j774</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9qhm-wq3j-j774</guid>
+            <pubDate>Tue, 29 Dec 2026 03:05:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 6:48:26（日本時間）
+
+SummaryThe default certificate check of forge.http compared the host of a URL only with the subject&#39;s common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 6:48:26（日本時間）<br><br>SummaryThe default certificate check of forge.http compared the host of a URL only with the subject&#39;s common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-j9p8-jr9h-jf4f</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-j9p8-jr9h-jf4f</guid>
+            <pubDate>Tue, 29 Dec 2026 03:05:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 6:49:22（日本時間）
+
+Summarypki.verifyCertificateChain() ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 6:49:22（日本時間）<br><br>Summarypki.verifyCertificateChain() ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[vnu-jar] Validator has remote code execution in the checker service through request-supplied schemas | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-h42g-x9f9-rgvr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-h42g-x9f9-rgvr</guid>
+            <pubDate>Tue, 29 Dec 2026 03:05:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 5:30:37（日本時間）
+
+ImpactWhen the checker runs as a web service — nu.validator.servlet.Main, vnu.war, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker ru]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 5:30:37（日本時間）<br><br>ImpactWhen the checker runs as a web service — nu.validator.servlet.Main, vnu.war, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker ru</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Certificates can be issued for a different name if a name has characters above 0xFF | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-v27q-xm59-5w47</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-v27q-xm59-5w47</guid>
+            <pubDate>Tue, 29 Dec 2026 03:05:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 5:08:10（日本時間）
+
+SummaryIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for &quot;adm&#92;u0169n&quot; was issue]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 5:08:10（日本時間）<br><br>SummaryIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for &quot;adm&#92;u0169n&quot; was issue</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: X.509 name constraints bypass via multi-valued RDNs in directory names | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-cr65-7wx4-q5vw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cr65-7wx4-q5vw</guid>
+            <pubDate>Tue, 29 Dec 2026 03:05:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 6:28:48（日本時間）
+
+Summarypki.verifyCertificateChain() compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 6:28:48（日本時間）<br><br>Summarypki.verifyCertificateChain() compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge]  Forge: Certificates can be changed without invalidating their signature through a misplaced &quot;=&quot; in base64 data | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-q5xr-2c22-5qfr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q5xr-2c22-5qfr</guid>
+            <pubDate>Tue, 29 Dec 2026 03:05:13 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 6:29:37（日本時間）
+
+Summaryutil.decode64() decoded a misplaced &quot;=&quot; to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the s]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 6:29:37（日本時間）<br><br>Summaryutil.decode64() decoded a misplaced &quot;=&quot; to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the s</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@tapflowio/relay] Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-jj96-5xwq-j8mx</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jj96-5xwq-j8mx</guid>
+            <pubDate>Mon, 28 Dec 2026 20:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 3:43:11（日本時間）
+
+SummaryAny signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the vo]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 3:43:11（日本時間）<br><br>SummaryAny signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the vo</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8vcw-c7rf-mfwq</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8vcw-c7rf-mfwq</guid>
+            <pubDate>Mon, 28 Dec 2026 20:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 3:16:54（日本時間）
+
+Summarypki.verifyCertificateChain() didn&#39;t apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue cer]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 3:16:54（日本時間）<br><br>Summarypki.verifyCertificateChain() didn&#39;t apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue cer</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[tapflow] Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-3rhv-q43w-vpjg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-3rhv-q43w-vpjg</guid>
+            <pubDate>Mon, 28 Dec 2026 20:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 3:43:56（日本時間）
+
+SummaryPOST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request cau]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 3:43:56（日本時間）<br><br>SummaryPOST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request cau</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@tapflowio/relay] Tapflow: Unauthenticated relay crash from a truncated multipart upload | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-9q7f-p82q-6r7x</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-9q7f-p82q-6r7x</guid>
+            <pubDate>Mon, 28 Dec 2026 20:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 4:09:33（日本時間）
+
+SummaryA client that can reach the relay port can stop the relay process without signing in, ending every session on it.ImpactUpload handlers listened for errors on the multipart parser but not on eac]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 4:09:33（日本時間）<br><br>SummaryA client that can reach the relay port can stop the relay process without signing in, ending every session on it.ImpactUpload handlers listened for errors on the multipart parser but not on eac</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[python-arango-async] python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-x376-cmxx-85c7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-x376-cmxx-85c7</guid>
+            <pubDate>Mon, 28 Dec 2026 20:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 4:07:13（日本時間）
+
+Vendor advisoryFixed in python-arango-async 1.2.4.Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixe]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 4:07:13（日本時間）<br><br>Vendor advisoryFixed in python-arango-async 1.2.4.Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixe</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[node-forge] Forge: Certificates can be changed without invalidating their signature through another encoding | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4f24-j528-49r3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4f24-j528-49r3</guid>
+            <pubDate>Mon, 28 Dec 2026 20:05:41 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/29 2:00:10（日本時間）
+
+Summarynode-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a c]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/29 2:00:10（日本時間）<br><br>Summarynode-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a c</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[wsgidav] WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-wm65-64rq-rh8r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wm65-64rq-rh8r</guid>
+            <pubDate>Thu, 24 Dec 2026 01:06:46 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 7:00:01（日本時間）
+
+WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, wh]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 7:00:01（日本時間）<br><br>WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, wh</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@novu/application-generic] Novu: Environment-scoped API keys can read sibling-environment workflows | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f37j-mqhm-fvh9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f37j-mqhm-fvh9</guid>
+            <pubDate>Wed, 23 Dec 2026 21:06:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 4:16:05（日本時間）
+
+SummaryAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment&#39;s id in a query parameter. The workflow read path ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 4:16:05（日本時間）<br><br>SummaryAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment&#39;s id in a query parameter. The workflow read path </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@line/liff] line/liff: DOM-based cross-site scripting | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wppr-qmp4-w627</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wppr-qmp4-w627</guid>
+            <pubDate>Wed, 23 Dec 2026 21:06:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/24 1:07:59（日本時間）
+
+SummaryLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may ex]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/24 1:07:59（日本時間）<br><br>SummaryLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may ex</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw: Trusted-host DNS checks could admit unspecified addresses | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-72p2-79fg-pvph</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-72p2-79fg-pvph</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:44:16（日本時間）
+
+SummaryTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to 0.0.0.0 or :: could connect to a loopback service despite OpenClaw&#39;s SSRF de]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:44:16（日本時間）<br><br>SummaryTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to 0.0.0.0 or :: could connect to a loopback service despite OpenClaw&#39;s SSRF de</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : Cron tool could accept mixed-case command payloads | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8xxh-v4vc-qvm4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:45:16（日本時間）
+
+SummaryCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.This]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:45:16（日本時間）<br><br>SummaryCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.This</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@enclave-vm/core] @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5hp9-7522-fv96</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5hp9-7522-fv96</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:45（日本時間）
+
+SummaryWith the reference sidecar enabled and allowComposites: false (the default at STRICT and SECURE), a script could still make the host resolve a composite of stored references. The policy was app]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:45（日本時間）<br><br>SummaryWith the reference sidecar enabled and allowComposites: false (the default at STRICT and SECURE), a script could still make the host resolve a composite of stored references. The policy was app</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw: Group activation changes could omit owner authorization | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q9j5-4xr6-xqqw</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:45:48（日本時間）
+
+SummaryGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.This advisor]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:45:48（日本時間）<br><br>SummaryGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.This advisor</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Nested feed items multiply media objects in getFeed() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-67qx-9g9r-35qr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-67qx-9g9r-35qr</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:52（日本時間）
+
+ImpactApplications that read RSS or Atom feeds from untrusted input with domutils&#39; getFeed(), including through htmlparser2&#39;s parseFeed(), are affected. getFeed() collected item and entry elements at ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:52（日本時間）<br><br>ImpactApplications that read RSS or Atom feeds from untrusted input with domutils&#39; getFeed(), including through htmlparser2&#39;s parseFeed(), are affected. getFeed() collected item and entry elements at </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : OpenShell filesystem mutations could race path validation | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-crg9-c62w-j2p5</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-crg9-c62w-j2p5</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:46:23（日本時間）
+
+SummaryOpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-sa]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:46:23（日本時間）<br><br>SummaryOpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-sa</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5mrc-77hj-xjxv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5mrc-77hj-xjxv</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:43:47（日本時間）
+
+SummaryWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace .env could set CLOUDSDK_PYTHON_ARGS. Gmail setup inherited that value when star]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:43:47（日本時間）<br><br>SummaryWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace .env could set CLOUDSDK_PYTHON_ARGS. Gmail setup inherited that value when star</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : Workspace dotenv files could override provider credentials | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4pqj-3c56-5fqq</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4pqj-3c56-5fqq</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:46:54（日本時間）
+
+SummaryWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:46:54（日本時間）<br><br>SummaryWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sanitize-html] sanitize-html: SMIL attributeName extra-colon bypass (e.g. &quot;xlink:href:x&quot;) allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-8g6g-w2rq-xcmc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8g6g-w2rq-xcmc</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:47:59（日本時間）
+
+Summarysanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL &lt;animate&gt; or &lt;set&gt; element animate a link&#39;s xlink:href to a javascript: URL when attributeName has an extra colon, for example attribut]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:47:59（日本時間）<br><br>Summarysanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL &lt;animate&gt; or &lt;set&gt; element animate a link&#39;s xlink:href to a javascript: URL when attributeName has an extra colon, for example attribut</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[snowflake-connector-python] Snowflake drivers: Workload identity attestation generated before login host validation | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-q57w-g8rw-8595</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-q57w-g8rw-8595</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:45:53（日本時間）
+
+In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:45:53（日本時間）<br><br>In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[zeep] zeep: XML Signature Wrapping in WS-Security signature verification | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-26xg-pprf-xrpv</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-26xg-pprf-xrpv</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:48:55（日本時間）
+
+Summaryzeep&#39;s WS-Security signature verification (zeep.wsse.signature.Signature,MemorySignature, BinarySignature and verify_envelope()) is vulnerable toXML Signature Wrapping (XSW). Verification check]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:48:55（日本時間）<br><br>Summaryzeep&#39;s WS-Security signature verification (zeep.wsse.signature.Signature,MemorySignature, BinarySignature and verify_envelope()) is vulnerable toXML Signature Wrapping (XSW). Verification check</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[openclaw] OpenClaw : message.action could trust spoofed requester provenance | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4wvr-f35r-f8w4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4wvr-f35r-f8w4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:07:43 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 7:44:44（日本時間）
+
+Summarymessage.action could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender&#39;s identifier to channe]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 7:44:44（日本時間）<br><br>Summarymessage.action could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender&#39;s identifier to channe</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-38q3-4r84-crr8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-38q3-4r84-crr8</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:43:09（日本時間）
+
+Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:✅ Vulnerability — allowed_ips empty = allow all (line 5714]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:43:09（日本時間）<br><br>Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:✅ Vulnerability — allowed_ips empty = allow all (line 5714</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5pwf-qwq7-cwxj</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5pwf-qwq7-cwxj</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:48:50（日本時間）
+
+ImpactApplications that search untrusted HTML or XML documents with domutils&#39; findOne(), existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a dee]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:48:50（日本時間）<br><br>ImpactApplications that search untrusted HTML or XML documents with domutils&#39; findOne(), existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a dee</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cj6c-8r52-wgg4</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cj6c-8r52-wgg4</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:44:18（日本時間）
+
+Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — pickle.loads() before signature verificati]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:44:18（日本時間）<br><br>Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — pickle.loads() before signature verificati</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@hono/aws-lambda] Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-fchq-xxfc-3c5m</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-fchq-xxfc-3c5m</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:47:27（日本時間）
+
+SummaryThe AWS Lambda adapter joined the Host header and the path as text to build the request URL, and did not check the Host value. A value such as x/admin# changed the path that Hono routes on.Deta]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:47:27（日本時間）<br><br>SummaryThe AWS Lambda adapter joined the Host header and the path as text to build the request URL, and did not check the Host value. A value such as x/admin# changed the path that Hono routes on.Deta</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[svglib] svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal &lt;image href=&quot;#...&quot;&gt; Vector References in SvgRenderer.renderNode() | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-cmj4-5g24-pp37</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cmj4-5g24-pp37</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:37:47（日本時間）
+
+SummaryIn svglib &lt;= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) allows &lt;image xlink:href=&quot;#...&quot;&gt; / &lt;image href=&quot;#...&quot;&gt; elements to resolve and recursively re]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:37:47（日本時間）<br><br>SummaryIn svglib &lt;= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) allows &lt;image xlink:href=&quot;#...&quot;&gt; / &lt;image href=&quot;#...&quot;&gt; elements to resolve and recursively re</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-42h4-gpjh-8xhf</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-42h4-gpjh-8xhf</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:50:56（日本時間）
+
+ImpactApplications that pass many nodes of untrusted HTML or XML documents to domutils&#39; removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roo]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:50:56（日本時間）<br><br>ImpactApplications that pass many nodes of untrusted HTML or XML documents to domutils&#39; removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roo</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[es-toolkit] es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-mc5p-3gj7-h877</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-mc5p-3gj7-h877</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:43:31（日本時間）
+
+Summarytemplate in es-toolkit/compat assembles the body of a JavaScript function asa string and compiles it with new Function. Three separate values taken fromthe caller&#39;s options object are spliced i]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:43:31（日本時間）<br><br>Summarytemplate in es-toolkit/compat assembles the body of a JavaScript function asa string and compiles it with new Function. Three separate values taken fromthe caller&#39;s options object are spliced i</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Deeply nested documents overflow the call stack during text extraction | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f3vc-4w2g-4762</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f3vc-4w2g-4762</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:49:00（日本時間）
+
+ImpactApplications that extract text from untrusted HTML or XML documents with domutils&#39; getText(), textContent() or innerText() are affected. These functions called themselves once per level of the d]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:49:00（日本時間）<br><br>ImpactApplications that extract text from untrusted HTML or XML documents with domutils&#39; getText(), textContent() or innerText() are affected. These functions called themselves once per level of the d</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[AbstractIntegratedModule] AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-qmjv-pqjf-57mh</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qmjv-pqjf-57mh</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:41:39（日本時間）
+
+Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — binds to 0.0.0.0 (line 6010)CONFIRMED. No ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:41:39（日本時間）<br><br>Vulnerabilities and ImpactsAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:Vulnerability — binds to 0.0.0.0 (line 6010)CONFIRMED. No </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Deeply nested documents make find() and findAll() take quadratic time | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-qx47-vpjg-465w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-qx47-vpjg-465w</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:49:10（日本時間）
+
+ImpactApplications that search untrusted HTML or XML documents with domutils&#39; find() or findAll(), or with the helpers built on find() (filter(), getElements(), getElementsByTagName(), getElementsByCl]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:49:10（日本時間）<br><br>ImpactApplications that search untrusted HTML or XML documents with domutils&#39; find() or findAll(), or with the helpers built on find() (filter(), getElements(), getElementsByTagName(), getElementsByCl</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[suricata-update] suricata-update: rule archive path traversal allows arbitrary file write | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-6v4p-4w5x-9fp2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:37:16（日本時間）
+
+Impactsuricata-update&#39;s embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A ma]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:37:16（日本時間）<br><br>Impactsuricata-update&#39;s embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A ma</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[sqlparse] sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-xmww-55xg-h3vc</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-xmww-55xg-h3vc</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:37:19（日本時間）
+
+SummaryThe fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:37:19（日本時間）<br><br>SummaryThe fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[wcmatch] Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-5fhc-4v76-7q52</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5fhc-4v76-7q52</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:42:19（日本時間）
+
+SummaryWhen the GLOBSTAR flag is enabled, matching a long path against a pattern that has three or more ** separated by other text, such as **/src/**/test/**/*.py, takes time that grows as a high powe]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:42:19（日本時間）<br><br>SummaryWhen the GLOBSTAR flag is enabled, matching a long path against a pattern that has three or more ** separated by other text, such as **/src/**/test/**/*.py, takes time that grows as a high powe</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[postcss-selector-parser] postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-67xj-gfww-g738</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-67xj-gfww-g738</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:42:51（日本時間）
+
+SummaryFour code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untru]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:42:51（日本時間）<br><br>SummaryFour code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untru</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[hono] Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-wh4w-qw73-cw25</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-wh4w-qw73-cw25</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/17 9:34:49（日本時間）
+
+Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-fchq-xxfc-3c5m. This link is maintained to preserve external references.Original DescriptionHono before 4.13.26, an]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/17 9:34:49（日本時間）<br><br>Duplicate AdvisoryThis advisory has been withdrawn because it is a duplicate of GHSA-fchq-xxfc-3c5m. This link is maintained to preserve external references.Original DescriptionHono before 4.13.26, an</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[domutils] domutils: Comparing the positions of deeply nested nodes takes quadratic time | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-pvqx-4ghw-x6gp</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-pvqx-4ghw-x6gp</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:48:30（日本時間）
+
+ImpactApplications that call domutils&#39; compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node&#39;s chain of ancestor]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:48:30（日本時間）<br><br>ImpactApplications that call domutils&#39; compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node&#39;s chain of ancestor</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pypdf]  pypdf allows excessive memory use through crafted CMap entries | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-vxwm-8m4v-3m2w</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-vxwm-8m4v-3m2w</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:45:44（日本時間）
+
+ImpactAn attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already s]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:45:44（日本時間）<br><br>ImpactAn attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already s</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pnpm] pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-jg5c-8mvg-5wph</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jg5c-8mvg-5wph</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 3:44:10（日本時間）
+
+SummaryOn the Rust pnpm v12 install path, a dependency&#39;s package.json version string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a projec]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 3:44:10（日本時間）<br><br>SummaryOn the Rust pnpm v12 install path, a dependency&#39;s package.json version string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a projec</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[mcp-shell-server] mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-56qh-7rgp-wfgr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-56qh-7rgp-wfgr</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:41:25（日本時間）
+
+Summarymcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:41:25（日本時間）<br><br>Summarymcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[keyguard-express] KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f3h5-h6ch-chp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f3h5-h6ch-chp2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:06:50 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/23 4:37:00（日本時間）
+
+keyguard-express supports two admin token roles: owner (full access) and org_admin (intended to be scoped to a single organization). The middleware requireOrgAccess only verified that a calling token ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/23 4:37:00（日本時間）<br><br>keyguard-express supports two admin token roles: owner (full access) and org_admin (intended to be scoped to a single organization). The middleware requireOrgAccess only verified that a calling token </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/charts] Highcharts library bundled with Vaadin Charts has multiple vulnerabilities | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-cfx6-c7xx-c77g</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-cfx6-c7xx-c77g</guid>
+            <pubDate>Tue, 22 Dec 2026 05:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 9:15:23（日本時間）
+
+Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclose]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 9:15:23（日本時間）<br><br>Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclose</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pillow] Pillow: ImageMath integer division and modulo can trigger a hardware exception | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-rr9w-vmjp-9cg9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-rr9w-vmjp-9cg9</guid>
+            <pubDate>Tue, 22 Dec 2026 05:06:36 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 9:26:04（日本時間）
+
+SummaryImageMath&#39;s integer divide and modulo operators guard against a zero divisor but not against INT32_MIN divided by -1, which overflows and raises a hardware divide exception. A mode-I image carr]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 9:26:04（日本時間）<br><br>SummaryImageMath&#39;s integer divide and modulo operators guard against a zero divisor but not against INT32_MIN divided by -1, which overflows and raises a hardware divide exception. A mode-I image carr</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[cron-parser] cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-r9w7-75q6-r884</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r9w7-75q6-r884</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:41:27（日本時間）
+
+SummaryA crafted cron expression whose single field repeats a wildcard-list token(*,*,*,…) makes CronExpressionParser.parse() expand that field, at parse time, into anarray of 30 elements per input by]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:41:27（日本時間）<br><br>SummaryA crafted cron expression whose single field repeats a wildcard-list token(*,*,*,…) makes CronExpressionParser.parse() expand that field, at parse time, into anarray of 30 elements per input by</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-5v8x-rm7w-m4c7</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5v8x-rm7w-m4c7</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:55:17（日本時間）
+
+Found with AploSec and confirmed by execution.SummaryIn the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while wait]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:55:17（日本時間）<br><br>Found with AploSec and confirmed by execution.SummaryIn the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while wait</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-7pqp-3q23-mwr8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-7pqp-3q23-mwr8</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:55:04（日本時間）
+
+SummaryIn the stream and URL paths, an AVIF file whose first ftyp box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resol]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:55:04（日本時間）<br><br>SummaryIn the stream and URL paths, an AVIF file whose first ftyp box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resol</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[mysql2] mysql2: SQL injection under the server&#39;s NO_BACKSLASH_ESCAPES SQL mode | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-f763-mv98-7rv9</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-f763-mv98-7rv9</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 4:32:13（日本時間）
+
+SummaryWhen a MySQL server runs with the NO_BACKSLASH_ESCAPES SQL mode, mysql2&#39;sclient-side escaping is unsafe and values passed to connection.query() arevulnerable to SQL injection - including throug]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 4:32:13（日本時間）<br><br>SummaryWhen a MySQL server runs with the NO_BACKSLASH_ESCAPES SQL mode, mysql2&#39;sclient-side escaping is unsafe and values passed to connection.query() arevulnerable to SQL injection - including throug</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[numcodecs] numcodecs: Arbitrary code execution when decoding data with the Pickle codec | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-jqc8-qjfv-5m6r</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-jqc8-qjfv-5m6r</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:57:01（日本時間）
+
+SummaryThe numcodecs.pickles.Pickle codec decodes data by calling pickle.loads onthe input buffer. Deserializing untrusted pickle data can execute arbitrary codeduring decoding. Because the Pickle cod]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:57:01（日本時間）<br><br>SummaryThe numcodecs.pickles.Pickle codec decodes data by calling pickle.loads onthe input buffer. Deserializing untrusted pickle data can execute arbitrary codeduring decoding. Because the Pickle cod</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[probe-image-size] probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gvwc-5hr5-44p8</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gvwc-5hr5-44p8</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:54:31（日本時間）
+
+Found with AploSec and confirmed by execution.SummaryA 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes probe.sync block the event loop for about 23 seconds. The cost g]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:54:31（日本時間）<br><br>Found with AploSec and confirmed by execution.SummaryA 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes probe.sync block the event loop for about 23 seconds. The cost g</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[ujson] ujson leaks objects returned by a recursive `default` handler | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-8g3h-c45c-7pg3</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-8g3h-c45c-7pg3</guid>
+            <pubDate>Tue, 22 Dec 2026 00:07:59 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/22 7:56:07（日本時間）
+
+Summaryultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ul]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/22 7:56:07（日本時間）<br><br>Summaryultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ul</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/rich-text-editor] Vaadin Rich Text Editor video embeds enable stored cross-site scripting | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-25pm-c39m-65gr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-25pm-c39m-65gr</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:19:33（日本時間）
+
+SummaryThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens ]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:19:33（日本時間）<br><br>SummaryThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens </p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[terriajs-server] TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-r86g-382c-jjp2</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-r86g-382c-jjp2</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:13:21（日本時間）
+
+The blacklistedAddresses array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.DetailsThe current blacklist incl]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:13:21（日本時間）<br><br>The blacklistedAddresses array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.DetailsThe current blacklist incl</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-4j9p-q6f9-vmwg</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-4j9p-q6f9-vmwg</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 8:21:04（日本時間）
+
+Cross-site scripting in Vaadin Icon. fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the ap]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 8:21:04（日本時間）<br><br>Cross-site scripting in Vaadin Icon. fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the ap</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[@vaadin/component-base] Prototype pollution in Vaadin Charts and Component Base deep merge helpers | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+            <link>https://github.com/advisories/GHSA-gwfx-7pfc-xg68</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-gwfx-7pfc-xg68</guid>
+            <pubDate>Sat, 19 Dec 2026 00:06:29 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 6:45:35（日本時間）
+
+A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 6:45:35（日本時間）<br><br>A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[getplumber/plumber] plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories | Security Advisory for Github Actions]]></title>
+            <link>https://github.com/advisories/GHSA-w2xj-4v44-6rqr</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-w2xj-4v44-6rqr</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:58:43（日本時間）
+
+OverviewPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are c]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:58:43（日本時間）<br><br>OverviewPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are c</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[pretalx] pretalx: Stored Cross-Site Scripting in Organiser Backend | Security Advisory for Python packages hosted at PyPI.org]]></title>
+            <link>https://github.com/advisories/GHSA-5948-5q78-cvg6</link>
+            <guid isPermaLink="false">https://github.com/advisories/GHSA-5948-5q78-cvg6</guid>
+            <pubDate>Fri, 18 Dec 2026 21:07:25 GMT</pubDate>
+            <description><![CDATA[元記事公開：2026/12/19 2:39:45（日本時間）
+
+SummarySeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can atta]]></description>
+            <content:encoded><![CDATA[<p>元記事公開：2026/12/19 2:39:45（日本時間）<br><br>SummarySeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can atta</p>]]></content:encoded>
+            <enclosure length="0" type="image/png" url="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png"/>
+        </item>
+    </channel>
+</rss>

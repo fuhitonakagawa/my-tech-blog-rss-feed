@@ -1,0 +1,450 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "GitHub Security Advisory - Translated Japanese｜企業テックブログRSS",
+    "home_page_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/",
+    "feed_url": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory-jp/feeds/feed.json",
+    "description": "GitHub Security Advisory - Translated Japanese：enの記事を日本語に翻訳してまとめたRSSフィード",
+    "icon": "https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+            "content_html": "概要GlobWalker.#step() は、ステップの入力ディレクトリにある #childrenIgnored(target) のみを呼び出し、中間の literal パスセグメントのchildIgnored() を、root-anchored が始まる、**/.. 両親、またはprocesser.subwalks.targets は、Processer.processPatterns() によって返された。 アプリケーションがカスタムIgnoreLikeのエンフォレーションをchildrenIgnored()(明示的にREADME.md:442-445およびsrc/glob.ts:111-116)で文書化した場合、リテラルプレフィックス(secret/*、secret/canary.txt、a/secret/canary.txt、secret/canary.txt、a/.secret/secret/secret/secret/secret/secret/secret/secret/secret/secret/secret/secret/secret/secret/secret/se",
+            "url": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+            "title": "[glob] Glob: GlobWalker.#step()とProcesser.processPatterns()の小児のバイパス | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要GlobWalker.#step() は、ステップの入力ディレクトリにある #childrenIgnored(target) のみを呼び出し、中間の literal パスセグメントのchildIgnored() を、root-anchored が始まる、**/.. 両親、またはprocesser.subwalks.targets は、Processer.processPatterns() によ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:30:44.000Z",
+            "date_published": "2026-12-31T00:30:44.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[glob] Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+                "translatedTitle": "[glob] Glob: GlobWalker.#step()とProcesser.processPatterns()の小児のバイパス",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+            "content_html": "サマリーミニマッチのマッチングエンジンは、意図した信念予算を迂回し、呼び出しを渡るDFAトランジションキャッシュで攻撃者制御のUnicode文字を保持します。 問題は、固定された、信頼できるパターンと一致しない文字列で到達可能です。 パターンやオプションを制御する必要はありません。 ローカルテストでは、ゴミ収集後、ベースライン上に約90メガバイト保持した4つの固定パターンの処理を行います。 致命的な配分の間違いと終えられる64 MiBのヒープに限られる使い捨て可能なノード プロセス。 逸脱チェックに対する局所補正は、その終了を防止しました。 DetailsThe 根本原因は @isaacs/nonrecursive-glob-match で、マッチングエンジンもミニマッチにバンドルされています。 データの流れ: 信頼できない文字列 → Minimatch.match() → Matcher.testUnchecked() → Dfa.next() → Dfa.#intern() → 永続遷移マップ.DFA_BUDGET 1 &lt;&lt; 18. しかし, Dfa.#intern() は、既存の",
+            "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+            "title": "[@isaacs/nonrecursive-glob-match] は、 ミニマッチ: DFA キャッシュ eviction バイパスは、固定パターンで最小限のメモリ保持を引き起こします | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "サマリーミニマッチのマッチングエンジンは、意図した信念予算を迂回し、呼び出しを渡るDFAトランジションキャッシュで攻撃者制御のUnicode文字を保持します。 問題は、固定された、信頼できるパターンと一致しない文字列で到達可能です。 パターンやオプションを制御する必要はありません。 ローカルテストでは、ゴミ収集後、ベースライン上に約90メガバイト保持した4つの固定パターンの処理を行います。 致命的",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:27:09.000Z",
+            "date_published": "2026-12-31T00:27:09.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[@isaacs/nonrecursive-glob-match] minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+                "translatedTitle": "[@isaacs/nonrecursive-glob-match] は、 ミニマッチ: DFA キャッシュ eviction バイパスは、固定パターンで最小限のメモリ保持を引き起こします",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+            "content_html": "サマリーミニマッチのマッチングエンジンは、意図した信念予算を迂回し、呼び出しを渡るDFAトランジションキャッシュで攻撃者制御のUnicode文字を保持します。 問題は、固定された、信頼できるパターンと一致しない文字列で到達可能です。 パターンやオプションを制御する必要はありません。 ローカルテストでは、ゴミ収集後、ベースライン上に約90メガバイト保持した4つの固定パターンの処理を行います。 致命的な配分の間違いと終えられる64 MiBのヒープに限られる使い捨て可能なノード プロセス。 逸脱チェックに対する局所補正は、その終了を防止しました。 DetailsThe 根本原因は @isaacs/nonrecursive-glob-match で、マッチングエンジンもミニマッチにバンドルされています。 データの流れ: 信頼できない文字列 → Minimatch.match() → Matcher.testUnchecked() → Dfa.next() → Dfa.#intern() → 永続遷移マップ.DFA_BUDGET 1 &lt;&lt; 18. しかし, Dfa.#intern() は、既存の",
+            "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+            "title": "[minimatch] ミニマッチ: DFA キャッシュ eviction バイパスは、固定パターンで最小限のメモリ保持を引き起こします | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "サマリーミニマッチのマッチングエンジンは、意図した信念予算を迂回し、呼び出しを渡るDFAトランジションキャッシュで攻撃者制御のUnicode文字を保持します。 問題は、固定された、信頼できるパターンと一致しない文字列で到達可能です。 パターンやオプションを制御する必要はありません。 ローカルテストでは、ゴミ収集後、ベースライン上に約90メガバイト保持した4つの固定パターンの処理を行います。 致命的",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:27:09.000Z",
+            "date_published": "2026-12-31T00:27:09.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[minimatch] minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+                "translatedTitle": "[minimatch] ミニマッチ: DFA キャッシュ eviction バイパスは、固定パターンで最小限のメモリ保持を引き起こします",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "content_html": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert';import http から 'node:http';import プロセスから 'node:process';import { WebSocketServer } 'ws';const maxPayload = 1024 * 1024; // 1 MiB limit.const ws = new WebSocketServer({ maxPayload, noServer: true, perMessageDeflate: true});const server = http://www.regrade.com ({{{{{maxPayload, noServer: true)});co",
+            "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "title": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:23:09.000Z",
+            "date_published": "2026-12-31T00:23:09.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via unaborted decompression after payload limit exceeded",
+                "translatedTitle": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "content_html": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert';import http から 'node:http';import プロセスから 'node:process';import { WebSocketServer } 'ws';const maxPayload = 1024 * 1024; // 1 MiB limit.const ws = new WebSocketServer({ maxPayload, noServer: true, perMessageDeflate: true});const server = http://www.regrade.com ({{{{{maxPayload, noServer: true)});co",
+            "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "title": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:23:09.000Z",
+            "date_published": "2026-12-31T00:23:09.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via unaborted decompression after payload limit exceeded",
+                "translatedTitle": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "content_html": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert';import http から 'node:http';import プロセスから 'node:process';import { WebSocketServer } 'ws';const maxPayload = 1024 * 1024; // 1 MiB limit.const ws = new WebSocketServer({ maxPayload, noServer: true, perMessageDeflate: true});const server = http://www.regrade.com ({{{{{maxPayload, noServer: true)});co",
+            "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "title": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:23:09.000Z",
+            "date_published": "2026-12-31T00:23:09.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via unaborted decompression after payload limit exceeded",
+                "translatedTitle": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "content_html": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert';import http から 'node:http';import プロセスから 'node:process';import { WebSocketServer } 'ws';const maxPayload = 1024 * 1024; // 1 MiB limit.const ws = new WebSocketServer({ maxPayload, noServer: true, perMessageDeflate: true});const server = http://www.regrade.com ({{{{{maxPayload, noServer: true)});co",
+            "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+            "title": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ImpactPermessage-deflateが有効になっていると、ピアは、制限が超過した後にzlibのインフレーションが継続し、フレームごとの作業のgigabytesをトリガーし、共有通貨スロットを保持し、他の接続とプロセスを主演する、コンパクトなフレーム(最大許容メッセージサイズの5%未満)を送信することができます。 概念//サーバーの証拠。 mjsimport は 'node:assert",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:23:09.000Z",
+            "date_published": "2026-12-31T00:23:09.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via unaborted decompression after payload limit exceeded",
+                "translatedTitle": "[ws] ws: ペイロードの制限が超過した後、不正な解凍によるDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "content_html": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP 上でトリガーすることもできます。 イベントループをストールすると、サービス拒否です。 概念の証拠 以下は localhost で実行されますが、サーバーをパブリッククラウドプロバイダに移動して、実際のネットワーク条件を再現すると、同じ結果が生成されます。/ サーバー。 mjsimport は 'node:assert';import fs から 'node:fs';import https から 'node:https';import { WebSocketServer から 'ws';const ws = new WebSocketServer({ noServer: true);cons",
+            "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "title": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:19:33.000Z",
+            "date_published": "2026-12-31T00:19:33.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via event loop blocking when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "content_html": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP 上でトリガーすることもできます。 イベントループをストールすると、サービス拒否です。 概念の証拠 以下は localhost で実行されますが、サーバーをパブリッククラウドプロバイダに移動して、実際のネットワーク条件を再現すると、同じ結果が生成されます。/ サーバー。 mjsimport は 'node:assert';import fs から 'node:fs';import https から 'node:https';import { WebSocketServer から 'ws';const ws = new WebSocketServer({ noServer: true);cons",
+            "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "title": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:19:33.000Z",
+            "date_published": "2026-12-31T00:19:33.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via event loop blocking when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "content_html": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP 上でトリガーすることもできます。 イベントループをストールすると、サービス拒否です。 概念の証拠 以下は localhost で実行されますが、サーバーをパブリッククラウドプロバイダに移動して、実際のネットワーク条件を再現すると、同じ結果が生成されます。/ サーバー。 mjsimport は 'node:assert';import fs から 'node:fs';import https から 'node:https';import { WebSocketServer から 'ws';const ws = new WebSocketServer({ noServer: true);cons",
+            "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "title": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:19:33.000Z",
+            "date_published": "2026-12-31T00:19:33.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via event loop blocking when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "content_html": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP 上でトリガーすることもできます。 イベントループをストールすると、サービス拒否です。 概念の証拠 以下は localhost で実行されますが、サーバーをパブリッククラウドプロバイダに移動して、実際のネットワーク条件を再現すると、同じ結果が生成されます。/ サーバー。 mjsimport は 'node:assert';import fs から 'node:fs';import https から 'node:https';import { WebSocketServer から 'ws';const ws = new WebSocketServer({ noServer: true);cons",
+            "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+            "title": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "受信ピアのイベントループは、多数の小さなバッファ付きチャンクを処理する際の量的時間複雑性を悪用することによって、別のピアで複数の秒間ブロックすることができます。 TLS レコードが復号化され、TCP の炭化に関係なくアプリケーション層にチャンクとして個別に面したため、TLS 上で攻撃が容易になり、小さなチャンク(単バイトのチャンクなど)の大容量が確実に配信できるようにしますが、実用的である TCP",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:19:33.000Z",
+            "date_published": "2026-12-31T00:19:33.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via event loop blocking when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析するときにイベントループブロックを介してDoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+            "content_html": "インフォメーション top-level minimatch() 関数は、コンパイルされたMinimatchオブジェクトを module-global キャッシュに保存します。 リリース 11.0.8 は、大きな括弧拡張(GHSA-hqmv-qgp3-jx75 / CVE-2026-140007)を保持するキャッシュを止めるために cacheWeight() を追加しました。 cacheWeight() は、パターンの長さと mm.globSet の行の長さを合計します。 後で生成された行は、最適化レベル: 2 プリプロセッサーによって無視します。 firstPhasePreProcess() は、各 **/ を拡張します。 duplicating パターンの列ごとにペアリング、行がカウントされます。 144バイトのパターンで、14組のペアは1つ 行と 289 の計算された重みを設定し、4,096 エントリの限界を下回るので、オブジェクトはキャッシュされます。前処理後、2^14 = 16,384 行を globParts で保持し、セットします。 同じ候補のパスが繰り返しマッチすると、モ",
+            "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+            "title": "[minimatch] ミニマッチキャッシュウェイトが最適化を無視 レベル:2列拡張、144バイトのパターンあたり約50MBを保持し、Node.jsヒープを排気 | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "インフォメーション top-level minimatch() 関数は、コンパイルされたMinimatchオブジェクトを module-global キャッシュに保存します。 リリース 11.0.8 は、大きな括弧拡張(GHSA-hqmv-qgp3-jx75 / CVE-2026-140007)を保持するキャッシュを止めるために cacheWeight() を追加しました。 cacheWeight",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-31T00:18:32.000Z",
+            "date_published": "2026-12-31T00:18:32.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[minimatch] minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+                "translatedTitle": "[minimatch] ミニマッチキャッシュウェイトが最適化を無視 レベル:2列拡張、144バイトのパターンあたり約50MBを保持し、Node.jsヒープを排気",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+            "content_html": "サマリーSGLangのウェイト・トランス・エンドポイントは、HTTP コール・ワーカーが分散・プロセス・グループのメンバーとして制御するアドレスを 2 回行うようにします。そして、サーバーは各モデルの重みを各モデルに渡します。 プッシュ・ウェイトは、そのモデルに。 これらのエンドポイントは、API キー(デフォルト)なしで起動したサーバーのクレデンシャルを必要としないので、HTTP ポートに到達できる人は使用できません。 CVE-2026-15978は、2つの放送エンドポイントを介して重量の開示をカバーしています。 このアドバイザリーはまた、同じリリースで固定された他の3つのエンドポイントを通じて、重量を読み、交換するための関連アクセスをカバーしています。そのため、それは完全性の影響を含みます。 詳細情報 endpoints:/init_weights_send_group_for_remote_instance と /send_weights_to_remote_instance (0.5.3rc0 から) は、最初の安定したリリース 0.5.3) で、登録されたアドレスに重みをブロ",
+            "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+            "title": "[sglang] SGLang: 未処理モデルの重み出しおよび分散重量トランスファーのエンドポイントによる改ざん (CVE-2026-15978) | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "サマリーSGLangのウェイト・トランス・エンドポイントは、HTTP コール・ワーカーが分散・プロセス・グループのメンバーとして制御するアドレスを 2 回行うようにします。そして、サーバーは各モデルの重みを各モデルに渡します。 プッシュ・ウェイトは、そのモデルに。 これらのエンドポイントは、API キー(デフォルト)なしで起動したサーバーのクレデンシャルを必要としないので、HTTP ポートに到達で",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:44:40.000Z",
+            "date_published": "2026-12-30T21:44:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[sglang] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+                "translatedTitle": "[sglang] SGLang: 未処理モデルの重み出しおよび分散重量トランスファーのエンドポイントによる改ざん (CVE-2026-15978)",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+            "content_html": "概要SGLang の /server_info と非推奨の /get_server_info エンドポイントは、API キーを含む機密設定値を返し、設定されたとき、SSL キーファイルのパスワードです。 0.5.20 以降、この応答には元の起動コマンドも含まれ、これらの認証情報を含むことができます。 サーバの設定により、クライアントは追加の権限を付与した資格情報を得ることができます。 これはCVE-2026-15977です。 CVE-2026-105245もこの問題をカバーしています。 管理者キーの ImpactDisclosure は、LoRA ローディング、プロファイリングおよびロギング上のクライアント制御を与えることができます。 Patches1.0.0 は、サーバー情報応答 (#48518) からこれらの認証情報を赤字化するための最初のリリースです。 &lt;redacted&gt; では、起動コマンドに表示される値を含むシークレット値を置き換えます。 WorkaroundsBlock /server_infoと/get_server_infoをリバースプロキシでブロックします。 ネイティ",
+            "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+            "title": "[sglang] SGLang: `/server_info` は、設定された API キー (CVE-2026-15977) を開示します。 | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "概要SGLang の /server_info と非推奨の /get_server_info エンドポイントは、API キーを含む機密設定値を返し、設定されたとき、SSL キーファイルのパスワードです。 0.5.20 以降、この応答には元の起動コマンドも含まれ、これらの認証情報を含むことができます。 サーバの設定により、クライアントは追加の権限を付与した資格情報を得ることができます。 これはCVE",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:36:24.000Z",
+            "date_published": "2026-12-30T21:36:24.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[sglang] SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+                "translatedTitle": "[sglang] SGLang: `/server_info` は、設定された API キー (CVE-2026-15977) を開示します。",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
+            "content_html": "概要図15.0.3、src/walker.ts #match Emit は内部無視パターンをビルドします。 ChildMatches: libob マジックをエスケープすることなく、リテラルディレクトリ名を補うことで false:const ign = `${e.relativePosix()}/**`this.#ignore.add(ign) つまり、名前が glob マジックを含んでいるディレクトリは、無視パターンの意味を変更します。 影響(低)名前のディレクトリは[b]/とx{y,z}/: 彼らの子供(child.txt, sub/deep.txt)がまだ返されます。 ChildMatches:偽はマッチの子供を約束しません。 兄弟ディレクトリab/とxy/は完全に抑制されます。なぜなら、a[b]/** / x{y,z}/**はそれらにマッチするからです。 !(y)/ という名前のディレクトリは無視パターンを生成します!(y)/** で、ほぼすべての兄弟を抑制します(result は [\"!(y)\", \"y\"; keep1/keep2 は消えます)。 これは、includeChi",
+            "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
+            "title": "[glob] グローブ:includeChild Matches: は unescaped ディレクトリ名からビルドされたパターンを無視し、 兄弟を抑制します。 | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "概要図15.0.3、src/walker.ts #match Emit は内部無視パターンをビルドします。 ChildMatches: libob マジックをエスケープすることなく、リテラルディレクトリ名を補うことで false:const ign = `${e.relativePosix()}/**`this.#ignore.add(ign) つまり、名前が glob マジックを含んでいるディレ",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:25:41.000Z",
+            "date_published": "2026-12-30T21:25:41.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[glob] Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+                "translatedTitle": "[glob] グローブ:includeChild Matches: は unescaped ディレクトリ名からビルドされたパターンを無視し、 兄弟を抑制します。",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "content_html": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection') { ws.on('error', console.error')} は、 'webSocket(=ja=ja) です。 = Buffer.alloc(15 * 1024 * 1024、'a'); ペイロード = zlib.deflateRawSync(data, { FinishFlush: zlib.constants.Z_SYNC_FLUSH }); ペイロード = ペイロード.subarray(0, -4); const オプション = { フィン: true, rsv1: fa",
+            "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "title": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ p",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:17:40.000Z",
+            "date_published": "2026-12-30T21:17:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "content_html": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection') { ws.on('error', console.error')} は、 'webSocket(=ja=ja) です。 = Buffer.alloc(15 * 1024 * 1024、'a'); ペイロード = zlib.deflateRawSync(data, { FinishFlush: zlib.constants.Z_SYNC_FLUSH }); ペイロード = ペイロード.subarray(0, -4); const オプション = { フィン: true, rsv1: fa",
+            "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "title": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ p",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:17:40.000Z",
+            "date_published": "2026-12-30T21:17:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "content_html": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection') { ws.on('error', console.error')} は、 'webSocket(=ja=ja) です。 = Buffer.alloc(15 * 1024 * 1024、'a'); ペイロード = zlib.deflateRawSync(data, { FinishFlush: zlib.constants.Z_SYNC_FLUSH }); ペイロード = ペイロード.subarray(0, -4); const オプション = { フィン: true, rsv1: fa",
+            "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "title": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ p",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:17:40.000Z",
+            "date_published": "2026-12-30T21:17:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "content_html": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection') { ws.on('error', console.error')} は、 'webSocket(=ja=ja) です。 = Buffer.alloc(15 * 1024 * 1024、'a'); ペイロード = zlib.deflateRawSync(data, { FinishFlush: zlib.constants.Z_SYNC_FLUSH }); ペイロード = ペイロード.subarray(0, -4); const オプション = { フィン: true, rsv1: fa",
+            "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+            "title": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ソリューション ピアは、不正なTypeErrorを引き起こしたバグをトリガーする適切にタイムされたフレームを送信することにより、他のピアのプロセスをクラッシュすることができます。 'node:http';import zlib 'node:zlib';import { Sender, WebSocketServer } 'ws';const ws = new WebSocketServer({ p",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:17:40.000Z",
+            "date_published": "2026-12-30T21:17:40.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames",
+                "translatedTitle": "[ws] ws: WebSocket フレームを解析する際に、TypeError を行なわない",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-rx28-c24h-x234",
+            "content_html": "ソリューション ピアは、フラグメントに不完全なメッセージを送信し、他のピアを強制して、各フラグメントに対してより大きなバックアップバッファを保持することができます。これにより、最大ペイロードに対して数バイトしかカウントされ、メッセージが完了するまで、またはメモリが排出されるまで、それらのバッファを生きたままにします。 'node:http';import { WebSocketServer } 'ws';const maxFragments = 16 * 1024;const ws = new WebSocketServer({maxPayload:maxFragments, maxFragments, port: 0});wss.on('connection', function(ws) { ws('error', console) {maxFragments(maxFragments)、maxFragments(maxFragments)、maxFragments(maxFragments)、maxFragments(maxFragments)、maxFragments(${{{{",
+            "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
+            "title": "[ws] ws: 保持されたバッキングバッファによるメモリ排気DoS | Security Advisory for JavaScript packages hosted at npmjs.com",
+            "summary": "ソリューション ピアは、フラグメントに不完全なメッセージを送信し、他のピアを強制して、各フラグメントに対してより大きなバックアップバッファを保持することができます。これにより、最大ペイロードに対して数バイトしかカウントされ、メッセージが完了するまで、またはメモリが排出されるまで、それらのバッファを生きたままにします。 'node:http';import { WebSocketServer } '",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-30T21:10:48.000Z",
+            "date_published": "2026-12-30T21:10:48.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[ws] ws: Memory exhaustion DoS via retained backing buffers",
+                "translatedTitle": "[ws] ws: 保持されたバッキングバッファによるメモリ排気DoS",
+                "blogTitle": "Security Advisory for JavaScript packages hosted at npmjs.com",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm",
+                "blogLinkMd5Hash": "1093f3c8d7e9f3d6e56ed3ce1786ac28",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+            "content_html": "ベンダーアドバイザリー python-arango で固定 8.3.4.Affected: python-arango 7.6.1 から 8.3.3. 7.6.0 以前、コレクション。 PUT /_api/simple/by-example にフィルターを送信し、AQL がキーからビルドされていないため、これらのバージョンは影響を受けません。 python-arango-asyncは、GHSA-x376-cmxx-85c7で覆われた1.2.4で固定された1.2.3までの同じ欠陥を持っています。 検証: で 8.3.3, build_filter_conditions in arango/utils. py は、各フィルタキーをクエリテキスト(doc.{field} ========)に書き込みます。 ...、キーが点がないときだけbacktick-quoted。 8.3.4 では、キーはバインドパラメータ(doc[@filter_field_N])として渡され、それぞれ独自のバインドパラメータとしてドットキーの場合)、呼び出し主はクエリテキストにリーチしません。 find,update",
+            "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+            "title": "[python-arango] は、 python-arango: AQL 注射器は、`build_filter_conditions() のフィルター フィールド名を除いた ツイート | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "ベンダーアドバイザリー python-arango で固定 8.3.4.Affected: python-arango 7.6.1 から 8.3.3. 7.6.0 以前、コレクション。 PUT /_api/simple/by-example にフィルターを送信し、AQL がキーからビルドされていないため、これらのバージョンは影響を受けません。 python-arango-asyncは、GHSA-x",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-29T23:53:56.000Z",
+            "date_published": "2026-12-29T23:53:56.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[python-arango] python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+                "translatedTitle": "[python-arango] は、 python-arango: AQL 注射器は、`build_filter_conditions() のフィルター フィールド名を除いた ツイート",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        },
+        {
+            "id": "https://github.com/advisories/GHSA-6946-mq52-g438",
+            "content_html": "Uproot は、ROOT TStreamerInfo レコードから Python クラスのソースを動的に生成し、実行時にコンパイルします。 一部のファイル制御のストリーム・メタデータ・フィールドは、repr() / !r. などの安全な引用なしで生成された Python ソースに補間されます。 生成された ROOT ファイルを提供できる攻撃者は、Python の式破砕のコンテンツを、作成された要素名などのストリーム・メタデータに置くことができます。 アップルートが生成し、対応するリーダーメソッドを呼び出すと、注入された Python 式は、uproot を使用してプロセスのコンテキストで実行されます。 ImpactArbitrary Python コードの実行は、攻撃者制御のROOTファイルを開き、影響を受けたルートコードパスを処理します。 PatchesUproot v5.7.5 にはパッチが含まれています。 CoffeaなどのUprootに依存するパッケージのユーザーは、Uprootを更新する必要があります。 参考:https://nvd.nist.gov/vuln/detail",
+            "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
+            "title": "[uproot] UProot:TStreamerによるコードインジェクション 情報メタデータ | Security Advisory for Python packages hosted at PyPI.org",
+            "summary": "Uproot は、ROOT TStreamerInfo レコードから Python クラスのソースを動的に生成し、実行時にコンパイルします。 一部のファイル制御のストリーム・メタデータ・フィールドは、repr() / !r. などの安全な引用なしで生成された Python ソースに補間されます。 生成された ROOT ファイルを提供できる攻撃者は、Python の式破砕のコンテンツを、作成された要",
+            "image": "https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png",
+            "date_modified": "2026-12-29T20:59:43.000Z",
+            "date_published": "2026-12-29T20:59:43.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "[uproot] Uproot: Code Injection via TStreamerInfo Metadata",
+                "translatedTitle": "[uproot] UProot:TStreamerによるコードインジェクション 情報メタデータ",
+                "blogTitle": "Security Advisory for Python packages hosted at PyPI.org",
+                "blogLink": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip",
+                "blogLinkMd5Hash": "218eb82de313149914fad992ddfdc78e",
+                "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+            }
+        }
+    ]
+}

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/</id>
+    <title>GitHub Security Advisory｜企業テックブログRSS</title>
+    <updated>2027-01-02T14:04:15.997Z</updated>
+    <generator>fuhitonakagawa/my-tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/"/>
+    <link rel="self" href="https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/rss/security-advisory/feeds/atom.xml"/>
+    <subtitle>GitHub Security Advisoryセクションのブログ更新をまとめたRSSフィード</subtitle>
+    <logo>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://fuhitonakagawa.github.io/my-tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>fuhitonakagawa/my-tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[[glob] Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-w4g8-mp59-hhc3</id>
+        <link href="https://github.com/advisories/GHSA-w4g8-mp59-hhc3"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:30:44.000Z</updated>
+        <summary type="html"><![CDATA[SummaryGlobWalker.#step() only calls #childrenIgnored(target) on the step's input directory and never checks childrenIgnored() on intermediate literal path segments, root-anchored starts, **/.. parent]]></summary>
+        <content type="html"><![CDATA[SummaryGlobWalker.#step() only calls #childrenIgnored(target) on the step's input directory and never checks childrenIgnored() on intermediate literal path segments, root-anchored starts, **/.. parents, or processor.subwalks.targets returned by Processor.processPatterns(). When an application configures a custom IgnoreLike enforcing subtree exclusions via childrenIgnored() (explicitly documented in README.md:442-445 and src/glob.ts:111-116), any pattern containing a literal prefix (secret/*, sec]]></content>
+        <published>2026-12-31T00:30:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[@isaacs/nonrecursive-glob-match] minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-69rp-mmxg-f33g</id>
+        <link href="https://github.com/advisories/GHSA-69rp-mmxg-f33g"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:27:09.000Z</updated>
+        <summary type="html"><![CDATA[Summaryminimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.The issue is reachable with fixed, tr]]></summary>
+        <content type="html"><![CDATA[Summaryminimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.The issue is reachable with fixed, trusted patterns and untrusted strings to match. The attacker does not need to control patterns or options.In local testing, four fixed patterns processing 6,400 synthetic filenames retained approximately 90 MB above baseline after garbage collection. A disposable Node process limited to a 64 MiB heap]]></content>
+        <published>2026-12-31T00:27:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[minimatch] minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-69rp-mmxg-f33g</id>
+        <link href="https://github.com/advisories/GHSA-69rp-mmxg-f33g"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:27:09.000Z</updated>
+        <summary type="html"><![CDATA[Summaryminimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.The issue is reachable with fixed, tr]]></summary>
+        <content type="html"><![CDATA[Summaryminimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.The issue is reachable with fixed, trusted patterns and untrusted strings to match. The attacker does not need to control patterns or options.In local testing, four fixed patterns processing 6,400 synthetic filenames retained approximately 90 MB above baseline after garbage collection. A disposable Node process limited to a 64 MiB heap]]></content>
+        <published>2026-12-31T00:27:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via unaborted decompression after payload limit exceeded | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8862-65x6-997w</id>
+        <link href="https://github.com/advisories/GHSA-8862-65x6-997w"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:23:09.000Z</updated>
+        <summary type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, t]]></summary>
+        <content type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other connections and the process.Proof of concept// server.mjsimport assert from 'node:assert';import http from 'node:http';import process from 'node:process';import { WebSocketServer } from 'ws';const maxPayload ]]></content>
+        <published>2026-12-31T00:23:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via unaborted decompression after payload limit exceeded | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8862-65x6-997w</id>
+        <link href="https://github.com/advisories/GHSA-8862-65x6-997w"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:23:09.000Z</updated>
+        <summary type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, t]]></summary>
+        <content type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other connections and the process.Proof of concept// server.mjsimport assert from 'node:assert';import http from 'node:http';import process from 'node:process';import { WebSocketServer } from 'ws';const maxPayload ]]></content>
+        <published>2026-12-31T00:23:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via unaborted decompression after payload limit exceeded | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8862-65x6-997w</id>
+        <link href="https://github.com/advisories/GHSA-8862-65x6-997w"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:23:09.000Z</updated>
+        <summary type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, t]]></summary>
+        <content type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other connections and the process.Proof of concept// server.mjsimport assert from 'node:assert';import http from 'node:http';import process from 'node:process';import { WebSocketServer } from 'ws';const maxPayload ]]></content>
+        <published>2026-12-31T00:23:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via unaborted decompression after payload limit exceeded | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-8862-65x6-997w</id>
+        <link href="https://github.com/advisories/GHSA-8862-65x6-997w"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:23:09.000Z</updated>
+        <summary type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, t]]></summary>
+        <content type="html"><![CDATA[ImpactWhen permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other connections and the process.Proof of concept// server.mjsimport assert from 'node:assert';import http from 'node:http';import process from 'node:process';import { WebSocketServer } from 'ws';const maxPayload ]]></content>
+        <published>2026-12-31T00:23:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via event loop blocking when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-25qv-j4h4-x525</id>
+        <link href="https://github.com/advisories/GHSA-25qv-j4h4-x525"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:19:33.000Z</updated>
+        <summary type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack ]]></summary>
+        <content type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced individually as chunks to the application layer regardless of TCP coalescing, allowing a large volume of tiny chunks (such as single-byte chunks) to be delivered reliably, though it can also be triggered over plain TCP, w]]></content>
+        <published>2026-12-31T00:19:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via event loop blocking when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-25qv-j4h4-x525</id>
+        <link href="https://github.com/advisories/GHSA-25qv-j4h4-x525"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:19:33.000Z</updated>
+        <summary type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack ]]></summary>
+        <content type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced individually as chunks to the application layer regardless of TCP coalescing, allowing a large volume of tiny chunks (such as single-byte chunks) to be delivered reliably, though it can also be triggered over plain TCP, w]]></content>
+        <published>2026-12-31T00:19:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via event loop blocking when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-25qv-j4h4-x525</id>
+        <link href="https://github.com/advisories/GHSA-25qv-j4h4-x525"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:19:33.000Z</updated>
+        <summary type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack ]]></summary>
+        <content type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced individually as chunks to the application layer regardless of TCP coalescing, allowing a large volume of tiny chunks (such as single-byte chunks) to be delivered reliably, though it can also be triggered over plain TCP, w]]></content>
+        <published>2026-12-31T00:19:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via event loop blocking when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-25qv-j4h4-x525</id>
+        <link href="https://github.com/advisories/GHSA-25qv-j4h4-x525"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:19:33.000Z</updated>
+        <summary type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack ]]></summary>
+        <content type="html"><![CDATA[ImpactThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced individually as chunks to the application layer regardless of TCP coalescing, allowing a large volume of tiny chunks (such as single-byte chunks) to be delivered reliably, though it can also be triggered over plain TCP, w]]></content>
+        <published>2026-12-31T00:19:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[minimatch] minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-x3pc-7mcg-p4r2</id>
+        <link href="https://github.com/advisories/GHSA-x3pc-7mcg-p4r2"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-31T00:18:32.000Z</updated>
+        <summary type="html"><![CDATA[SummaryThe top-level minimatch() function stores every compiled Minimatch object in a module-global cache. Release 11.0.8 added cacheWeight() to stop the cache retaining large brace expansions (GHSA-h]]></summary>
+        <content type="html"><![CDATA[SummaryThe top-level minimatch() function stores every compiled Minimatch object in a module-global cache. Release 11.0.8 added cacheWeight() to stop the cache retaining large brace expansions (GHSA-hqmv-qgp3-jx75 / CVE-2026-140007). cacheWeight() sums the pattern length and the lengths of the rows in mm.globSet; it ignores the rows produced later by the optimizationLevel: 2 preprocessor. firstPhasePreProcess() expands each **/.. pair by duplicating the pattern row, doubling the row count per oc]]></content>
+        <published>2026-12-31T00:18:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[sglang] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-cpqq-22v3-2wfm</id>
+        <link href="https://github.com/advisories/GHSA-cpqq-22v3-2wfm"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:44:40.000Z</updated>
+        <summary type="html"><![CDATA[SummarySGLang's weight-transfer endpoints let an HTTP caller do two things:enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model we]]></summary>
+        <content type="html"><![CDATA[SummarySGLang's weight-transfer endpoints let an HTTP caller do two things:enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it;push weights into the served model.Before 1.0.0 these endpoints needed no credential on servers started without API keys (the default), so anyone who could reach the HTTP port could use them.CVE-2026-15978 covers weight disclosure through the two broadcast endpoints. This advisory also co]]></content>
+        <published>2026-12-30T21:44:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[sglang] SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977) | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-r8xv-p3w3-58q4</id>
+        <link href="https://github.com/advisories/GHSA-r8xv-p3w3-58q4"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:36:24.000Z</updated>
+        <summary type="html"><![CDATA[SummarySGLang's /server_info and deprecated /get_server_info endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.From 0.5.20, the resp]]></summary>
+        <content type="html"><![CDATA[SummarySGLang's /server_info and deprecated /get_server_info endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.From 0.5.20, the response also included the original launch command, which could contain these credentials.Depending on the server configuration, clients could obtain credentials that granted them additional privileges.This is CVE-2026-15977. CVE-2026-105245 also covers this issue.ImpactDisclosure of an admin key could ]]></content>
+        <published>2026-12-30T21:36:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[glob] Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-ph72-6qx5-m2gq</id>
+        <link href="https://github.com/advisories/GHSA-ph72-6qx5-m2gq"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:25:41.000Z</updated>
+        <summary type="html"><![CDATA[SummaryIn glob 15.0.3, src/walker.ts #matchEmit builds the internal ignore pattern for includeChildMatches:false by interpolating the literal directory name without escaping glob magic:const ign = `${]]></summary>
+        <content type="html"><![CDATA[SummaryIn glob 15.0.3, src/walker.ts #matchEmit builds the internal ignore pattern for includeChildMatches:false by interpolating the literal directory name without escaping glob magic:const ign = `${e.relativePosix()}/**`this.#ignore.add(ign)A directory whose name contains glob magic therefore changes the meaning of the ignore pattern.Impact (Low)Directories named a[b]/ and x{y,z}/: their children (child.txt, sub/deep.txt) are still returned even though includeChildMatches:false promises no chi]]></content>
+        <published>2026-12-30T21:25:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-w7p6-25gg-jppr</id>
+        <link href="https://github.com/advisories/GHSA-w7p6-25gg-jppr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:17:40.000Z</updated>
+        <summary type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'no]]></summary>
+        <content type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'node:zlib';import { Sender, WebSocketServer } from 'ws';const wss = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection', function (ws) { ws.on('error', console.error);});wss.on('listening', function () { const request = http.request({ port: wss.address().port, headers: { Conne]]></content>
+        <published>2026-12-30T21:17:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-w7p6-25gg-jppr</id>
+        <link href="https://github.com/advisories/GHSA-w7p6-25gg-jppr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:17:40.000Z</updated>
+        <summary type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'no]]></summary>
+        <content type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'node:zlib';import { Sender, WebSocketServer } from 'ws';const wss = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection', function (ws) { ws.on('error', console.error);});wss.on('listening', function () { const request = http.request({ port: wss.address().port, headers: { Conne]]></content>
+        <published>2026-12-30T21:17:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-w7p6-25gg-jppr</id>
+        <link href="https://github.com/advisories/GHSA-w7p6-25gg-jppr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:17:40.000Z</updated>
+        <summary type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'no]]></summary>
+        <content type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'node:zlib';import { Sender, WebSocketServer } from 'ws';const wss = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection', function (ws) { ws.on('error', console.error);});wss.on('listening', function () { const request = http.request({ port: wss.address().port, headers: { Conne]]></content>
+        <published>2026-12-30T21:17:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: DoS via uncaught TypeError when parsing WebSocket frames | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-w7p6-25gg-jppr</id>
+        <link href="https://github.com/advisories/GHSA-w7p6-25gg-jppr"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:17:40.000Z</updated>
+        <summary type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'no]]></summary>
+        <content type="html"><![CDATA[ImpactA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError.Proof of conceptimport http from 'node:http';import zlib from 'node:zlib';import { Sender, WebSocketServer } from 'ws';const wss = new WebSocketServer({ perMessageDeflate: true, port: 0});wss.on('connection', function (ws) { ws.on('error', console.error);});wss.on('listening', function () { const request = http.request({ port: wss.address().port, headers: { Conne]]></content>
+        <published>2026-12-30T21:17:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[ws] ws: Memory exhaustion DoS via retained backing buffers | Security Advisory for JavaScript packages hosted at npmjs.com]]></title>
+        <id>https://github.com/advisories/GHSA-rx28-c24h-x234</id>
+        <link href="https://github.com/advisories/GHSA-rx28-c24h-x234"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-30T21:10:48.000Z</updated>
+        <summary type="html"><![CDATA[ImpactA peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward maxPayload, keeping those ]]></summary>
+        <content type="html"><![CDATA[ImpactA peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward maxPayload, keeping those buffers alive until the message completes or memory is exhausted.Proof of conceptimport http from 'node:http';import { WebSocketServer } from 'ws';const maxFragments = 16 * 1024;const wss = new WebSocketServer({ maxPayload: maxFragments, maxFragments, port: 0});wss.on('connection', function (ws) { w]]></content>
+        <published>2026-12-30T21:10:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[python-arango] python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()` | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-p3g4-mcgr-866r</id>
+        <link href="https://github.com/advisories/GHSA-p3g4-mcgr-866r"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-29T23:53:56.000Z</updated>
+        <summary type="html"><![CDATA[Vendor advisoryFixed in python-arango 8.3.4.Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, Collection.find sends the filters to PUT /_api/simple/by-example and no AQL is built from]]></summary>
+        <content type="html"><![CDATA[Vendor advisoryFixed in python-arango 8.3.4.Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, Collection.find sends the filters to PUT /_api/simple/by-example and no AQL is built from the keys, so those versions are not affected. python-arango-async has the same defect up to 1.2.3, fixed in 1.2.4, covered by GHSA-x376-cmxx-85c7.Verification: at 8.3.3, build_filter_conditions in arango/utils.py writes each filter key into the query text (doc.{field} == ..., backtick-quoted only w]]></content>
+        <published>2026-12-29T23:53:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[uproot] Uproot: Code Injection via TStreamerInfo Metadata | Security Advisory for Python packages hosted at PyPI.org]]></title>
+        <id>https://github.com/advisories/GHSA-6946-mq52-g438</id>
+        <link href="https://github.com/advisories/GHSA-6946-mq52-g438"/>
+        <link rel="enclosure" href="https://github.githubassets.com/assets/advisory-database-show-f32c8207dfb2.png" type="image/png"/>
+        <updated>2026-12-29T20:59:43.000Z</updated>
+        <summary type="html"><![CDATA[Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source]]></summary>
+        <content type="html"><![CDATA[Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as repr() / !r.An attacker who can provide a crafted ROOT file can place Python expression-breaking content into streamer metadata, such as a crafted element name. When uproot generates and invokes the corresponding reader method, the injected Python expression executes i]]></content>
+        <published>2026-12-29T20:59:43.000Z</published>
+    </entry>
+</feed>
